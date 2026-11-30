@@ -1,0 +1,1785 @@
+{
+  "entries": [
+    {
+      "id": "dll_0001",
+      "pack_bucket": "consoleHack",
+      "root_class": "ConsoleHackAnimationLocalized",
+      "member_key": "ConsoleHackAnimationLocalized.promptEnglish",
+      "en": "C:\\Users\\Lily>",
+      "zh": "C:\\Users\\Lily>",
+      "keep_original": true
+    },
+    {
+      "id": "dll_0002",
+      "pack_bucket": "consoleHack",
+      "root_class": "ConsoleHackAnimationLocalized",
+      "member_key": "ConsoleHackAnimationLocalized.MoveNext",
+      "en": "[+] Device found: LILY-PC",
+      "zh": "[+] 已检测到设备：LILY-PC"
+    },
+    {
+      "id": "dll_0003",
+      "pack_bucket": "consoleHack",
+      "root_class": "ConsoleHackAnimationLocalized",
+      "member_key": "ConsoleHackAnimationLocalized.MoveNext",
+      "en": "[+] Connecting to Radiant Path server...",
+      "zh": "[+] 正在连接光耀之路服务器……"
+    },
+    {
+      "id": "dll_0004",
+      "pack_bucket": "consoleHack",
+      "root_class": "ConsoleHackAnimationLocalized",
+      "member_key": "ConsoleHackAnimationLocalized.MoveNext",
+      "en": "[+] Connection established.",
+      "zh": "[+] 连接已建立。"
+    },
+    {
+      "id": "dll_0005",
+      "pack_bucket": "consoleHack",
+      "root_class": "ConsoleHackAnimationLocalized",
+      "member_key": "ConsoleHackAnimationLocalized.MoveNext",
+      "en": "[+] Radiant Path access granted.",
+      "zh": "[+] 已授予光耀之路访问权限。"
+    },
+    {
+      "id": "dll_0006",
+      "pack_bucket": "consoleHack",
+      "root_class": "ConsoleHackAnimationLocalized",
+      "member_key": "ConsoleHackAnimationLocalized.MoveNext",
+      "en": "[+] Preparing to copy local files...",
+      "zh": "[+] 正在准备复制本地文件……"
+    },
+    {
+      "id": "dll_0007",
+      "pack_bucket": "consoleHack",
+      "root_class": "ConsoleHackAnimationLocalized",
+      "member_key": "ConsoleHackAnimationLocalized.MoveNext",
+      "en": "[>] Reading Lily’s files...",
+      "zh": "[>] 正在读取莉莉的文件……"
+    },
+    {
+      "id": "dll_0008",
+      "pack_bucket": "consoleHack",
+      "root_class": "ConsoleHackAnimationLocalized",
+      "member_key": "ConsoleHackAnimationLocalized.MoveNext",
+      "en": "[>] Photos...",
+      "zh": "[>] 照片……"
+    },
+    {
+      "id": "dll_0009",
+      "pack_bucket": "consoleHack",
+      "root_class": "ConsoleHackAnimationLocalized",
+      "member_key": "ConsoleHackAnimationLocalized.MoveNext",
+      "en": "[>] Documents...",
+      "zh": "[>] 文档……"
+    },
+    {
+      "id": "dll_0010",
+      "pack_bucket": "consoleHack",
+      "root_class": "ConsoleHackAnimationLocalized",
+      "member_key": "ConsoleHackAnimationLocalized.MoveNext",
+      "en": "[>] Messages...",
+      "zh": "[>] 聊天记录……"
+    },
+    {
+      "id": "dll_0011",
+      "pack_bucket": "consoleHack",
+      "root_class": "ConsoleHackAnimationLocalized",
+      "member_key": "ConsoleHackAnimationLocalized.MoveNext",
+      "en": "[>] Sending to Radiant Path...",
+      "zh": "[>] 正在发送至光耀之路……"
+    },
+    {
+      "id": "dll_0012",
+      "pack_bucket": "consoleHack",
+      "root_class": "ConsoleTransferInterrupted",
+      "member_key": "ConsoleTransferInterrupted.MoveNext",
+      "en": "C:\\Users\\Lily>initiate_transfer.exe --target=mainframe.net --authkey=9X2-7TR-HQ1\n[+] Initializing secure handshake...\n[+] Verifying encryption keys...\n[+] Authentication successful.\n[+] Preparing data stream...\n[+] Transferring emails... (complete)\n\nC:\\Users\\Lily>transfer_data --source=\"C:\\Users\\You\\Documents\" --recursive --stealth\n",
+      "zh": "C:\\Users\\Lily>initiate_transfer.exe --target=mainframe.net --authkey=9X2-7TR-HQ1\n[+] 正在初始化安全握手……\n[+] 正在验证加密密钥……\n[+] 身份验证成功。\n[+] 正在准备数据流……\n[+] 正在传输邮件……（已完成）\n\nC:\\Users\\Lily>transfer_data --source=\"C:\\Users\\You\\Documents\" --recursive --stealth\n"
+    },
+    {
+      "id": "dll_0013",
+      "pack_bucket": "consoleHack",
+      "root_class": "ConsoleTransferInterrupted",
+      "member_key": "ConsoleTransferInterrupted.MoveNext",
+      "en": "[Transfer] Copying: photo_gallery_01.jpg",
+      "zh": "[传输] 正在复制：photo_gallery_01.jpg"
+    },
+    {
+      "id": "dll_0014",
+      "pack_bucket": "consoleHack",
+      "root_class": "ConsoleTransferInterrupted",
+      "member_key": "ConsoleTransferInterrupted.MoveNext",
+      "en": "[Transfer] Copying: photo_gallery_02.jpg",
+      "zh": "[传输] 正在复制：photo_gallery_02.jpg"
+    },
+    {
+      "id": "dll_0015",
+      "pack_bucket": "consoleHack",
+      "root_class": "ConsoleTransferInterrupted",
+      "member_key": "ConsoleTransferInterrupted.MoveNext",
+      "en": "[Transfer] Copying: photo_gallery_03.jpg",
+      "zh": "[传输] 正在复制：photo_gallery_03.jpg"
+    },
+    {
+      "id": "dll_0016",
+      "pack_bucket": "consoleHack",
+      "root_class": "ConsoleTransferInterrupted",
+      "member_key": "ConsoleTransferInterrupted.MoveNext",
+      "en": "[Error] Connection lost. Transfer aborted.",
+      "zh": "[错误] 连接已断开。传输中止。"
+    },
+    {
+      "id": "dll_0017",
+      "pack_bucket": "dllHardcoded",
+      "root_class": "DisplayAdminNameInText",
+      "member_key": "DisplayAdminNameInText.UpdateName",
+      "en": "Stephen",
+      "zh": "史蒂芬"
+    },
+    {
+      "id": "dll_0018",
+      "pack_bucket": "dllHardcoded",
+      "root_class": "DisplayDate",
+      "member_key": "DisplayDate.Start",
+      "en": "<b>On ",
+      "zh": "<b>于 "
+    },
+    {
+      "id": "dll_0019",
+      "pack_bucket": "dllHardcoded",
+      "root_class": "DisplayDate",
+      "member_key": "DisplayDate.Start",
+      "en": "></u></color> wrote:</b>",
+      "zh": "></u></color> 写道：</b>"
+    },
+    {
+      "id": "dll_0020",
+      "pack_bucket": "dllHardcoded",
+      "root_class": "ObjectiveManager",
+      "member_key": "ObjectiveManager.ReshowGunOverlayFromSave",
+      "en": "You're next.",
+      "zh": "下一个就是你。"
+    },
+    {
+      "id": "dll_0021",
+      "pack_bucket": "dllHardcoded",
+      "root_class": "ObjectiveManager",
+      "member_key": "ObjectiveManager.ShowGunOverlay",
+      "en": "You're next.",
+      "zh": "下一个就是你。"
+    },
+    {
+      "id": "dll_0022",
+      "pack_bucket": "dllHardcoded",
+      "root_class": "RadiantPathSystemAwareness",
+      "member_key": "RadiantPathSystemAwareness.MoveNext",
+      "en": "<b>YOU ARE BEING OBSERVED</b>",
+      "zh": "<b>你正在被监视</b>"
+    },
+    {
+      "id": "dll_0023",
+      "pack_bucket": "dllHardcoded",
+      "root_class": "RadiantPathSystemAwareness",
+      "member_key": "RadiantPathSystemAwareness.MoveNext",
+      "en": "<b>OPERATING SYSTEM:</b> ",
+      "zh": "<b>操作系统：</b> "
+    },
+    {
+      "id": "dll_0024",
+      "pack_bucket": "dllHardcoded",
+      "root_class": "RadiantPathSystemAwareness",
+      "member_key": "RadiantPathSystemAwareness.MoveNext",
+      "en": "<b>SESSION LENGTH:</b> 00:00:00\n",
+      "zh": "<b>会话时长：</b> 00:00:00\n"
+    },
+    {
+      "id": "dll_0025",
+      "pack_bucket": "dllHardcoded",
+      "root_class": "RadiantPathSystemAwareness",
+      "member_key": "RadiantPathSystemAwareness.MoveNext",
+      "en": "<b>LOCAL TIME:</b> ",
+      "zh": "<b>本地时间：</b> "
+    },
+    {
+      "id": "dll_0026",
+      "pack_bucket": "dllHardcoded",
+      "root_class": "RadiantPathSystemAwareness",
+      "member_key": "RadiantPathSystemAwareness.MoveNext",
+      "en": "<b>Status:</b> Active",
+      "zh": "<b>状态：</b> 活跃"
+    },
+    {
+      "id": "dll_0027",
+      "pack_bucket": "dllHardcoded",
+      "root_class": "RadiantPathSystemAwareness",
+      "member_key": "RadiantPathSystemAwareness.MoveNext",
+      "en": "<b>SESSION LENGTH:</b> ",
+      "zh": "<b>会话时长：</b> "
+    },
+    {
+      "id": "dll_0028",
+      "pack_bucket": "dllHardcoded",
+      "root_class": "SecretChatMemberUpdater",
+      "member_key": "SecretChatMemberUpdater.ApplyMemberText",
+      "en": "2 members",
+      "zh": "2 位成员"
+    },
+    {
+      "id": "dll_0029",
+      "pack_bucket": "dllHardcoded",
+      "root_class": "SecretChatMemberUpdater",
+      "member_key": "SecretChatMemberUpdater.ApplyMemberText",
+      "en": "3 members",
+      "zh": "3 位成员"
+    },
+    {
+      "id": "dll_0030",
+      "pack_bucket": "dllHardcoded",
+      "root_class": "ShooterScoreManager",
+      "member_key": "ShooterScoreManager.Update",
+      "en": "Score: ",
+      "zh": "得分："
+    },
+    {
+      "id": "dll_0031",
+      "pack_bucket": "dllHardcoded",
+      "root_class": "ShooterScoreManager",
+      "member_key": "ShooterScoreManager.Start",
+      "en": "Score: ",
+      "zh": "得分："
+    },
+    {
+      "id": "dll_0032",
+      "pack_bucket": "dllHardcoded",
+      "root_class": "ShooterScoreManager",
+      "member_key": "ShooterScoreManager.UpdateScore",
+      "en": "Score: ",
+      "zh": "得分："
+    },
+    {
+      "id": "dll_0033",
+      "pack_bucket": "dllHardcoded",
+      "root_class": "Yarn.Unity.Example.PhoneChatDialogueHelper",
+      "member_key": "Yarn.Unity.Example.PhoneChatDialogueHelper.MoveNext",
+      "en": "</b></color>: help",
+      "zh": "</b></color>：帮助"
+    },
+    {
+      "id": "dll_0034",
+      "pack_bucket": "emailErrors",
+      "root_class": "EmailKeywordError",
+      "member_key": "EmailKeywordError.errorMessage",
+      "en": "ACCESS DENIED: This address has been flagged.",
+      "zh": "拒绝访问：该邮箱地址已被标记。"
+    },
+    {
+      "id": "dll_0035",
+      "pack_bucket": "notepadAndTts",
+      "root_class": "NotepadTyper",
+      "member_key": "NotepadTyper.text",
+      "en": "I CAN SEE YOU.\nGET OUT.",
+      "zh": "我能看见你。\n滚出去。"
+    },
+    {
+      "id": "dll_0036",
+      "pack_bucket": "notepadAndTts",
+      "root_class": "NotepadTyper",
+      "member_key": "NotepadTyper.text",
+      "en": "I SEE YOU.",
+      "zh": "我看见你了。"
+    },
+    {
+      "id": "dll_0037",
+      "pack_bucket": "notepadAndTts",
+      "root_class": "NotepadTyper",
+      "member_key": "NotepadTyper.text",
+      "en": "BEHIND YOU.",
+      "zh": "就在你身后。"
+    },
+    {
+      "id": "dll_0038",
+      "pack_bucket": "notepadAndTts",
+      "root_class": "NotepadTyper",
+      "member_key": "NotepadTyper.text",
+      "en": "GET OUT.",
+      "zh": "滚出去。"
+    },
+    {
+      "id": "dll_0039",
+      "pack_bucket": "notepadAndTts",
+      "root_class": "NotepadTyper",
+      "member_key": "NotepadTyper.text",
+      "en": "TOO LATE.",
+      "zh": "太晚了。"
+    },
+    {
+      "id": "dll_0040",
+      "pack_bucket": "notepadAndTts",
+      "root_class": "WindowsTTS",
+      "member_key": "WindowsTTS.text",
+      "en": "I can see you, {name}.",
+      "zh": "我看见你了，{name}。"
+    },
+    {
+      "id": "dll_0041",
+      "pack_bucket": "notifications",
+      "root_class": "SystemNotification",
+      "member_key": "SystemNotification.Title",
+      "en": "Notification",
+      "zh": "通知"
+    },
+    {
+      "id": "dll_0042",
+      "pack_bucket": "notifications",
+      "root_class": "SystemNotification",
+      "member_key": "SystemNotification.Message",
+      "en": "Hello!",
+      "zh": "你好！"
+    },
+    {
+      "id": "dll_0043",
+      "pack_bucket": "phoneDialer",
+      "root_class": "PhoneDialer",
+      "member_key": "PhoneDialer.Call",
+      "en": "We do not recognize this number. Try again.",
+      "zh": "无法识别该号码，请重试。"
+    },
+    {
+      "id": "dll_0044",
+      "pack_bucket": "quizzes",
+      "root_class": "FriendshipTest",
+      "member_key": "FriendshipTest.congratsMessage",
+      "en": "Congrats! You passed the test 💖",
+      "zh": "恭喜！你通过测试啦 <3"
+    },
+    {
+      "id": "dll_0045",
+      "pack_bucket": "quizzes",
+      "root_class": "QuizManager",
+      "member_key": "QuizManager.UpdateUI",
+      "en": "Next",
+      "zh": "下一题"
+    },
+    {
+      "id": "dll_0046",
+      "pack_bucket": "quizzes",
+      "root_class": "QuizManager",
+      "member_key": "QuizManager.UpdateUI",
+      "en": "Finish",
+      "zh": "完成"
+    },
+    {
+      "id": "dll_0047",
+      "pack_bucket": "quizzes",
+      "root_class": "SimpleQuizManager",
+      "member_key": "SimpleQuizManager.UpdateUI",
+      "en": "Next",
+      "zh": "下一题"
+    },
+    {
+      "id": "dll_0048",
+      "pack_bucket": "quizzes",
+      "root_class": "SimpleQuizManager",
+      "member_key": "SimpleQuizManager.UpdateUI",
+      "en": "Finish",
+      "zh": "完成"
+    },
+    {
+      "id": "dll_0049",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "[Lily] ok recording this here because",
+      "zh": "【莉莉】好吧，我在这里录音是因为"
+    },
+    {
+      "id": "dll_0050",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "I need a place to share my thoughts",
+      "zh": "我需要一个地方说说心里话"
+    },
+    {
+      "id": "dll_0051",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "without Seraphine reading my journal",
+      "zh": "不用担心塞拉菲娜会偷看我的日记"
+    },
+    {
+      "id": "dll_0052",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "recently, I found something that has me really confused",
+      "zh": "最近我发现了一件事，让我特别困惑"
+    },
+    {
+      "id": "dll_0053",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "so I've been taking antidepressants",
+      "zh": "就是……我一直在吃抗抑郁药"
+    },
+    {
+      "id": "dll_0054",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "for a few months now and",
+      "zh": "已经吃了好几个月了，可是"
+    },
+    {
+      "id": "dll_0055",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "to be honest, it hasn't really made me feel different",
+      "zh": "说实话，我并没有觉得心情有什么变化"
+    },
+    {
+      "id": "dll_0056",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "it gives me stomach aches and",
+      "zh": "反而老让我肚子疼，而且"
+    },
+    {
+      "id": "dll_0057",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "it's made me lose some weight",
+      "zh": "体重还轻了一些"
+    },
+    {
+      "id": "dll_0058",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "at first I was really happy because",
+      "zh": "一开始我还挺高兴的，因为"
+    },
+    {
+      "id": "dll_0059",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "I wanted to lose weight",
+      "zh": "我本来就想减肥"
+    },
+    {
+      "id": "dll_0060",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "but the stomach aches have really been getting to me",
+      "zh": "但肚子疼得实在让我有点受不了"
+    },
+    {
+      "id": "dll_0061",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "well, I was bored, so I started playing with my pill bottle",
+      "zh": "后来我闲着无聊，就随手摆弄药瓶"
+    },
+    {
+      "id": "dll_0062",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "and I realized I could peel the label off.",
+      "zh": "结果发现瓶上的标签居然能撕下来。"
+    },
+    {
+      "id": "dll_0063",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "underneath there was another label but",
+      "zh": "底下居然还贴着另一张标签，可"
+    },
+    {
+      "id": "dll_0064",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "it was for this medication called orlistat",
+      "zh": "上面写的是一种叫奥利司他的药"
+    },
+    {
+      "id": "dll_0065",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "I looked it up and it's for weight loss",
+      "zh": "我上网查了一下，那是减肥药"
+    },
+    {
+      "id": "dll_0066",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "and one of the side effects is stomach aches ",
+      "zh": "副作用之一就是肚子疼"
+    },
+    {
+      "id": "dll_0067",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "I thought okay, maybe it's just a mistake",
+      "zh": "我心想，好吧，也许只是贴错了呢"
+    },
+    {
+      "id": "dll_0068",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "but I took all of my other my pill bottles and",
+      "zh": "可我把其他所有药瓶都拿来看了看"
+    },
+    {
+      "id": "dll_0069",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "each one had a label underneath for orlistat",
+      "zh": "每一瓶底下全都是奥利司他的标签"
+    },
+    {
+      "id": "dll_0070",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "I don't know what to do",
+      "zh": "我不知道该怎么办"
+    },
+    {
+      "id": "dll_0071",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "a part of me is like finally I'm losing weight",
+      "zh": "我心里有一部分在想，太好了，我终于瘦了"
+    },
+    {
+      "id": "dll_0072",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "but also does that mean I haven't been taking antidepressants?",
+      "zh": "可这岂不是说明，我一直吃的根本不是抗抑郁药？"
+    },
+    {
+      "id": "dll_0073",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "I really trust Seraphine and Dr. Whitmore",
+      "zh": "我真的很信任塞拉菲娜和惠特莫尔医生"
+    },
+    {
+      "id": "dll_0074",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "and I know they want to help me",
+      "zh": "我知道他们都是想帮我的"
+    },
+    {
+      "id": "dll_0075",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "I haven't told anyone about this yet because",
+      "zh": "这件事我还没告诉任何人，因为"
+    },
+    {
+      "id": "dll_0076",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "I can't tell if I'm just being crazy",
+      "zh": "我分不清是不是我自己在胡思乱想"
+    },
+    {
+      "id": "dll_0077",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "[Lily] I did something really bad",
+      "zh": "【莉莉】我干了一件特别糟糕的事"
+    },
+    {
+      "id": "dll_0078",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "so the retreat was last week",
+      "zh": "静修营是上周举办的"
+    },
+    {
+      "id": "dll_0079",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "which so much happened. I'll need to write more about it later",
+      "zh": "发生了太多事，回头我得再详细写下来"
+    },
+    {
+      "id": "dll_0080",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "the whole thing was a blur",
+      "zh": "整段经历都模模糊糊的"
+    },
+    {
+      "id": "dll_0081",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "but I felt sick the entire time",
+      "zh": "但我全程都难受得要命"
+    },
+    {
+      "id": "dll_0082",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "like literally I threw up multiple times",
+      "zh": "真吐了好几次，不是夸张"
+    },
+    {
+      "id": "dll_0083",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "it was that bad",
+      "zh": "就是难受到那种程度"
+    },
+    {
+      "id": "dll_0084",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "mid retreat, Seraphine asked me to get her",
+      "zh": "静修营进行到一半，塞拉菲娜让我去办公室"
+    },
+    {
+      "id": "dll_0085",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "jacket from her office",
+      "zh": "帮她拿一下外套"
+    },
+    {
+      "id": "dll_0086",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "it was on her desk, but",
+      "zh": "外套就放在她桌上，可是"
+    },
+    {
+      "id": "dll_0087",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "I noticed her desk had a drawer that was left open",
+      "zh": "我注意到她办公桌有个抽屉没关"
+    },
+    {
+      "id": "dll_0088",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "I couldn't help but think about the mix up",
+      "zh": "我忍不住又想起了之前弄混的"
+    },
+    {
+      "id": "dll_0089",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "with my medication and",
+      "zh": "那些药，还有"
+    },
+    {
+      "id": "dll_0090",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "the retreat just being really crazy ",
+      "zh": "这场静修营简直太疯狂了"
+    },
+    {
+      "id": "dll_0091",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "I don't know why, but I looked inside",
+      "zh": "我也不知道为什么，我就往里看了一眼"
+    },
+    {
+      "id": "dll_0092",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "I saw a folder with my name and these other papers",
+      "zh": "看到一个写着我名字的文件夹，还有些别的文件"
+    },
+    {
+      "id": "dll_0093",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "I wanted to read it there, but I heard her call my name",
+      "zh": "我本想当场看看，但听见她在叫我名字"
+    },
+    {
+      "id": "dll_0094",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "so I just grabbed everything and put it in my bag",
+      "zh": "我就一把抓起所有东西塞进了包里"
+    },
+    {
+      "id": "dll_0095",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "I don't know what's wrong with me",
+      "zh": "我不知道自己到底怎么了"
+    },
+    {
+      "id": "dll_0096",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "I think Seraphine is right, and I really do need help",
+      "zh": "我觉得塞拉菲娜说得对，我真的需要帮助"
+    },
+    {
+      "id": "dll_0097",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "she still doesn't know I took it",
+      "zh": "她现在还不知道是我拿的"
+    },
+    {
+      "id": "dll_0098",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "and I've been too nervous to read it",
+      "zh": "我一直太紧张，根本不敢打开看"
+    },
+    {
+      "id": "dll_0099",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "she's going to find out eventually",
+      "zh": "她早晚会发现的"
+    },
+    {
+      "id": "dll_0100",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "I already stole so I may as well read it",
+      "zh": "反正都已经偷出来了，干脆看看吧"
+    },
+    {
+      "id": "dll_0101",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "God I'm such a terrible person",
+      "zh": "天哪，我真是个糟糕透顶的人"
+    },
+    {
+      "id": "dll_0102",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "Seraphine and Dr. Whitmore have done nothing but help me",
+      "zh": "塞拉菲娜和惠特莫尔医生明明一直在帮我"
+    },
+    {
+      "id": "dll_0103",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "trust me, I know it's so so so",
+      "zh": "相信我，我比谁都清楚这样真的特别"
+    },
+    {
+      "id": "dll_0104",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "wrong to take someone else's things",
+      "zh": "不应该，拿别人的东西太不对了"
+    },
+    {
+      "id": "dll_0105",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "but okay I need to stop talking and just",
+      "zh": "算了，我别再自言自语了，直接"
+    },
+    {
+      "id": "dll_0106",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "AudioPlayer",
+      "member_key": "AudioPlayer.text",
+      "en": "read the files",
+      "zh": "看文件吧"
+    },
+    {
+      "id": "dll_0107",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "MeditationPlayer",
+      "member_key": "MeditationPlayer.text",
+      "en": "(Simon) is this recording",
+      "zh": "（西蒙）这已经在录了吗"
+    },
+    {
+      "id": "dll_0108",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "MeditationPlayer",
+      "member_key": "MeditationPlayer.text",
+      "en": "(Iris) uh yeah",
+      "zh": "（艾瑞丝）呃，对啊"
+    },
+    {
+      "id": "dll_0109",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "MeditationPlayer",
+      "member_key": "MeditationPlayer.text",
+      "en": "Lily it's recording right",
+      "zh": "莉莉，是在录对吧"
+    },
+    {
+      "id": "dll_0110",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "MeditationPlayer",
+      "member_key": "MeditationPlayer.text",
+      "en": "(Simon) wait you have a Palster",
+      "zh": "（西蒙）等等，你也有 Palster 吗"
+    },
+    {
+      "id": "dll_0111",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "MeditationPlayer",
+      "member_key": "MeditationPlayer.text",
+      "en": "friend me I'm Simonb",
+      "zh": "加我好友，我叫 Simonb"
+    },
+    {
+      "id": "dll_0112",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "MeditationPlayer",
+      "member_key": "MeditationPlayer.text",
+      "en": "(Iris) wait don't click on the",
+      "zh": "（艾瑞丝）等等，别点那个——"
+    },
+    {
+      "id": "dll_0113",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "MeditationPlayer",
+      "member_key": "MeditationPlayer.text",
+      "en": "*glitch noises*",
+      "zh": "*电流杂音*"
+    },
+    {
+      "id": "dll_0114",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoiceNotePlayer",
+      "member_key": "VoiceNotePlayer.text",
+      "en": "hey melanie how's it going",
+      "zh": "嗨梅兰妮，近来怎么样"
+    },
+    {
+      "id": "dll_0115",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoiceNotePlayer",
+      "member_key": "VoiceNotePlayer.text",
+      "en": "I just got off of work",
+      "zh": "我刚下班"
+    },
+    {
+      "id": "dll_0116",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoiceNotePlayer",
+      "member_key": "VoiceNotePlayer.text",
+      "en": "and I'm making myself dinner",
+      "zh": "正在给自己做晚饭"
+    },
+    {
+      "id": "dll_0117",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoiceNotePlayer",
+      "member_key": "VoiceNotePlayer.text",
+      "en": "got any exciting plans for tonight",
+      "zh": "今晚有什么好玩的安排吗"
+    },
+    {
+      "id": "dll_0118",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoiceNotePlayer",
+      "member_key": "VoiceNotePlayer.text",
+      "en": "let me in melanie",
+      "zh": "放我进去，梅兰妮"
+    },
+    {
+      "id": "dll_0119",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoiceNotePlayer",
+      "member_key": "VoiceNotePlayer.text",
+      "en": "help me",
+      "zh": "救救我"
+    },
+    {
+      "id": "dll_0120",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoiceNotePlayer",
+      "member_key": "VoiceNotePlayer.text",
+      "en": "I need you",
+      "zh": "我需要你"
+    },
+    {
+      "id": "dll_0121",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoiceNotePlayer",
+      "member_key": "VoiceNotePlayer.text",
+      "en": "*gibberish*",
+      "zh": "*含糊呓语*"
+    },
+    {
+      "id": "dll_0122",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] what is up",
+      "zh": "【艾瑞丝】嘿，今天什么情况"
+    },
+    {
+      "id": "dll_0123",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Lily] the sky",
+      "zh": "【莉莉】天挺蓝的呗"
+    },
+    {
+      "id": "dll_0124",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] boo because of that awful joke",
+      "zh": "【艾瑞丝】嘘——就冲你这冷笑话"
+    },
+    {
+      "id": "dll_0125",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] I'm going to say why we're recording",
+      "zh": "【艾瑞丝】我要说出咱们录音的真正原因了"
+    },
+    {
+      "id": "dll_0126",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Lily] Iris please please don't this is so stupid",
+      "zh": "【莉莉】艾瑞丝求你了别说，这也太蠢了"
+    },
+    {
+      "id": "dll_0127",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] so Lily",
+      "zh": "【艾瑞丝】咳咳，莉莉呢"
+    },
+    {
+      "id": "dll_0128",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Lily] oh my god stop",
+      "zh": "【莉莉】天哪你快住嘴"
+    },
+    {
+      "id": "dll_0129",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] has a huge crush",
+      "zh": "【艾瑞丝】超级暗恋"
+    },
+    {
+      "id": "dll_0130",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Lily] no Iris",
+      "zh": "【莉莉】艾瑞丝不要啊"
+    },
+    {
+      "id": "dll_0131",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] on Alex",
+      "zh": "【艾瑞丝】亚历克斯"
+    },
+    {
+      "id": "dll_0132",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Lily] OMG I do not I'm going to leave right now I swear to",
+      "zh": "【莉莉】天哪我才没有，我现在就走我发誓——"
+    },
+    {
+      "id": "dll_0133",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] I saw her smile at one of his messages",
+      "zh": "【艾瑞丝】我亲眼看见她对着他发的消息傻笑"
+    },
+    {
+      "id": "dll_0134",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Lily] friends can smile at other friend's messages",
+      "zh": "【莉莉】朋友之间看消息笑一下怎么了"
+    },
+    {
+      "id": "dll_0135",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] you don't smile at mine",
+      "zh": "【艾瑞丝】看我的消息你怎么不笑"
+    },
+    {
+      "id": "dll_0136",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] did he send you a love letter",
+      "zh": "【艾瑞丝】他是不是给你写情书了"
+    },
+    {
+      "id": "dll_0137",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Lily] I'm not listening lalalalalalala",
+      "zh": "【莉莉】我不听我不听，啦啦啦啦啦啦啦"
+    },
+    {
+      "id": "dll_0138",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] did his message end in a heart emoji?",
+      "zh": "【艾瑞丝】他消息最后是不是还带了个爱心表情？"
+    },
+    {
+      "id": "dll_0139",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Lily] lalalalalala",
+      "zh": "【莉莉】啦啦啦啦啦啦"
+    },
+    {
+      "id": "dll_0140",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] case closed Lily has a crush",
+      "zh": "【艾瑞丝】结案，莉莉绝对暗恋他"
+    },
+    {
+      "id": "dll_0141",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Lily] I do not I'm going to die of embarrassment oh my god",
+      "zh": "【莉莉】我没有！我真要尴尬死了天哪"
+    },
+    {
+      "id": "dll_0142",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] just think this can be played at your wedding",
+      "zh": "【艾瑞丝】你想想，以后这录音还能在你们婚礼上放呢"
+    },
+    {
+      "id": "dll_0143",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] I'll be your maid of honor",
+      "zh": "【艾瑞丝】我要当你的伴娘"
+    },
+    {
+      "id": "dll_0144",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Lily] Iris we're not getting married",
+      "zh": "【莉莉】艾瑞丝，我们才不会结婚呢"
+    },
+    {
+      "id": "dll_0145",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] not yet muahahahaha",
+      "zh": "【艾瑞丝】现在还没结嘛，哇哈哈哈哈"
+    },
+    {
+      "id": "dll_0146",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Lily] I'm done I'm leaving bye",
+      "zh": "【莉莉】我不录了，我走了，拜拜"
+    },
+    {
+      "id": "dll_0147",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] hello 2004 Iris and Lily here are our new year's resolutions",
+      "zh": "【艾瑞丝】2004 年你好！艾瑞丝和莉莉来立新年计划啦"
+    },
+    {
+      "id": "dll_0148",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] okay mine are one get straight A's ",
+      "zh": "【艾瑞丝】好，我的第一条是：门门拿 A"
+    },
+    {
+      "id": "dll_0149",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Lily] I thought we were picking realistic resolutions this year",
+      "zh": "【莉莉】我还以为今年说好了要定切合实际的目标呢"
+    },
+    {
+      "id": "dll_0150",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] girl if you don't shut the fuck up",
+      "zh": "【艾瑞丝】姐妹你再不给我闭嘴试试"
+    },
+    {
+      "id": "dll_0151",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Lily] sorry but based off your last report card",
+      "zh": "【莉莉】不好意思，按你上次的成绩单来看"
+    },
+    {
+      "id": "dll_0152",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Lily] you should probably",
+      "zh": "【莉莉】你大概还是"
+    },
+    {
+      "id": "dll_0153",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Lily] aim for B' s...minus",
+      "zh": "【莉莉】先奔着 B 减努力吧……"
+    },
+    {
+      "id": "dll_0154",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] ahem as I was saying two journal at least once a week",
+      "zh": "【艾瑞丝】咳，我接着说，第二条：每周至少写一次日记"
+    },
+    {
+      "id": "dll_0155",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] and three read twelve books this year there your turn",
+      "zh": "【艾瑞丝】第三条：今年读完十二本书。好啦，轮到你了"
+    },
+    {
+      "id": "dll_0156",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Lily] my new year's resolutions are one lose 15 pounds",
+      "zh": "【莉莉】我的新年计划，第一条：减掉 15 磅"
+    },
+    {
+      "id": "dll_0157",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] you even don't have 15 pounds to lose",
+      "zh": "【艾瑞丝】你身上根本就没 15 磅肉好减"
+    },
+    {
+      "id": "dll_0158",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Lily] I thought it was my turn",
+      "zh": "【莉莉】不是说好轮到我了吗"
+    },
+    {
+      "id": "dll_0159",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] ugh fine continue",
+      "zh": "【艾瑞丝】行行行，你继续"
+    },
+    {
+      "id": "dll_0160",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Lily] two do the shadow exercise every morning and night",
+      "zh": "【莉莉】第二条：每天早晚坚持做阴影练习"
+    },
+    {
+      "id": "dll_0161",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Lily] no exceptions and three try to spend more time",
+      "zh": "【莉莉】绝不破例。第三条：试着多花点时间"
+    },
+    {
+      "id": "dll_0162",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Lily] with my mom if I can manage to tolerate that",
+      "zh": "【莉莉】陪陪我妈，如果我真能忍得了的话"
+    },
+    {
+      "id": "dll_0163",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] do you have any fun goals",
+      "zh": "【艾瑞丝】你就不能定个好玩点的目标吗"
+    },
+    {
+      "id": "dll_0164",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Lily] what like getting straight C's",
+      "zh": "【莉莉】干嘛，像你一样立志门门拿 C 啊"
+    },
+    {
+      "id": "dll_0165",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlay",
+      "member_key": "VoicePlay.text",
+      "en": "[Iris] A's",
+      "zh": "【艾瑞丝】是拿 A！"
+    },
+    {
+      "id": "dll_0166",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayIris",
+      "member_key": "VoicePlayIris.text",
+      "en": "my name is iris wang",
+      "zh": "我叫艾瑞丝·王"
+    },
+    {
+      "id": "dll_0167",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayIris",
+      "member_key": "VoicePlayIris.text",
+      "en": "and I was wrong about the radiant path",
+      "zh": "我之前错怪了光耀之路"
+    },
+    {
+      "id": "dll_0168",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayIris",
+      "member_key": "VoicePlayIris.text",
+      "en": "I was jealous and insecure",
+      "zh": "我出于嫉妒和自卑"
+    },
+    {
+      "id": "dll_0169",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayIris",
+      "member_key": "VoicePlayIris.text",
+      "en": "and I directed that at an innocent community",
+      "zh": "把怨气发泄在了一个无辜的社群身上"
+    },
+    {
+      "id": "dll_0170",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayIris",
+      "member_key": "VoicePlayIris.text",
+      "en": "the radiant path leaders have nothing",
+      "zh": "光耀之路的领袖们对成员"
+    },
+    {
+      "id": "dll_0171",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayIris",
+      "member_key": "VoicePlayIris.text",
+      "en": "but love for their members",
+      "zh": "怀有的只有满满的爱"
+    },
+    {
+      "id": "dll_0172",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayIris",
+      "member_key": "VoicePlayIris.text",
+      "en": "they've helped thousands of people find their authentic selves",
+      "zh": "他们帮助成千上万的人找回了真实的自我"
+    },
+    {
+      "id": "dll_0173",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayIris",
+      "member_key": "VoicePlayIris.text",
+      "en": "I am sorry for slandering them",
+      "zh": "我为自己诽谤他们而深感抱歉"
+    },
+    {
+      "id": "dll_0174",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "*singing*",
+      "zh": "*哼歌声*"
+    },
+    {
+      "id": "dll_0175",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "okay here we go",
+      "zh": "好了，开始吧"
+    },
+    {
+      "id": "dll_0176",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "Lily Han 16 years old female. 5 feet 6 inches",
+      "zh": "莉莉·韩，16 岁，女性，身高 5 英尺 6 英寸"
+    },
+    {
+      "id": "dll_0177",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "daughter to Mrs. this stuff isn’t important okay",
+      "zh": "韩太太之女……这些不重要，跳过"
+    },
+    {
+      "id": "dll_0178",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "Miss Han is a bit naive and overly trusting",
+      "zh": "韩小姐天真单纯，过于轻信他人"
+    },
+    {
+      "id": "dll_0179",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "appears to be lacking friends and shows symptoms of introversion",
+      "zh": "似乎缺少朋友，表现出内向倾向"
+    },
+    {
+      "id": "dll_0180",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "needs improvement before assignment to recruit younger members",
+      "zh": "在派去招募年轻成员之前，仍需进一步改造"
+    },
+    {
+      "id": "dll_0181",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "Miss Han should start the beautification plan now",
+      "zh": "韩小姐应立即启动美化计划"
+    },
+    {
+      "id": "dll_0182",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "recommended improvements regular dosage of medication before age 18",
+      "zh": "建议改进措施：18 岁前按常规剂量持续服药"
+    },
+    {
+      "id": "dll_0183",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "Miss Han would benefit from double eyelid surgery",
+      "zh": "韩小姐适合接受双眼皮手术"
+    },
+    {
+      "id": "dll_0184",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "rhinoplasty and moderate facial contouring",
+      "zh": "隆鼻手术以及适度的面部轮廓整形"
+    },
+    {
+      "id": "dll_0185",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "Miss Han has expressed suspicion towards the prescribed medication in a secret journal",
+      "zh": "韩小姐在秘密日记中对所开处方药流露出怀疑"
+    },
+    {
+      "id": "dll_0186",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "therefore all future labels need adjustment to prevent raised suspicion and",
+      "zh": "因此后续所有药瓶标签均须调整，以防引起怀疑，并且——"
+    },
+    {
+      "id": "dll_0187",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "what the hell",
+      "zh": "搞什么鬼"
+    },
+    {
+      "id": "dll_0188",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "overall Miss Han and her mother are recommended to join the Ohio commune",
+      "zh": "总体而言，建议韩小姐及其母亲迁入俄亥俄公社"
+    },
+    {
+      "id": "dll_0189",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "despite glaring physical and psychological flaws there is a high possibility they can be molded to perfection with firm guidelines",
+      "zh": "虽有明显外貌与心理缺陷，但在严格管教下极可能被塑造成完美个体"
+    },
+    {
+      "id": "dll_0190",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "Miss Han showed hesitation in the retreat particularly during group therapy",
+      "zh": "韩小姐在静修营中表现出犹豫，尤其是集体治疗环节"
+    },
+    {
+      "id": "dll_0191",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "barely noticeable weight loss, potentially needs a higher dosage",
+      "zh": "减重效果微乎其微，可能需要加大剂量"
+    },
+    {
+      "id": "dll_0192",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "Miss Han has strong discipline in maintaining the training regime",
+      "zh": "韩小姐在执行训练方案方面自律性很强"
+    },
+    {
+      "id": "dll_0193",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "noticing a successful and gradual distancing from her friend",
+      "zh": "观察到她正顺利并逐步疏远她的朋友"
+    },
+    {
+      "id": "dll_0194",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "Iris?",
+      "zh": "艾瑞丝？"
+    },
+    {
+      "id": "dll_0195",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "continue encouraging further separation with the nonbeliever",
+      "zh": "继续鼓励她与该非信徒进一步断绝往来"
+    },
+    {
+      "id": "dll_0196",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "approved action plan prescribe maximum dosage of prescription",
+      "zh": "已批准行动方案：开具最大剂量处方药"
+    },
+    {
+      "id": "dll_0197",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "start communicating further steps for beautification",
+      "zh": "开始沟通美化的后续步骤"
+    },
+    {
+      "id": "dll_0198",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "encourage daily practice of shadow exercises",
+      "zh": "鼓励每日坚持阴影练习"
+    },
+    {
+      "id": "dll_0199",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "and propose a move to the commune as soon as possible",
+      "zh": "并尽快提议迁入公社"
+    },
+    {
+      "id": "dll_0200",
+      "pack_bucket": "subtitleEntries",
+      "root_class": "VoicePlayerThree",
+      "member_key": "VoicePlayerThree.text",
+      "en": "coming",
+      "zh": "来了"
+    },
+    {
+      "id": "dll_0201",
+      "pack_bucket": "uiMisc",
+      "root_class": "AspectRatioEnforcer",
+      "member_key": "AspectRatioEnforcer.TierLabel",
+      "en": "2160p (4K)",
+      "zh": "2160p（4K）"
+    },
+    {
+      "id": "dll_0202",
+      "pack_bucket": "uiMisc",
+      "root_class": "AspectRatioEnforcer",
+      "member_key": "AspectRatioEnforcer.label",
+      "en": " (Native)",
+      "zh": "（原生）"
+    },
+    {
+      "id": "dll_0203",
+      "pack_bucket": "uiMisc",
+      "root_class": "AspectRatioEnforcer",
+      "member_key": "AspectRatioEnforcer.PopulateDropdown",
+      "en": "Letterbox: Native",
+      "zh": "黑边适应：原生"
+    },
+    {
+      "id": "dll_0204",
+      "pack_bucket": "uiMisc",
+      "root_class": "AspectRatioEnforcer",
+      "member_key": "AspectRatioEnforcer.PopulateDropdown",
+      "en": "Letterbox: Highest",
+      "zh": "黑边适应：最高"
+    },
+    {
+      "id": "dll_0205",
+      "pack_bucket": "uiMisc",
+      "root_class": "AspectRatioEnforcer",
+      "member_key": "AspectRatioEnforcer.PopulateDropdown",
+      "en": "Letterbox: 1080p",
+      "zh": "黑边适应：1080p"
+    },
+    {
+      "id": "dll_0206",
+      "pack_bucket": "uiMisc",
+      "root_class": "AspectRatioEnforcer",
+      "member_key": "AspectRatioEnforcer.PopulateDropdown",
+      "en": "Letterbox: 720p",
+      "zh": "黑边适应：720p"
+    },
+    {
+      "id": "dll_0207",
+      "pack_bucket": "uiMisc",
+      "root_class": "AspectRatioEnforcer",
+      "member_key": "AspectRatioEnforcer.PopulateDropdown",
+      "en": "Fill: Native",
+      "zh": "画面填充：原生"
+    },
+    {
+      "id": "dll_0208",
+      "pack_bucket": "uiMisc",
+      "root_class": "AspectRatioEnforcer",
+      "member_key": "AspectRatioEnforcer.PopulateDropdown",
+      "en": "Fill: Highest",
+      "zh": "画面填充：最高"
+    },
+    {
+      "id": "dll_0209",
+      "pack_bucket": "uiMisc",
+      "root_class": "AspectRatioEnforcer",
+      "member_key": "AspectRatioEnforcer.PopulateDropdown",
+      "en": "Fill: 1080p",
+      "zh": "画面填充：1080p"
+    },
+    {
+      "id": "dll_0210",
+      "pack_bucket": "uiMisc",
+      "root_class": "AspectRatioEnforcer",
+      "member_key": "AspectRatioEnforcer.PopulateDropdown",
+      "en": "Display mode: closest 16:9",
+      "zh": "显示模式：最接近 16:9"
+    },
+    {
+      "id": "dll_0211",
+      "pack_bucket": "uiMisc",
+      "root_class": "Calculator",
+      "member_key": "Calculator.ohioEnglish",
+      "en": "Ohio",
+      "zh": "俄亥俄州"
+    },
+    {
+      "id": "dll_0212",
+      "pack_bucket": "uiMisc",
+      "root_class": "Calculator",
+      "member_key": "Calculator.OnEqualsPressed",
+      "en": "Error",
+      "zh": "错误"
+    },
+    {
+      "id": "dll_0213",
+      "pack_bucket": "uiMisc",
+      "root_class": "SimpleVideoPlayerUI",
+      "member_key": "SimpleVideoPlayerUI.UpdatePlayPauseVisuals",
+      "en": "Play",
+      "zh": "播放"
+    },
+    {
+      "id": "dll_0214",
+      "pack_bucket": "uiMisc",
+      "root_class": "SimpleVideoPlayerUI",
+      "member_key": "SimpleVideoPlayerUI.UpdatePlayPauseVisuals",
+      "en": "Pause",
+      "zh": "暂停"
+    },
+    {
+      "id": "dll_0215",
+      "pack_bucket": "uiMisc",
+      "root_class": "SimpleVideoPlayerUIScrubFix",
+      "member_key": "SimpleVideoPlayerUIScrubFix.UpdatePlayPauseVisuals",
+      "en": "Play",
+      "zh": "播放"
+    },
+    {
+      "id": "dll_0216",
+      "pack_bucket": "uiMisc",
+      "root_class": "SimpleVideoPlayerUIScrubFix",
+      "member_key": "SimpleVideoPlayerUIScrubFix.UpdatePlayPauseVisuals",
+      "en": "Pause",
+      "zh": "暂停"
+    },
+    {
+      "id": "dll_0217",
+      "pack_bucket": "uiMisc",
+      "root_class": "WifiTray",
+      "member_key": "WifiTray..ctor",
+      "en": "NETGEAR-2.4G",
+      "zh": "NETGEAR-2.4G",
+      "keep_original": true
+    },
+    {
+      "id": "dll_0218",
+      "pack_bucket": "uiMisc",
+      "root_class": "WifiTray",
+      "member_key": "WifiTray..ctor",
+      "en": "Linksys_Guest",
+      "zh": "Linksys_Guest",
+      "keep_original": true
+    },
+    {
+      "id": "dll_0219",
+      "pack_bucket": "uiMisc",
+      "root_class": "WifiTray",
+      "member_key": "WifiTray..ctor",
+      "en": "PrettyFlyForAWifi",
+      "zh": "PrettyFlyForAWifi",
+      "keep_original": true
+    },
+    {
+      "id": "dll_0220",
+      "pack_bucket": "uiMisc",
+      "root_class": "WifiTray",
+      "member_key": "WifiTray.decoyNetworks",
+      "en": "FBI Surveillance Van 4",
+      "zh": "FBI Surveillance Van 4",
+      "keep_original": true
+    },
+    {
+      "id": "dll_0221",
+      "pack_bucket": "uiMisc",
+      "root_class": "WifiTray",
+      "member_key": "WifiTray.fallbackNetworkName",
+      "en": "Local Area Connection",
+      "zh": "本地连接"
+    },
+    {
+      "id": "dll_0222",
+      "pack_bucket": "uiMisc",
+      "root_class": "WifiTray",
+      "member_key": "WifiTray.RebuildRows",
+      "en": "Connected",
+      "zh": "已连接"
+    }
+  ]
+}

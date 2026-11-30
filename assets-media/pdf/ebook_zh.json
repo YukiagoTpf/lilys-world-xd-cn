@@ -1,0 +1,169 @@
+{
+  "meta": {
+    "source_file": "E:\\SteamLibrary\\steamapps\\common\\lily's world XD\\lily's world XD_Data\\StreamingAssets\\RadiantPathEbook.pdf",
+    "output_file": "F:\\Project\\Localization\\assets-media\\pdf\\RadiantPathEbook_zh.pdf",
+    "language": "zh-CN",
+    "page_count": 5,
+    "page_size_pt": {
+      "width": 384.0,
+      "height": 600.0
+    },
+    "glossary_version": "1.0.0",
+    "protected_tokens_verified": [
+      "IAMREADY"
+    ]
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "section_role": "cover",
+      "blocks": [
+        {
+          "block_id": "p1_b1",
+          "role": "cover_kicker",
+          "en": "Free",
+          "zh": "免费"
+        },
+        {
+          "block_id": "p1_b2",
+          "role": "cover_title",
+          "en": "The Radiant Path Intro Course",
+          "zh": "光耀之路入门课程",
+          "zh_lines": ["光耀之路", "入门课程"]
+        }
+      ]
+    },
+    {
+      "page_number": 2,
+      "section_role": "lesson_1",
+      "blocks": [
+        {
+          "block_id": "p2_b1",
+          "role": "chapter_heading",
+          "en": "Lesson 1: Intro",
+          "zh": "第一课：入门导论"
+        },
+        {
+          "block_id": "p2_b2",
+          "role": "body",
+          "en": "The Radiant Path must be actively pursued; it doesn’t just come to you. Read that first sentence once more. Now read it again. And again. The Radiant Path is hard work; it doesn’t magically appear.",
+          "zh": "光耀之路必须由你主动追寻，它绝不会凭空降临。把第一句话再读一遍。现在再读一遍，再读一遍。走上光耀之路需要付出艰苦的努力，它绝不会奇迹般地自动显现。"
+        },
+        {
+          "block_id": "p2_b3",
+          "role": "body",
+          "en": "Are you going through a rut in life? Perhaps you’ve gone through a breakup, stuck in a job you hate, you’re not getting the opportunities you want. “What did I do to deserve this?” you may ask yourself. What if I told you your life can completely change in a year? With The Radiant Path, we have helped people find their life partner, get that job promotion, and reach for bigger. We have transformed countless of lives, and you can be the next. Don’t know where to start? We’ll teach you everything you need.",
+          "zh": "你是否正陷入人生的低谷？也许你刚经历了一场分手，被困在一份讨厌的工作里，迟迟得不到渴望的机会。“我究竟做错了什么，才会落到这步田地？”你或许会这样反问自己。如果我告诉你，你的人生在一年之内就能彻底改写呢？在光耀之路的引领下，我们已经帮助许多人找到了灵魂伴侣、获得了梦寐以求的升职机会，向着更广阔的人生迈进。我们改变过无数人的命运，而下一个就可以是你。不知道该从何开始？我们会倾囊相授你所需要的一切。"
+        }
+      ]
+    },
+    {
+      "page_number": 3,
+      "section_role": "lesson_2",
+      "blocks": [
+        {
+          "block_id": "p3_b1",
+          "role": "chapter_heading",
+          "en": "Lesson 2: The Shadow Exercise",
+          "zh": "第二课：阴影练习"
+        },
+        {
+          "block_id": "p3_b2",
+          "role": "body",
+          "en": "Like many of you, Seraphine had people in her life she was envious of: beautiful, successful, and creative people. Think about your life: who is that person you wished you were as talented, attractive, and charming as? Maybe it’s your favorite singer, a co-worker, or even your best friend. How could they be so perfect? We call that individual our Challenger.",
+          "zh": "和你们中的许多人一样，塞拉菲娜身边也曾有过令她心生嫉妒的人——那些出众、成功、才华横溢的人。想一想你自己的生活：有没有那么一个人，让你无比渴望拥有对方那样的才华、美貌与魅力？也许是你最喜欢的歌手、身边的同事，甚至是你最好的朋友。他们怎么能如此完美？我们将这个人称为自己的“挑战者”。"
+        },
+        {
+          "block_id": "p3_b3",
+          "role": "body_with_emphasis",
+          "en": "In the beginning of her journey, she was resented them until she learned the shadow exercise. Typically, our shadows represent our negative self-talk, our past trauma, and our insecurities. Even in the brightest of days, there will always be a shadow that follows us. Through the shadow exercise, she turned her shadow into her greatest ally.",
+          "zh": "在踏上蜕变之旅的初期，塞拉菲娜也曾怨恨过这些人，直到她学会了阴影练习。通常来说，我们的阴影代表着消极的自我否定、过往的创伤以及内心的不安。即使在最明亮的日子里，也总有一道阴影如影随形。而通过阴影练习，她将自己的阴影化作了最强大的盟友。",
+          "bold_span_zh": "即使在最明亮的日子里，也总有一道阴影如影随形。"
+        },
+        {
+          "block_id": "p3_b4",
+          "role": "body",
+          "en": "Before she went to bed, she closed her eyes and imagined her Challenger. What made her Challenger better than she was? What traits from her Challenger was she most jealous of? Then she, pictured those attributes as her shadow. Instead of having her dark, inner thoughts follow her, she had her Challenger follow her. By placing herself on top of her Challenger, she battled her negative thoughts and reflected on her personal growth. The next day, when Seraphine saw a cute guy at the train station, she embodied the confidence of her Challenger, which gave her the strength to approach him. Now, they’ve been married for three years.",
+          "zh": "每晚入睡前，她会闭上双眼，在脑海中勾勒出她的挑战者。是什么让挑战者比她更胜一筹？挑战者身上哪些特质最令她嫉妒？接着，她将这些特质想象成自己的阴影。她不再让阴暗的内心杂念紧随其后，而是让她的挑战者如影随形地跟在自己身后。通过将自己置于挑战者之上，她战胜了消极的思绪，并不断反思自身的成长。第二天，当塞拉菲娜在火车站遇见一位帅气的男生时，她化身为挑战者般的自信姿态，获得了主动上前搭话的勇气。如今，他们已经幸福结婚三年了。"
+        }
+      ]
+    },
+    {
+      "page_number": 4,
+      "section_role": "lesson_3",
+      "blocks": [
+        {
+          "block_id": "p4_b1",
+          "role": "chapter_heading",
+          "en": "Lesson 3: Appearance",
+          "zh": "第三课：外貌重塑"
+        },
+        {
+          "block_id": "p4_b2",
+          "role": "body",
+          "en": "Let's face it, looks matter. Not everyone is beautiful. That may sound harsh, but think about who becomes famous: attractive people. When Seraphine started her journey, she was a four on a good day. Now, she’s modeled in magazines, been in commercials, and is adored by her husband.",
+          "zh": "面对现实吧，外貌真的很重要。并非每个人生来都光彩照人。这话听起来或许刺耳，但想想看，真正成名走红的都是些什么人：长得好看的人。塞拉菲娜刚起步时，状态最好也不过是路人姿色。而现在，她登上过时尚杂志、拍过商业广告，更深受丈夫的宠爱。"
+        },
+        {
+          "block_id": "p4_b3",
+          "role": "body",
+          "en": "Diet culture is fucked. One day, you’re taught that fasting is the secret to a hot body, the next day, you’re supposed to eat frequent small meals. Follow the food pyramid for a healthy diet, but actually it demonizes carbohydrates, which are good for you. Except on the keto diet, in which carbs need to be avoided at all costs. Actually, you should go on juice cleanses, except it doesn’t give you enough energy. Confusing, right?",
+          "zh": "节食文化简直烂透了。今天有人教你断食才是练出火辣身材的秘诀，明天又说必须少食多餐。照着膳食金字塔吃似乎很健康，但它却把对人体有益的碳水化合物妖魔化了；到了生酮饮食里，碳水更是成了必须不惜一切代价避开的洪水猛兽。又或者你该试试果蔬汁排毒，可它根本提供不了足够的能量。让人一头雾水，对吧？"
+        },
+        {
+          "block_id": "p4_b4",
+          "role": "body",
+          "en": "Seraphine tried all of these, and nothing worked. She realized these diet tips are supported by lobbyists, self-help gurus trying to make a quick buck, and doctors who need you to be unhealthy to stay in business. Instead, she traveled to areas with the longest life expectancies and lowest rates of obesity. She asked them a simple question, “What makes you so healthy?”",
+          "zh": "塞拉菲娜全都试过，结果一无所获。她终于意识到，这些瘦身建议的背后，全是利益游说团体、只想赚快钱的伪成功学大师，以及指望你一直不健康才能维持生意的医生。于是，她亲自走访了全球预期寿命最长、肥胖率最低的地区，向当地人提出了一个简单的问题：“是什么让你们如此健康？”"
+        },
+        {
+          "block_id": "p4_b5",
+          "role": "body",
+          "en": "From their advice, she crafted a regimen for the ideal health and beauty. She also created a natural supplement to accelerate your progression. Not only will you shed those pounds, you’ll get shinier hair, whiter teeth, higher cheekbones, and brighter eyes. People may think you got plastic surgery or botox. People who may not have noticed you will now be asking for your number. How do you achieve this? Sign up for our 8 week course to get a detailed diet and exercise plan.",
+          "zh": "结合他们的建议，她精心打造了一套通往理想健康与美丽的日常方案，还研发出一款天然膳食补剂，助你加速蜕变进程。你不仅会轻松甩掉多余赘肉，还会拥有更有光泽的秀发、更洁白的牙齿、更立体的颧骨和更明亮的双眸。旁人甚至会以为你做了整形手术或打了肉毒杆菌；那些曾经对你视而不见的人，如今也会主动来要你的联系方式。该如何做到这一切？立刻报名我们的 8 周课程，即可获取详尽的饮食与训练计划。"
+        }
+      ]
+    },
+    {
+      "page_number": 5,
+      "section_role": "lesson_4",
+      "blocks": [
+        {
+          "block_id": "p5_b1",
+          "role": "chapter_heading",
+          "en": "Lesson 4: Exercises",
+          "zh": "第四课：日常练习"
+        },
+        {
+          "block_id": "p5_b2",
+          "role": "list_item",
+          "list_index": 1,
+          "en": "1. Practice the shadow exercise every morning and night. No exceptions.",
+          "zh": "每天早晚坚持完成一次阴影练习，绝不破例。"
+        },
+        {
+          "block_id": "p5_b3",
+          "role": "list_item",
+          "list_index": 2,
+          "en": "2. Identify areas in your life you would like improved. We’d recommend journaling this.",
+          "zh": "梳理出你生活中渴望改善的方方面面。我们建议用日记把它们记录下来。"
+        },
+        {
+          "block_id": "p5_b4",
+          "role": "list_item",
+          "list_index": 3,
+          "en": "3. Sign up for our 8 week course to totally transform your life. For reading this ebook, we have special discount code IAMREADY for 10% off.",
+          "zh": "报名加入我们的 8 周课程，彻底重塑你的人生。为感谢你阅读本电子书，使用专属优惠码 IAMREADY 即可享 9 折优惠。",
+          "protected_tokens": ["IAMREADY"]
+        },
+        {
+          "block_id": "p5_b5",
+          "role": "list_item",
+          "list_index": 4,
+          "en": "4. Reread this ebook. Really let its lessons sink in. You may be scared now, but anything worth pursuing in life will be scary at first. We're here when you’re ready for us.",
+          "zh": "反复重读这本电子书，让其中的每一课都真正融入你的内心。此刻的你或许会感到害怕，但人生中一切值得追寻的事物，起初都会令人畏惧。当你准备好迎接我们时，我们一直在这里。"
+        }
+      ]
+    }
+  ]
+}

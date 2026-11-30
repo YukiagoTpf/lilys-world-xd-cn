@@ -1,0 +1,459 @@
+{
+  "meta": {
+    "source_file": "E:\\SteamLibrary\\steamapps\\common\\lily's world XD\\lily's world XD_Data\\StreamingAssets\\RadiantPathEbook.pdf",
+    "file_size_bytes": 2523940,
+    "pdf_version": "1.4",
+    "page_count": 5,
+    "page_size_pt": {
+      "width": 384.0,
+      "height": 600.0,
+      "mediabox": [0.0, 7.9200006, 384.0, 607.92],
+      "aspect_ratio": "16:25",
+      "canva_canvas_px": [1600, 2500],
+      "flattened_bitmap_px": [512, 800]
+    },
+    "pdf_metadata": {
+      "Title": "Gray Minimal Business Ebook Cover",
+      "Author": "Emily Zheng",
+      "Creator": "Canva",
+      "Producer": "Canva",
+      "CreationDate": "D:20250101030911+00'00'",
+      "ModDate": "D:20250101030910+00'00'",
+      "Keywords": "DAGa5_B9ews,BACe_-TWe9w"
+    },
+    "outline_toc": [],
+    "embedded_fonts": [],
+    "text_extractable": false,
+    "extraction_method": "Visual transcription verified against lossless PDF XObject FlateDecode bitmaps (512x800 per page); original PDF contains 0 selectable text chars and 0 font objects (all 5 visible pages are flattened Canva raster images).",
+    "headers_footers": [],
+    "page_numbers_displayed": false,
+    "total_text_blocks": 19,
+    "total_words": 729,
+    "total_chars": 4191,
+    "protected_tokens_all": [
+      "IAMREADY"
+    ],
+    "glossary_terms_noted": [
+      "The Radiant Path",
+      "Seraphine",
+      "Challenger",
+      "shadow exercise",
+      "The Shadow Exercise"
+    ]
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "section_role": "cover",
+      "has_images": true,
+      "background": {
+        "type": "full_bleed_photo",
+        "dominant_color": "#0A0A0A",
+        "description": "Black-and-white photograph of two white lily flowers on a dark black background."
+      },
+      "headers_footers": [],
+      "page_number_displayed": false,
+      "images": [
+        {
+          "image_id": "p1_img_cover_lily",
+          "role": "cover_background",
+          "pdf_xobject": "/X6",
+          "native_px": [855, 1282],
+          "format": "DCTDecode (JPEG)",
+          "is_clean_text_free": true,
+          "notes": "原始无字高清黑白百合封面图保留在 /X6 图层中（被上层 512x800 栅格化 /X7 覆盖），重制中文 PDF 时可直接无损复用。"
+        },
+        {
+          "image_id": "p1_img_unused_template",
+          "role": "unused_hidden_layer",
+          "pdf_xobject": "/X4",
+          "native_px": [1344, 2016],
+          "format": "DCTDecode (JPEG)",
+          "is_clean_text_free": true,
+          "notes": "Canva 原模板（Gray Minimal Business Ebook Cover）残留的隐藏底层图片，被 /X6 与 /X7 完全遮盖，重制时无需保留。"
+        },
+        {
+          "image_id": "p1_img_lotus_logo",
+          "role": "brand_logo",
+          "position_512x800": {"x": 14, "y": 686, "w": 118, "h": 95},
+          "clean_unity_source": {
+            "asset_file": "sharedassets2.assets",
+            "texture_name": "radiantpathjustlogo",
+            "path_id": 1070,
+            "native_px": [664, 529],
+            "format": "RGBA32 (transparent)"
+          },
+          "notes": "左下角紫蓝渐变莲花与冥想剪影 Logo，在 sharedassets2.assets 中存在 664x529 无损透明原图 radiantpathjustlogo，可直接复用。"
+        }
+      ],
+      "blocks": [
+        {
+          "block_id": "p1_b1",
+          "role": "cover_kicker",
+          "text": "Free",
+          "translation_zh": "",
+          "style": {
+            "visual_font_hint": "Cursive script (white)",
+            "color": "#FFFFFF",
+            "alignment": "inline_left_of_title",
+            "position_512x800": {"y_min": 86, "y_max": 132}
+          },
+          "notes": "与 p1_b2 第一行 'The Radiant' 同行排列：'Free The Radiant' / 'Path Intro Course'。中文可排版为手写/斜体装饰字 '免费' 搭配粗黑主标题，或独立置顶小标。"
+        },
+        {
+          "block_id": "p1_b2",
+          "role": "cover_title",
+          "text": "The Radiant Path Intro Course",
+          "translation_zh": "",
+          "style": {
+            "visual_font_hint": "Heavy geometric sans-serif (Montserrat/Poppins Black, white)",
+            "color": "#FFFFFF",
+            "alignment": "center",
+            "line_breaks_original": ["The Radiant", "Path Intro Course"],
+            "position_512x800": {"y_min": 92, "y_max": 172}
+          },
+          "notes": "封面主标题，位于百合花上方纯黑背景区，两行居中排布。"
+        }
+      ]
+    },
+    {
+      "page_number": 2,
+      "section_role": "lesson_1",
+      "has_images": true,
+      "background": {
+        "type": "solid_white_with_bottom_photo",
+        "dominant_color": "#FFFFFF",
+        "text_area_y_512x800": [0, 525],
+        "photo_area_y_512x800": [526, 799]
+      },
+      "headers_footers": [],
+      "page_number_displayed": false,
+      "images": [
+        {
+          "image_id": "p2_img_beach_meditation",
+          "role": "bottom_illustration",
+          "pdf_xobject": "/X4 (crop y=526..799)",
+          "crop_512x800": {"x": 0, "y": 526, "w": 512, "h": 274},
+          "is_clean_text_free": true,
+          "description": "Red-haired woman in a white t-shirt and purple patterned leggings sitting cross-legged meditating on a mat on a sandy beach with water behind her.",
+          "notes": "与白色正文区域边界清晰（y=526 起），可直接从原 PDF /X4 无损裁切保留，零文字重叠。"
+        }
+      ],
+      "blocks": [
+        {
+          "block_id": "p2_b1",
+          "role": "chapter_heading",
+          "text": "Lesson 1: Intro",
+          "translation_zh": "",
+          "style": {
+            "visual_font_hint": "Heavy geometric sans-serif (black)",
+            "color": "#000000",
+            "alignment": "center",
+            "approx_size_pt": 18
+          }
+        },
+        {
+          "block_id": "p2_b2",
+          "role": "body",
+          "text": "The Radiant Path must be actively pursued; it doesn’t just come to you. Read that first sentence once more. Now read it again. And again. The Radiant Path is hard work; it doesn’t magically appear.",
+          "translation_zh": "",
+          "style": {
+            "visual_font_hint": "Clean geometric sans-serif Regular (Poppins Regular, black)",
+            "color": "#000000",
+            "alignment": "left",
+            "approx_size_pt": 10.5,
+            "line_height": 1.45
+          }
+        },
+        {
+          "block_id": "p2_b3",
+          "role": "body",
+          "text": "Are you going through a rut in life? Perhaps you’ve gone through a breakup, stuck in a job you hate, you’re not getting the opportunities you want. “What did I do to deserve this?” you may ask yourself. What if I told you your life can completely change in a year? With The Radiant Path, we have helped people find their life partner, get that job promotion, and reach for bigger. We have transformed countless of lives, and you can be the next. Don’t know where to start? We’ll teach you everything you need.",
+          "translation_zh": "",
+          "style": {
+            "visual_font_hint": "Clean geometric sans-serif Regular (Poppins Regular, black)",
+            "color": "#000000",
+            "alignment": "left",
+            "approx_size_pt": 10.5,
+            "line_height": 1.45
+          },
+          "notes": "原文 'transformed countless of lives' 属原书口语/语法瑕疵，已逐字保留。"
+        }
+      ]
+    },
+    {
+      "page_number": 3,
+      "section_role": "lesson_2",
+      "has_images": true,
+      "background": {
+        "type": "solid_white_with_bottom_photo_collage",
+        "dominant_color": "#FFFFFF",
+        "text_area_y_512x800": [0, 546],
+        "photo_area_y_512x800": [547, 799]
+      },
+      "headers_footers": [],
+      "page_number_displayed": false,
+      "images": [
+        {
+          "image_id": "p3_img_shadow_lotus_collage",
+          "role": "bottom_illustration_duo",
+          "pdf_xobject": "/X4 (crop y=547..799)",
+          "crop_512x800": {"x": 0, "y": 547, "w": 512, "h": 253},
+          "is_clean_text_free": true,
+          "description": "Two side-by-side photographs: left shows a dark silhouette of a woman raising her hand toward a crescent moon at dusk; right shows a woman in black top and red-orange leggings kneeling on a blue mat holding a pink lotus before a lotus pond and green mountains.",
+          "notes": "与白色正文区域边界清晰（y=547 起），可直接从原 PDF /X4 整体无损裁切保留，零文字重叠。"
+        }
+      ],
+      "blocks": [
+        {
+          "block_id": "p3_b1",
+          "role": "chapter_heading",
+          "text": "Lesson 2: The Shadow Exercise",
+          "translation_zh": "",
+          "style": {
+            "visual_font_hint": "Heavy geometric sans-serif (black)",
+            "color": "#000000",
+            "alignment": "center",
+            "approx_size_pt": 17
+          }
+        },
+        {
+          "block_id": "p3_b2",
+          "role": "body",
+          "text": "Like many of you, Seraphine had people in her life she was envious of: beautiful, successful, and creative people. Think about your life: who is that person you wished you were as talented, attractive, and charming as? Maybe it’s your favorite singer, a co-worker, or even your best friend. How could they be so perfect? We call that individual our Challenger.",
+          "translation_zh": "",
+          "style": {
+            "visual_font_hint": "Clean geometric sans-serif Regular (black)",
+            "color": "#000000",
+            "alignment": "left",
+            "approx_size_pt": 9.5,
+            "line_height": 1.4
+          }
+        },
+        {
+          "block_id": "p3_b3",
+          "role": "body_with_emphasis",
+          "text": "In the beginning of her journey, she was resented them until she learned the shadow exercise. Typically, our shadows represent our negative self-talk, our past trauma, and our insecurities. Even in the brightest of days, there will always be a shadow that follows us. Through the shadow exercise, she turned her shadow into her greatest ally.",
+          "translation_zh": "",
+          "inline_styles": [
+            {
+              "role": "emphasis_bold",
+              "text": "Even in the brightest of days, there will always be a shadow that follows us."
+            }
+          ],
+          "style": {
+            "visual_font_hint": "Clean geometric sans-serif Regular with inline Bold span (black)",
+            "color": "#000000",
+            "alignment": "left",
+            "approx_size_pt": 9.5,
+            "line_height": 1.4
+          },
+          "notes": "1) 原文 'she was resented them' 为原书语法笔误（意为 she resented them），已逐字保留；2) 加粗句 'Even in the brightest of days, there will always be a shadow that follows us.' 为核心主题强调句，中文排版须保持加粗。"
+        },
+        {
+          "block_id": "p3_b4",
+          "role": "body",
+          "text": "Before she went to bed, she closed her eyes and imagined her Challenger. What made her Challenger better than she was? What traits from her Challenger was she most jealous of? Then she, pictured those attributes as her shadow. Instead of having her dark, inner thoughts follow her, she had her Challenger follow her. By placing herself on top of her Challenger, she battled her negative thoughts and reflected on her personal growth. The next day, when Seraphine saw a cute guy at the train station, she embodied the confidence of her Challenger, which gave her the strength to approach him. Now, they’ve been married for three years.",
+          "translation_zh": "",
+          "style": {
+            "visual_font_hint": "Clean geometric sans-serif Regular (black)",
+            "color": "#000000",
+            "alignment": "left",
+            "approx_size_pt": 9.5,
+            "line_height": 1.4
+          },
+          "notes": "原文 'Then she, pictured' 含多余逗号，已逐字保留。"
+        }
+      ]
+    },
+    {
+      "page_number": 4,
+      "section_role": "lesson_3",
+      "has_images": false,
+      "background": {
+        "type": "solid_white",
+        "dominant_color": "#FFFFFF",
+        "text_area_y_512x800": [0, 799]
+      },
+      "headers_footers": [],
+      "page_number_displayed": false,
+      "images": [],
+      "blocks": [
+        {
+          "block_id": "p4_b1",
+          "role": "chapter_heading",
+          "text": "Lesson 3: Appearance",
+          "translation_zh": "",
+          "style": {
+            "visual_font_hint": "Heavy geometric sans-serif (black)",
+            "color": "#000000",
+            "alignment": "center",
+            "approx_size_pt": 18
+          }
+        },
+        {
+          "block_id": "p4_b2",
+          "role": "body",
+          "text": "Let's face it, looks matter. Not everyone is beautiful. That may sound harsh, but think about who becomes famous: attractive people. When Seraphine started her journey, she was a four on a good day. Now, she’s modeled in magazines, been in commercials, and is adored by her husband.",
+          "translation_zh": "",
+          "style": {
+            "visual_font_hint": "Clean geometric sans-serif Regular (black)",
+            "color": "#000000",
+            "alignment": "left",
+            "approx_size_pt": 10.0,
+            "line_height": 1.45
+          }
+        },
+        {
+          "block_id": "p4_b3",
+          "role": "body",
+          "text": "Diet culture is fucked. One day, you’re taught that fasting is the secret to a hot body, the next day, you’re supposed to eat frequent small meals. Follow the food pyramid for a healthy diet, but actually it demonizes carbohydrates, which are good for you. Except on the keto diet, in which carbs need to be avoided at all costs. Actually, you should go on juice cleanses, except it doesn’t give you enough energy. Confusing, right?",
+          "translation_zh": "",
+          "style": {
+            "visual_font_hint": "Clean geometric sans-serif Regular (black)",
+            "color": "#000000",
+            "alignment": "left",
+            "approx_size_pt": 10.0,
+            "line_height": 1.45
+          },
+          "notes": "首句 'Diet culture is fucked.' 语气直白辛辣（符合网红洗脑/成功学话术风格），翻译时可保留口语冲击力。"
+        },
+        {
+          "block_id": "p4_b4",
+          "role": "body",
+          "text": "Seraphine tried all of these, and nothing worked. She realized these diet tips are supported by lobbyists, self-help gurus trying to make a quick buck, and doctors who need you to be unhealthy to stay in business. Instead, she traveled to areas with the longest life expectancies and lowest rates of obesity. She asked them a simple question, “What makes you so healthy?”",
+          "translation_zh": "",
+          "style": {
+            "visual_font_hint": "Clean geometric sans-serif Regular (black)",
+            "color": "#000000",
+            "alignment": "left",
+            "approx_size_pt": 10.0,
+            "line_height": 1.45
+          }
+        },
+        {
+          "block_id": "p4_b5",
+          "role": "body",
+          "text": "From their advice, she crafted a regimen for the ideal health and beauty. She also created a natural supplement to accelerate your progression. Not only will you shed those pounds, you’ll get shinier hair, whiter teeth, higher cheekbones, and brighter eyes. People may think you got plastic surgery or botox. People who may not have noticed you will now be asking for your number. How do you achieve this? Sign up for our 8 week course to get a detailed diet and exercise plan.",
+          "translation_zh": "",
+          "style": {
+            "visual_font_hint": "Clean geometric sans-serif Regular (black)",
+            "color": "#000000",
+            "alignment": "left",
+            "approx_size_pt": 10.0,
+            "line_height": 1.45
+          }
+        }
+      ]
+    },
+    {
+      "page_number": 5,
+      "section_role": "lesson_4",
+      "has_images": true,
+      "background": {
+        "type": "full_bleed_dark_nebula_photo",
+        "dominant_color": "#063544",
+        "description": "Dark teal night sky / misty nebula photograph with a bright star near top-center and pale mist glowing from bottom-left."
+      },
+      "headers_footers": [],
+      "page_number_displayed": false,
+      "images": [
+        {
+          "image_id": "p5_img_starry_bg",
+          "role": "full_page_background",
+          "pdf_xobject": "/X4",
+          "native_px": [512, 800],
+          "is_clean_text_free": false,
+          "text_overlay_y_512x800": [250, 520],
+          "notes": "文字与莲花图标直接烘焙在 512x800 背景上。由于背景为平滑的深青色云雾渐变，重制时可用低频模糊/渐变修复中段文字区（保留顶部明亮星点与左下柔光云雾），再叠加高清透明莲花 Logo 与矢量中文文字。"
+        },
+        {
+          "image_id": "p5_img_lotus_logo",
+          "role": "brand_logo_centered",
+          "position_512x800": {"x": 199, "y": 516, "w": 114, "h": 92},
+          "clean_unity_source": {
+            "asset_file": "sharedassets2.assets",
+            "texture_name": "radiantpathjustlogo",
+            "path_id": 1070,
+            "native_px": [664, 529],
+            "format": "RGBA32 (transparent)"
+          },
+          "notes": "与封面左下角相同，直接复用 sharedassets2.assets 中的 664x529 无损透明 radiantpathjustlogo。"
+        }
+      ],
+      "blocks": [
+        {
+          "block_id": "p5_b1",
+          "role": "chapter_heading",
+          "text": "Lesson 4: Exercises",
+          "translation_zh": "",
+          "style": {
+            "visual_font_hint": "Heavy geometric sans-serif (white)",
+            "color": "#FFFFFF",
+            "alignment": "center",
+            "approx_size_pt": 18,
+            "position_512x800": {"y_min": 250, "y_max": 282}
+          }
+        },
+        {
+          "block_id": "p5_b2",
+          "role": "list_item",
+          "list_index": 1,
+          "text": "1. Practice the shadow exercise every morning and night. No exceptions.",
+          "translation_zh": "",
+          "style": {
+            "visual_font_hint": "Clean geometric sans-serif Regular (white, hanging indent)",
+            "color": "#FFFFFF",
+            "alignment": "left",
+            "approx_size_pt": 10.0,
+            "line_height": 1.45
+          }
+        },
+        {
+          "block_id": "p5_b3",
+          "role": "list_item",
+          "list_index": 2,
+          "text": "2. Identify areas in your life you would like improved. We’d recommend journaling this.",
+          "translation_zh": "",
+          "style": {
+            "visual_font_hint": "Clean geometric sans-serif Regular (white, hanging indent)",
+            "color": "#FFFFFF",
+            "alignment": "left",
+            "approx_size_pt": 10.0,
+            "line_height": 1.45
+          }
+        },
+        {
+          "block_id": "p5_b4",
+          "role": "list_item",
+          "list_index": 3,
+          "text": "3. Sign up for our 8 week course to totally transform your life. For reading this ebook, we have special discount code IAMREADY for 10% off.",
+          "translation_zh": "",
+          "protected_tokens": ["IAMREADY"],
+          "style": {
+            "visual_font_hint": "Clean geometric sans-serif Regular (white, hanging indent)",
+            "color": "#FFFFFF",
+            "alignment": "left",
+            "approx_size_pt": 10.0,
+            "line_height": 1.45
+          },
+          "notes": "【重要解谜/输入保护】折扣码 IAMREADY 必须原样保留（英文大写、无空格），不可翻译或改写。"
+        },
+        {
+          "block_id": "p5_b5",
+          "role": "list_item",
+          "list_index": 4,
+          "text": "4. Reread this ebook. Really let its lessons sink in. You may be scared now, but anything worth pursuing in life will be scary at first. We're here when you’re ready for us.",
+          "translation_zh": "",
+          "style": {
+            "visual_font_hint": "Clean geometric sans-serif Regular (white, hanging indent)",
+            "color": "#FFFFFF",
+            "alignment": "left",
+            "approx_size_pt": 10.0,
+            "line_height": 1.45
+          }
+        }
+      ]
+    }
+  ]
+}

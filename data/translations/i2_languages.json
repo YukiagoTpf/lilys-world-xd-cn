@@ -1,0 +1,1935 @@
+{
+  "meta": {
+    "module": "i2_languages",
+    "source": "data/extracted/i2_languages.json",
+    "language": "zh-CN",
+    "total_entries": 316
+  },
+  "entries": [
+    {
+      "index": 0,
+      "term": "- This game contains sudden computer effects. NOT SUITABLE FOR THOSE WITH PHOTOSENSITIVE EPILEPSY - If you are streaming or recording the game, please check settings.",
+      "en": "- This game contains sudden computer effects. NOT SUITABLE FOR THOSE WITH PHOTOSENSITIVE EPILEPSY.\n- If you are streaming or recording the game, please check settings.\n- Visit lilysworldxd.com for trigger warnings and streamer warnings.",
+      "zh": "- 本游戏包含突发性的电脑特效，不适合光敏性癫痫患者游玩。\n- 如果你正在直播或录制本游戏，请先检查设置。\n- 如需查看内容预警与主播提示，请访问 lilysworldxd.com。"
+    },
+    {
+      "index": 1,
+      "term": "1 photo Private",
+      "en": "1 photo\nPrivate",
+      "zh": "1 张照片\n私密"
+    },
+    {
+      "index": 2,
+      "term": "2 members",
+      "en": "2 members",
+      "zh": "2 位成员"
+    },
+    {
+      "index": 3,
+      "term": "4 photos Public",
+      "en": "4 photos\nPublic",
+      "zh": "4 张照片\n公开"
+    },
+    {
+      "index": 4,
+      "term": "5 photos Public",
+      "en": "5 photos\nPublic",
+      "zh": "5 张照片\n公开"
+    },
+    {
+      "index": 5,
+      "term": "ABOUT",
+      "en": "ABOUT",
+      "zh": "关于"
+    },
+    {
+      "index": 6,
+      "term": "ALEX AND I HUNG OUT OUTSIDE OF SCHOOL. iris keeps telling me it was a date but neither of us used the word date so i feel like it isn t. i wish it were a date though ajs dfkasfj yes i m cringe this is the first time I ve REALLY liked someone and it makes me so anxious. there are so many prettier girls he could be with like brooke or christina. i'll always be the girl who gets talked over. i'll always be the one who gets pushed behind the group on the sidewalk. no matter how hard i try, i'm always second choice or not considered at all. i told seraphine and she gave me this book that will teach me how to do this shadow exercise. i tried it last night and it made me kind of sad, so i dont think i m doing it right. haha. also mom started watching this new show called The Biggest Loser. If you can get a prize for being a loser, count me in, lol",
+      "en": "ALEX AND I HUNG OUT OUTSIDE OF SCHOOL.<sprite name=\"heart\"> iris keeps telling me it was a date but neither of us used the word “date” so i feel like it isn’t. i wish it were a date though ajs;dfkasfj yes i’m cringe <sprite name=\"cry\">\n\r\nthis is the first time I’ve REALLY liked someone and it makes me so anxious. there are so many prettier girls he could be with like brooke or christina. i'll always be the girl who gets talked over. i'll always be the one who gets pushed behind the group on the sidewalk. no matter how hard i try, i'm always second choice or not considered at all.\r\n\r\nlast summer iris was having a group girls sleepover and i was so excited cuz we were going to do makeovers. everyone was getting their hair and makeup done and they were so pretty. when it was my turn, some girl tried to do my makeup but cuz of my eye shape, my eyes got completely covered in black eyeliner. another girl pointed at me called me a raccoon. everyone laughed. i know they were just making fun of the makeup but i feel like it was their subtle way of saying i'm ugly. i laughed too but on the inside, i felt like shit.\r\n\r\nalso mom started watching this new show called “The Biggest Loser.” If you can get a prize for being a loser, count me in, lol <sprite name=\"sweat\">",
+      "zh": "亚历克斯和我放学后一起出去玩了。<sprite name=\"heart\"> 艾瑞丝一直说这算约会，可我们俩谁都没提过“约会”这两个字，所以我总觉得不算。但我好希望这就是约会啊 ajs;dfkasfj 对，我好丢人 <sprite name=\"cry\">\n\r\n这是我第一次这么认真地喜欢上一个人，紧张得要命。比我漂亮的女生多得是，比如布鲁克、克里斯蒂娜，他完全可以和她们在一起。而我永远都是说话会被盖过去的那一个，永远都是走在人行道上被挤到人群最后面的那一个。不管我怎么努力，我都只是备选项，或者干脆根本不在考虑范围之内。\r\n\r\n去年夏天，艾瑞丝在家办了一场女生过夜派对，我本来超期待的，因为大家要互相打扮化妆。每个人做完头发、化完妆都漂亮极了。轮到我的时候，有个女生想给我化妆，但因为我的眼型，整个眼皮全被黑色眼线糊满了。另一个女生指着我叫我小浣熊，大家都笑成一团。我知道她们只是在拿那个妆开玩笑，可我总觉得，那是她们在拐弯抹角地说我丑。我也跟着笑了，但心里难受得要死。\r\n\r\n还有，我妈最近开始看一档新节目，叫《减肥达人》（原名直译“头号输家”）。要是当输家都能拿奖，那算我一个，哈哈 <sprite name=\"sweat\">"
+    },
+    {
+      "index": 7,
+      "term": "ALEX'S PHOTO GALLERY",
+      "en": "ALEX'S PHOTO GALLERY",
+      "zh": "亚历克斯的照片图库"
+    },
+    {
+      "index": 8,
+      "term": "Access your kid's web history and monitor their computer usage without them knowing",
+      "en": "Access your kid's web history\nand monitor their computer\nusage without them knowing",
+      "zh": "在不被孩子察觉的情况下，\n查看他们的网页浏览历史\n并监控电脑使用情况"
+    },
+    {
+      "index": 9,
+      "term": "Add to wishlist",
+      "en": "Add to wishlist ",
+      "zh": "添加至愿望单"
+    },
+    {
+      "index": 10,
+      "term": "Address",
+      "en": "Address",
+      "zh": "地址"
+    },
+    {
+      "index": 11,
+      "term": "Album",
+      "en": "Album",
+      "zh": "专辑"
+    },
+    {
+      "index": 12,
+      "term": "Alex",
+      "en": "Alex",
+      "zh": "亚历克斯"
+    },
+    {
+      "index": 13,
+      "term": "Alex pics from the museum! 03 03 2004 Dear Alex, i had a good time too! thanks 4 sending me this...",
+      "en": "<b>Alex\n<size=80%><color=#D96CD8>pics from the museum!\t\t \t03/03/2004</b>\n<color=#676767>Dear Alex, i had a good time too! thanks 4 sending me this...",
+      "zh": "<b>亚历克斯\n<size=80%><color=#D96CD8>博物馆的照片！\t\t \t03/03/2004</b>\n<color=#676767>亲爱的亚历克斯，我也玩得很开心！谢谢你把这张发给我……"
+    },
+    {
+      "index": 14,
+      "term": "Ambient Volume",
+      "en": "Ambient Volume",
+      "zh": "环境音量"
+    },
+    {
+      "index": 15,
+      "term": "Are you ready to take your beauty to the next level?",
+      "en": "Are you ready to take your  beauty to the next level?",
+      "zh": "你准备好让自己的美丽迈向新高度了吗？"
+    },
+    {
+      "index": 16,
+      "term": "Artist",
+      "en": "Artist",
+      "zh": "艺人"
+    },
+    {
+      "index": 17,
+      "term": "Audio Player",
+      "en": "Audio Player",
+      "zh": "音频播放器"
+    },
+    {
+      "index": 18,
+      "term": "Back",
+      "en": "Back",
+      "zh": "返回"
+    },
+    {
+      "index": 19,
+      "term": "Brace yourselves guyssss cuz im frickin PISSED -_- sooooo i havent had my first kiss yet, which i know a lot of people might think is embarrassing. i was talking to this guy from my chinese class and somehow we got on the topic of relationships. i told him i d never had a bf had my first kiss and his reaction was, how have you not kissed anyone yet? like, you actually haven't. not once. are you okay or something? i know i shouldn t care but i did. i tried to play it off i just haven t really found anyone i like ut i can t lie, i got really defensive. like, is there something wrong with me bc i haven t kissed anyone or been kissed or whatevr and it just got me thinking about why these stupid expectations seem so big to us. Gotta have ur first kiss by 15, lose your virginity by 16, or else you re a loser. why does it matter? honestly, i haven t done a lot of teenager things like partying or sneaking out or hooking up with guys. i dont really care about things like getting drunk (its cool if other ppl do) but i sometimes do wonder if im missing out on being a real teenager. RE not having a bf, maybe it sounds really dumb and stuff but i still believe in romance. (^_^) i rly want my first iss to be with someone i really like and not some throwaway at a party. maybe with a*** (censored bc i dont want him finding this blog and seeing his name heheh) am i along in thinking this?",
+      "en": "Brace yourselves guyssss cuz im frickin PISSED -_-\r\n\r\nsoo<sprite name=\"party\">ooo i havent had my first kiss yet, which i know a lot of people might think is embarrassing. i was talking to this guy from my chinese class and somehow we got on the topic of relationships. i told him i’d never had a bf/had my first kiss and his reaction was, \"how have you not kissed anyone yet? like, you actually haven't. not once. are you okay or something?\" \n\r\ni know i shouldn’t care but i did. i tried to play it off “i just haven’t really found anyone i like” <sprite name=\"alien\">ut i can’t lie, i got really defensive. like, is there something wrong with me bc i haven’t kissed anyone or been kissed or whatevr\r\n\r\nand it just got me thinking about why these stupid expectations seem so big to us. Gotta have ur first kiss by 15, lose your virginity by 16, or else you’re a loser. why does it matter? honestly, i haven’t done a lot of “teenager” things like partying or sneaking out or hooking up with guys. i dont really care about things like getting drunk (its cool if other ppl do) but i sometimes do wonder if im missing out on being a “real” teenager. \r\n\r\nRE not having a bf, maybe it sounds really dumb and stuff but i still believe in romance. (^_^) i rly want my first <sprite name=\"watermelon\">iss to be with someone i really like and not some throwaway at a party. maybe with a*** (censored bc i dont want him finding this blog and seeing his name heheh)\r\n\nam i along in thinking this?",
+      "zh": "大伙儿坐稳了，因为我现在真是气炸了 -_-\r\n\r\n所——以（s<sprite name=\"party\">oooo），我到现在还没献出初吻，我知道很多人可能会觉得这挺丢脸的。刚才我跟中文课上的一个男生聊天，聊着聊着就扯到了谈恋爱的话题。我跟他说我从来没交过男朋友，也没接过吻，结果他的反应居然是：“你怎么可能还没跟人接过吻？不是吧，真的从来没有过？一次都没有？你没事吧？”\n\r\n我知道我不该往心里去，但我还是在意了。我装作无所谓地说“我只是还没遇到真正喜欢的人”，但（<sprite name=\"alien\">ut）我没法撒谎，我当时一下子就竖起了防备。好像没跟人接过吻、或者没被人亲过什么的，就是我这个人有问题一样。\r\n\r\n这也让我忍不住去想，为什么这些愚蠢的条条框框对我们来说好像天塌了一样大。非得 15 岁之前献出初吻，16 岁之前告别处女之身，不然就是个失败者。这到底有什么关系？说实话，很多“青少年该干的事”我都没干过，像开派对、半夜偷溜出去、跟男生乱搞之类的。我其实压根不在乎喝大酒这种事（别人爱喝那是别人的事），但我有时候确实会怀疑，我是不是错过了当一个“真正的”青少年的感觉。\r\n\r\n至于没谈恋爱这件事，听起来可能挺傻挺天真的，但我依然相信浪漫的爱情。(^_^) 我真的很想把初吻（<sprite name=\"watermelon\">iss）留给一个我真心喜欢的人，而不是派对上随便撞见的什么路人。说不定是 a*** 呢（打码防他哪天搜到这个博客看见自己名字，嘿嘿）。\r\n\r\n只有我一个人这么想吗？"
+    },
+    {
+      "index": 20,
+      "term": "Break through your inner walls. With our sacred sharing circles and our cleansing ritual, become one with your ideal self. We all carry an invisible shadow barriers of self-doubt, hesitation, and fear that keep us from our dream lives. Tell your shadow GOODBYE and awaken your confidence, love, and joy.",
+      "en": "<b>Break through your inner walls</b>. With our sacred sharing circles and our cleansing ritual, become one with your ideal self. We all carry an invisible shadow — barriers of self-doubt, hesitation, and fear — that keep us from our dream lives. Tell your shadow GOODBYE and awaken your confidence, love, and joy.",
+      "zh": "<b>打破你内心的壁垒</b>。在我们的神圣分享圈与净化仪式中，与理想的自我融为一体。我们每个人都背负着一道看不见的阴影——自我怀疑、犹疑不决与恐惧的枷锁——阻挡我们走向梦想中的人生。向你的阴影说再见，唤醒属于你的自信、爱与喜悦。"
+    },
+    {
+      "index": 21,
+      "term": "Buy Now!",
+      "en": "Buy Now!",
+      "zh": "立即购买！"
+    },
+    {
+      "index": 22,
+      "term": "COMMENTS AND TESTIMONIALS",
+      "en": "COMMENTS AND TESTIMONIALS",
+      "zh": "评论与留言"
+    },
+    {
+      "index": 23,
+      "term": "Cam",
+      "en": "Cam",
+      "zh": "卡姆"
+    },
+    {
+      "index": 24,
+      "term": "Charlotte READ THIS IF YOU VALUE YOUR LIFE 04 19 2004 Hello, my name is Laura Smith. I am only 9 years old. By the...",
+      "en": "<b>Charlotte\n<size=80%><color=#D96CD8>READ THIS IF YOU VALUE YOUR LIFE\t \t04/19/2004</b>\n<color=#676767>Hello, my name is Laura Smith. I am only 9 years old. By the...",
+      "zh": "<b>夏洛特\n<size=80%><color=#D96CD8>珍惜生命就点开看\t \t04/19/2004</b>\n<color=#676767>你好，我叫劳拉·史密斯。我今年只有 9 岁。当你……"
+    },
+    {
+      "index": 25,
+      "term": "Chicago",
+      "en": "Chicago",
+      "zh": "Chicago",
+      "keep_original": true
+    },
+    {
+      "index": 26,
+      "term": "Cloudroad",
+      "en": "Cloudroad",
+      "zh": "Cloudroad",
+      "keep_original": true
+    },
+    {
+      "index": 27,
+      "term": "Connect with your friends, share what you love, and build a community of like-minded people. Join Palster for free!",
+      "en": "Connect with your friends, share what you love, and build a community of like-minded people. Join Palster for free!",
+      "zh": "与好友保持联系，分享你的热爱，结识志同道合的伙伴。免费加入 Palster！"
+    },
+    {
+      "index": 28,
+      "term": "Continue",
+      "en": "Continue",
+      "zh": "继续"
+    },
+    {
+      "index": 29,
+      "term": "Corey",
+      "en": "Corey",
+      "zh": "科里"
+    },
+    {
+      "index": 30,
+      "term": "CyberSecurity Reimagined",
+      "en": "CyberSecurity\n<color=#ff9a00>Reimagined",
+      "zh": "网络安全\n<color=#ff9a00>全新重塑"
+    },
+    {
+      "index": 31,
+      "term": "DECEMBER 15, 2003 lilypad89: hai wassup? irislovesdogs: nm just drawing :)) irislovesdogs: i have big news . lilypad89: ???? omg tell meeeeee irislovesdogs: cam asked me out >_> lilypad89: OMFG WHATTTTT omg omg and U SAID YES right? *screaming* irislovesdogs: maybe XD irislovesdogs: ok i said yes lol lilypad89: omg YAY IM SO HAPPY FOR YOU!! cam better treat u right or he s going to face my wrath irislovesdogs: wow LOL ty 4 protecting me, my swordswoman ) im excited!!!! might see mean girls next weekend lilypad89: luckkyyy :( mom said its too adult but tell me how it goes!! irislovesdogs: omg I will!! gtg hw JANUARY 5, 2004 irislovesdogs: i have BIG news .. me and cam r official now xD lilypad89: YAYYYY U GUYS R SO CUTE OMGGGGGG lilypad89: when will it be my turn :( lilypad89: forever alone bc im ugly *sigh* irislovesdogs: what about alex?? hes in love with you lol if he doesnt marry you i will ) irislovesdogs: also girl wtf ur not ugly. dont say that about my best friend < 3 lilypad89: trust me he doesn t _ and remember when laurence called me pancake face? irislovesdogs: lily stfu yes alex does and ur GORGE. laurence is a piece of s*** and his opinion doesnt matter lilypad89: i know but why would he say it if he didn t mean it? ugh i h8 him irislovesdogs: sameeee lol hangout 2nite?? i wanna tell you about me and cam and show you my new art piece! lilypad89: i canttttt cuz mom is taking me to a radiant path meeting thing. lilypad89: let's hang trmrw tho! gtg 4 the meeting irislovesdogs: before you go, i finally finished ur playlist. don't change the order of the songs! it'll remind you of my fav photo of you ) APRIL 25, 2004 irislovesdogs: im CRAVING a burger X( wanna get dinner later? lilypad89: sry, no more fast food b4 the retreat irislovesdogs: k lilypad89: what? irislovesdogs: idk we barely hang out anymore and now ur acting weird with the retreat lilypad89: by being healthy? irislovesdogs: but ur not, tho irislovesdogs: u dont bring lunch to school irislovesdogs: ur obsessed with everything Seraphine says irislovesdogs: also u look so skinny now. thats not being healthy lilypad89: im fine. the prep work is intense to show im committed to getting better lilypad89: and whats wrong with being skinny? i look good for once lilypad89: i want to be the cool, pretty girl like u and seraphine wants to help get me there. irislovesdogs: lily ur literally the coolest, prettiest girl i know. irislovesdogs: also ??? you never told any of this to me b4 lilypad89: didnt wanna be a burden. u got cam to worry about now. lilypad89: i wish u d give Seraphine a chance. meet us this weekend! irislovesdogs: i cant dude. i told mom and she says Seraphine is not a good person. she wont let me lilypad89: WTF? u h8 ur mom tho y did u tell her? irislovesdogs: maybe its all in my head but i dont like seraphine lilypad89: you met her 1 TIME omg wtf lilypad89: why dont u understand shes HELPING me??? irislovesdogs: can you please try to see it from my perspective? lilypad89: k",
+      "en": "<align=\"center\"><size=75%><color=\"grey\">DECEMBER 15, 2003</color></size></align>\r\n<color=blue><b>irislovesdogs</b></color>: yo wassup?\r\n<color=red><b>lilypad89</b></color>: reading the kite runner :) it’s soooo good\r\n<color=blue><b>irislovesdogs</b></color>: i have big news….\r\n<color=red><b>lilypad89</b></color>:  ????\r\n<color=blue><b>irislovesdogs</b></color>: cam asked me out\r\n<color=red><b>lilypad89</b></color>:  OMFG DID YOU SAY YES \r\n<color=blue><b>irislovesdogs</b></color>: …maybe XD\r\n<color=blue><b>irislovesdogs</b></color>: ok i said yes lol\r\n<color=red><b>lilypad89</b></color>:  omg YAY IM SO HAPPY FOR YOU!! cam better treat u right or he’s going to face my wrath\r\n<color=blue><b>irislovesdogs</b></color>: wow LOL ty 4 protecting me, my swordswoman ;) im excited!!!! might see mean girls next weekend\r\n<color=red><b>lilypad89</b></color>:  lucky, my mom won’t let me but tell me how it goes!! \r\n<color=blue><b>irislovesdogs</b></color>: omg I will!! gtg hw\r\n<align=\"center\"><size=75%><color=\"grey\">JANUARY 5, 2004</color></size></align>\r\n<color=blue><b>irislovesdogs</b></color>: i have BIG news….. cam asked me to be his gf\r\n<color=red><b>lilypad89</b></color>:  YAYYYY U GUYS are SO CUTE OMGGGGGG\r\n<color=red><b>lilypad89</b></color>:  when will it be my turn :(\r\n<color=red><b>lilypad89</b></color>:  forever alone bc im ugly *sigh*\r\n<color=blue><b>irislovesdogs</b></color>: what about alex?? hes in love with you lol if he doesnt marry you i will ;)\r\n<color=blue><b>irislovesdogs</b></color>: also girl wtf ur not ugly. dont say that about my best friend </3\r\n<color=red><b>lilypad89</b></color>:  trust me he doesn’t. and remember when laurence called me pancake face?\r\n<color=blue><b>irislovesdogs</b></color>: lily stfu yes alex does and ur GORGEOUS. laurence is a piece of shit and his opinion doesnt matter\r\n<color=red><b>lilypad89</b></color>: yeah but why would he say it if he didn’t mean it? i wasn’t even mad when he told me, if anything relieved. like finally someone is being honest about the way i look.\r\n<color=blue><b>irislovesdogs</b></color>: laurence is only saying that cuz he has no life. DO NOT LISTEN TO HIM. anyway, are you free tn?  i wanna tell you about me and cam and show you my new art piece!\r\n<color=red><b>lilypad89</b></color>:  i canttttt cuz mom is taking me to a radiant path meeting thing.\r\n<color=red><b>lilypad89</b></color>: let's hang trmrw tho! gtg 4 the meeting\r\n<color=blue><b>irislovesdogs</b></color>: before you go, i finally finished ur playlist. don't change the order of the songs! it'll remind you of my fav photo of you ;)\r\n<align=\"center\"><size=75%><color=\"grey\">APRIL 25, 2004</color></size></align>\r\n<color=blue><b>irislovesdogs</b></color>: im soooo hungry, wanna get a burger later?\r\n<color=red><b>lilypad89</b></color>:  sorry, i can’t have fast food before the retreat\r\n<color=blue><b>irislovesdogs</b></color>: ….k\r\n<color=red><b>lilypad89</b></color>:  what?\r\n<color=blue><b>irislovesdogs</b></color>: idk we barely hang out anymore and now ur acting weird with the retreat\r\n<color=red><b>lilypad89</b></color>:  by being healthy?\r\n<color=blue><b>irislovesdogs</b></color>: no, cuz ur not\r\n<color=blue><b>irislovesdogs</b></color>: u dont bring lunch to school\r\n<color=blue><b>irislovesdogs</b></color>: ur obsessed with everything Seraphine says\r\n<color=blue><b>irislovesdogs</b></color>: also u look so skinny now. thats not “being healthy”\r\n<color=red><b>lilypad89</b></color>:  im fine. the prep work is intense to show im committed to getting better\r\n<color=red><b>lilypad89</b></color>:  and whats wrong with being skinny? i look good for once and seraphine is helping me.\r\n<color=blue><b>irislovesdogs</b></color>: lily you were pretty then and you are pretty now. this has nothing to do with that.\r\n<color=blue><b>irislovesdogs</b></color>: why have you been ignoring me?\r\n<color=red><b>lilypad89</b></color>:  didnt wanna be a burden. u got cam to worry about now. \r\n<color=red><b>lilypad89</b></color>:  i wish u’d give Seraphine a chance. meet us this weekend!\r\n<color=blue><b>irislovesdogs</b></color>: i cant dude. i told mom and she says Seraphine is not a good person. she wont let me\r\n<color=red><b>lilypad89</b></color>:  WTF? u hate ur mom tho y did u tell her?\r\n<color=blue><b>irislovesdogs</b></color>: maybe its all in my head but i dont like seraphine\r\n<color=red><b>lilypad89</b></color>:  you met her 1 TIME omg wtf\r\n<color=red><b>lilypad89</b></color>:  why dont u understand shes HELPING me???\r\n<color=blue><b>irislovesdogs</b></color>: can you please try to see it from my perspective?\r\n<color=red><b>lilypad89</b></color>:  k\r",
+      "zh": "<align=\"center\"><size=75%><color=\"grey\">2003年12月15日</color></size></align>\r\n<color=blue><b>irislovesdogs</b></color>：哟，干嘛呢？\r\n<color=red><b>lilypad89</b></color>：在看《追风筝的人》（The Kite Runner） :) 超——级好看\r\n<color=blue><b>irislovesdogs</b></color>：我有个大消息……\r\n<color=red><b>lilypad89</b></color>：？？？？\r\n<color=blue><b>irislovesdogs</b></color>：卡姆约我出去玩了\r\n<color=red><b>lilypad89</b></color>：我的天啊你答应了吗\r\n<color=blue><b>irislovesdogs</b></color>：……可能吧 XD\r\n<color=blue><b>irislovesdogs</b></color>：好啦我答应了哈哈\r\n<color=red><b>lilypad89</b></color>：天哪太棒了！！我真替你开心！！卡姆最好好好对你，不然他就等着承受我的怒火吧\r\n<color=blue><b>irislovesdogs</b></color>：哇哈哈谢谢你罩着我，我的女侠 ;) 我好激动！！！！下周末可能会去看《贱女孩》\r\n<color=red><b>lilypad89</b></color>：真羡慕，我妈不让我看，不过你看完一定要跟我讲！！\r\n<color=blue><b>irislovesdogs</b></color>：那必须的！！先闪了，写作业去\r\n<align=\"center\"><size=75%><color=\"grey\">2004年1月5日</color></size></align>\r\n<color=blue><b>irislovesdogs</b></color>：我有个超大的消息……卡姆问我要不要当他女朋友了\r\n<color=red><b>lilypad89</b></color>：耶——！！你们俩也太甜了吧天哪啊啊啊\r\n<color=red><b>lilypad89</b></color>：什么时候才能轮到我呀 :(\r\n<color=red><b>lilypad89</b></color>：注定孤独终老，因为我太丑了 *叹气*\r\n<color=blue><b>irislovesdogs</b></color>：那亚历克斯呢？？他明明迷死你了哈哈，他要是不娶你我就娶你 ;)\r\n<color=blue><b>irislovesdogs</b></color>：还有姐妹搞什么鬼你才不丑。不许这么说我最好的朋友 </3\r\n<color=red><b>lilypad89</b></color>：相信我他真没有。你还记得劳伦斯叫我大饼脸吗？\r\n<color=blue><b>irislovesdogs</b></color>：莉莉你快闭嘴，亚历克斯绝对喜欢你，而且你超美的。劳伦斯就是个人渣，他的鬼话根本不值一提\r\n<color=red><b>lilypad89</b></color>：话是这么说，可他要不是真心这么觉得，干嘛那么说呢？他跟我说的时候我甚至都没生气，反而松了口气。好像终于有人肯对我长什么样说句实话了。\r\n<color=blue><b>irislovesdogs</b></color>：劳伦斯那么说纯粹是因为他自己闲得发慌。千万别听他瞎扯。对了，你今晚有空吗？我想跟你聊聊我和卡姆，还想给你看我新画的画！\r\n<color=red><b>lilypad89</b></color>：我实在去不了啦，我妈要带我去参加一个叫光耀之路的聚会什么的。\r\n<color=red><b>lilypad89</b></color>：不过明天咱们一起玩吧！我得先去那个聚会了\r\n<color=blue><b>irislovesdogs</b></color>：走之前跟你说一声，你的歌单我终于做完啦。千万别打乱曲目顺序！它会让你想起我最喜欢的那张你的照片 ;)\r\n<align=\"center\"><size=75%><color=\"grey\">2004年4月25日</color></size></align>\r\n<color=blue><b>irislovesdogs</b></color>：我饿——死了，待会儿去吃汉堡吗？\r\n<color=red><b>lilypad89</b></color>：抱歉，去静修营之前我不能再吃快餐了\r\n<color=blue><b>irislovesdogs</b></color>：……行吧\r\n<color=red><b>lilypad89</b></color>：怎么了？\r\n<color=blue><b>irislovesdogs</b></color>：说不上来，咱们现在几乎都不一起玩了，而且为了那个静修营你整个人都怪怪的\r\n<color=red><b>lilypad89</b></color>：变得更健康也算怪？\r\n<color=blue><b>irislovesdogs</b></color>：不是，因为你根本就不健康\r\n<color=blue><b>irislovesdogs</b></color>：你连午饭都不带去学校了\r\n<color=blue><b>irislovesdogs</b></color>：塞拉菲娜说什么你都魔怔似的听进去\r\n<color=blue><b>irislovesdogs</b></color>：而且你现在瘦得吓人。那不叫“健康”\r\n<color=red><b>lilypad89</b></color>：我没事。营前准备本来就强度很高，这样才能证明我是真心想变好的\r\n<color=red><b>lilypad89</b></color>：再说瘦一点有什么不好？我头一次觉得自己挺好看的，而且塞拉菲娜是在帮我。\r\n<color=blue><b>irislovesdogs</b></color>：莉莉，你以前就漂亮，现在也漂亮。这根本不是漂不漂亮的事。\r\n<color=blue><b>irislovesdogs</b></color>：你为什么一直躲着我？\r\n<color=red><b>lilypad89</b></color>：我不想给你添麻烦。你现在还有卡姆要顾着呢。\r\n<color=red><b>lilypad89</b></color>：我真希望你能给塞拉菲娜一个机会。这周末来见见我们吧！\r\n<color=blue><b>irislovesdogs</b></color>：我真去不了啊姐妹。我跟我妈说了，她说塞拉菲娜不是什么好人，不让我去\r\n<color=red><b>lilypad89</b></color>：搞什么鬼？你平时不是最讨厌你妈吗，干嘛跟她说？\r\n<color=blue><b>irislovesdogs</b></color>：也许是我多心了，但我就是不喜欢塞拉菲娜\r\n<color=red><b>lilypad89</b></color>：你才见过她一次好吗，什么鬼\r\n<color=red><b>lilypad89</b></color>：你怎么就是不明白她是在帮我呢？？？\r\n<color=blue><b>irislovesdogs</b></color>：你能不能试着站在我的角度想想？\r\n<color=red><b>lilypad89</b></color>：嗯\r"
+    },
+    {
+      "index": 32,
+      "term": "Dancing On My Own",
+      "en": "Dancing On My Own",
+      "zh": "Dancing On My Own",
+      "keep_original": true
+    },
+    {
+      "index": 33,
+      "term": "Dear Mama",
+      "en": "Dear Mama",
+      "zh": "Dear Mama",
+      "keep_original": true
+    },
+    {
+      "index": 34,
+      "term": "Delete",
+      "en": "Delete",
+      "zh": "删除"
+    },
+    {
+      "index": 35,
+      "term": "Demon Days",
+      "en": "Demon Days",
+      "zh": "Demon Days",
+      "keep_original": true
+    },
+    {
+      "index": 36,
+      "term": "Dr. Whitmore was part of the first Radiant Retreat and went all in on Seraphine s teachings, transforming into his best and happiest self. Through The Radiant path, he was able to start her own medical practice in Thousand Oaks, California. He joined The Radiant Path team to ensure our community members are in their ideal health.",
+      "en": "Dr. Whitmore was part of the first Radiant Retreat and went all in on Seraphine’s teachings, transforming into his best and happiest self. Through The Radiant Path, he started his own medical practice in Thousand Oaks, California. He joined The Radiant Path team to help our community members reach their health goals.",
+      "zh": "惠特莫尔医生曾参与首届光耀静修营，全身心践行塞拉菲娜的教导，蜕变成了最优秀、最幸福的自己。借助光耀之路的力量，他在加利福尼亚州千橡市创办了自己的诊所。他加入光耀之路团队，致力于帮助我们的社群成员实现健康目标。"
+    },
+    {
+      "index": 37,
+      "term": "Draft palster password 02 01 2004 my crush's name + my cat's age",
+      "en": "<b>Draft\n<size=80%><color=#D96CD8>palster password\t\t \t\t 02/01/2004</b>\n<color=#676767>my crush's name + my cat's age",
+      "zh": "<b>草稿\n<size=80%><color=#D96CD8>Palster 密码\t\t \t\t 02/01/2004</b>\n<color=#676767>暗恋对象的名字 + 我家猫的年龄"
+    },
+    {
+      "index": 38,
+      "term": "Drafts",
+      "en": "Drafts",
+      "zh": "草稿箱"
+    },
+    {
+      "index": 39,
+      "term": "Duration",
+      "en": "Duration",
+      "zh": "时长"
+    },
+    {
+      "index": 40,
+      "term": "Elephant",
+      "en": "Elephant",
+      "zh": "Elephant",
+      "keep_original": true
+    },
+    {
+      "index": 41,
+      "term": "Email",
+      "en": "Email",
+      "zh": "邮件"
+    },
+    {
+      "index": 42,
+      "term": "Embrace your radiant potential and transform into the most harmonious version of yourself.",
+      "en": "Embrace your radiant potential and transform into the most harmonious version of yourself.",
+      "zh": "拥抱你的光耀潜能，蜕变成最和谐美好的自己。"
+    },
+    {
+      "index": 43,
+      "term": "Enable Webcam",
+      "en": "Enable Webcam",
+      "zh": "启用摄像头"
+    },
+    {
+      "index": 44,
+      "term": "Enter",
+      "en": "Enter",
+      "zh": "确认"
+    },
+    {
+      "index": 45,
+      "term": "Enter code...",
+      "en": "Enter code...",
+      "zh": "输入密码……"
+    },
+    {
+      "index": 46,
+      "term": "Enter password...",
+      "en": "Enter password...",
+      "zh": "输入密码……"
+    },
+    {
+      "index": 47,
+      "term": "Everything",
+      "en": "Everything",
+      "zh": "Everything",
+      "keep_original": true
+    },
+    {
+      "index": 48,
+      "term": "FEBRUARY 12, 2004 alexfob4eva: Hey :) it s alex haha lilypad89: hai!! whats up :) alexfob4eva: chillin and listening to music wby :3 lilypad89: hw *sighs* :( watchu listening to alexfob4eva: two weeks by grizzly bear lilypad89: no way i looooove that song!!! alexfob4eva: really?? you have good taste :D lilypad89: haha thanks :) you too alexfob4eva: ik this is really random lol but u wanna hangout sometime? lilypad89: ya! iris and i might go 2 the mall if u wanna join alexfob4eva: that sounds fun but i was thinking just us 2? Haha :3 lilypad89: ooooh rly? that sounds fun. where? alexfob4eva: mb go to a museum? or whatever is good with you lilypad89: ya id be down 4 a museum alexfob4eva: lets do it then :3 im excited lol lilypad89: kk, gtg sleep. Night! alexfob4eva: night <3 MARCH 3, 2004 alexfob4eva: good morning <3 lilypad89: morningggg :) alexfob4eva: hey last weekend was rly fun, we should hang out again :3 ur rly cool lilypad89: nahhhh ur the only cool one here lilypad89: ive been busy lately, stuff with my mom lol but yes lets do it xD JUNE 4, 2004 alexfob4eva: hey just wanted to see how u r? ur not answering ur phone and i dont c u at skool anymore... alexfob4eva: u still wanna hang again sometime? JUNE 10, 2004 alexfob4eva: iris told me you moved alexfob4eva: wish u told me. u ok?",
+      "en": "<align=\"center\"><size=75%><color=\"grey\">FEBRUARY 12, 2004</color></size></align>\n<color=blue><b>alexfob4eva</b></color>: Hey :) it’s alex haha\r\n<color=red><b>lilypad89</b></color>:  hai!! whats up :)\n<color=blue><b>alexfob4eva</b></color>: chillin and listening to music wby :3\r\n<color=red><b>lilypad89</b></color>:  hw *sighs* :( watchu listening to\r\n<color=blue><b>alexfob4eva</b></color>: two weeks by grizzly bear \r\n<color=red><b>lilypad89</b></color>:  no way i looooove that song!!!\r\n<color=blue><b>alexfob4eva</b></color>: really?? you have good taste :D \r\n<color=red><b>lilypad89</b></color>:  haha thanks :) you too\r\n<color=blue><b>alexfob4eva</b></color>: ik this is really random lol but u wanna hangout sometime?\r\n<color=red><b>lilypad89</b></color>:  ya! iris and i might go 2 the mall if u wanna join\r\n<color=blue><b>alexfob4eva</b></color>: that sounds fun but i was thinking just us 2? Haha :3\r\n<color=red><b>lilypad89</b></color>:  ooooh rly? that sounds fun. where?\r\n<color=blue><b>alexfob4eva</b></color>: mb go to a museum? or whatever is good with you \r\n<color=red><b>lilypad89</b></color>:  ya id be down 4 a museum\r\n<color=blue><b>alexfob4eva</b></color>: lets do it then :3 im excited lol\r\n<color=red><b>lilypad89</b></color>:  kk, gtg sleep. Night!\r\n<color=blue><b>alexfob4eva</b></color>: night <3\r\n<align=\"center\"><size=75%><color=\"grey\">MARCH 3, 2004</color></size></align>\r\n<color=blue><b>alexfob4eva</b></color>: good morning <3\r\n<color=red><b>lilypad89</b></color>:  morningggg :)\n<color=blue><b>alexfob4eva</b></color>: hey last weekend was rly fun, we should hang out again :3 ur rly cool\r\n<color=red><b>lilypad89</b></color>:  nahhhh ur the only cool one here\r\n<color=red><b>lilypad89</b></color>:  ive been busy lately, stuff with my mom lol but yes lets do it xD\r\n\r<align=\"center\"><size=75%><color=\"grey\">JUNE 4, 2004</color></size></align>\n<color=blue><b>alexfob4eva</b></color>: hey just wanted to see how u r? ur not answering ur phone and i dont c u at school anymore... \r\n<color=blue><b>alexfob4eva</b></color>: u still wanna hang again sometime?\r\n\r<align=\"center\"><size=75%><color=\"grey\">JUNE 10, 2004</color></size></align>\n<color=blue><b>alexfob4eva</b></color>: iris told me you moved\r\n<color=blue><b>alexfob4eva</b></color>: wish u told me. u ok?\r\n",
+      "zh": "<align=\"center\"><size=75%><color=\"grey\">2004年2月12日</color></size></align>\n<color=blue><b>alexfob4eva</b></color>：嘿 :) 我是亚历克斯哈哈\r\n<color=red><b>lilypad89</b></color>：嗨！！近来怎样 :)\n<color=blue><b>alexfob4eva</b></color>：闲着听歌呢，你呢 :3\r\n<color=red><b>lilypad89</b></color>：写作业 *叹气* :( 你在听什么呀\r\n<color=blue><b>alexfob4eva</b></color>：Grizzly Bear 的 Two Weeks\r\n<color=red><b>lilypad89</b></color>：不会吧我超——级喜欢那首歌！！！\r\n<color=blue><b>alexfob4eva</b></color>：真的吗？？你品味真好 :D\r\n<color=red><b>lilypad89</b></color>：哈哈谢谢 :) 你也是\r\n<color=blue><b>alexfob4eva</b></color>：我知道这样问挺突然的哈哈，不过你什么时候有空一起出来玩吗？\r\n<color=red><b>lilypad89</b></color>：好呀！我和艾瑞丝可能要去逛商场，你要一起吗\r\n<color=blue><b>alexfob4eva</b></color>：听起来挺好玩的，不过我本来想的是就咱俩？哈哈 :3\r\n<color=red><b>lilypad89</b></color>：哦哦真的吗？那听起来挺不错的。去哪儿呀？\r\n<color=blue><b>alexfob4eva</b></color>：去博物馆怎么样？或者你想去哪儿都行\r\n<color=red><b>lilypad89</b></color>：好呀，去博物馆我很乐意\r\n<color=blue><b>alexfob4eva</b></color>：那就这么说定了 :3 好期待哈哈\r\n<color=red><b>lilypad89</b></color>：好嘞，我先睡啦。晚安！\r\n<color=blue><b>alexfob4eva</b></color>：晚安 <3\r\n<align=\"center\"><size=75%><color=\"grey\">2004年3月3日</color></size></align>\r\n<color=blue><b>alexfob4eva</b></color>：早安 <3\r\n<color=red><b>lilypad89</b></color>：早——安 :)\n<color=blue><b>alexfob4eva</b></color>：嘿，上周末玩得真开心，咱们以后再一起出来玩吧 :3 你人真酷\r\n<color=red><b>lilypad89</b></color>：哪有——酷的人明明只有你一个好不好\r\n<color=red><b>lilypad89</b></color>：最近挺忙的，是我妈那边的一些事哈哈，不过好呀咱们再约 xD\r\n\r<align=\"center\"><size=75%><color=\"grey\">2004年6月4日</color></size></align>\n<color=blue><b>alexfob4eva</b></color>：嘿，就想问问你最近还好吗？你一直没接电话，在学校也见不到你了……\r\n<color=blue><b>alexfob4eva</b></color>：你还想以后再一起出来玩吗？\r\n\r<align=\"center\"><size=75%><color=\"grey\">2004年6月10日</color></size></align>\n<color=blue><b>alexfob4eva</b></color>：艾瑞丝跟我说你搬家了\r\n<color=blue><b>alexfob4eva</b></color>：真希望你能告诉我一声。你还好吗？\r\n"
+    },
+    {
+      "index": 49,
+      "term": "FEBRUARY 18, 2004 scorpiobby45: hey its stephanie. did u do the calc hmwk tonight? lilypad89: yea wassup scorpiobby45: do u know the answer to question 12?? lilypad89: its 25 cause u do integration by parts twice then simplify scorpiobby45: omg ur a lifesaver, ty!!!",
+      "en": "<align=\"center\"><size=75%><color=\"grey\">FEBRUARY 18, 2004</color></size></align>\n<color=blue><b>scorpiobby45</b></color>: hey its stephanie. did u do the calc hmwk tonight?\r\n<color=red><b>lilypad89</b></color>:  yea wassup\r\n<color=blue><b>scorpiobby45</b></color>: do u know the answer to question 12??\r\n<color=red><b>lilypad89</b></color>:  its 25 cause u do integration by parts twice then simplify\r\n<color=blue><b>scorpiobby45</b></color>: omg ur a lifesaver, ty!!!\r",
+      "zh": "<align=\"center\"><size=75%><color=\"grey\">2004年2月18日</color></size></align>\n<color=blue><b>scorpiobby45</b></color>：嘿，我是斯蒂芬妮。今晚的微积分作业你写了没？\r\n<color=red><b>lilypad89</b></color>：写了，怎么啦\r\n<color=blue><b>scorpiobby45</b></color>：第 12 题的答案你知道吗？？\r\n<color=red><b>lilypad89</b></color>：是 25，用两次分部积分再化简就行\r\n<color=blue><b>scorpiobby45</b></color>：天哪你简直是我的救命恩人，谢啦！！！\r"
+    },
+    {
+      "index": 50,
+      "term": "FUCK YOUR MOM lets use this when we need to say something just between us or to discuss our plans for world destruction MUAHAHHHAHAH XD",
+      "en": "FUCK YOUR MOM\nlets use this when we need to say something just between us\nor to discuss our plans for world destruction MUAHAHHHAHAH XD\n",
+      "zh": "你妈真他妈离谱\n以后咱俩要说悄悄话就来这里聊\n或者拿来商量我们的毁灭世界大计 哇哈哈哈哈哈 XD\n"
+    },
+    {
+      "index": 51,
+      "term": "Favorite",
+      "en": "Favorite",
+      "zh": "收藏夹"
+    },
+    {
+      "index": 52,
+      "term": "Find your true power.",
+      "en": "Find your true power.",
+      "zh": "发掘你真正的力量。"
+    },
+    {
+      "index": 53,
+      "term": "Float On - Modest Mouse Chicago - Sufjan Stevens Us - Regina Spektor Someday - The Strokes New Slang - The Shins",
+      "en": "Float On - Modest Mouse\nChicago - Sufjan Stevens\nUs - Regina Spektor\nSomeday - The Strokes\nNew Slang - The Shins",
+      "zh": "Float On - Modest Mouse\nChicago - Sufjan Stevens\nUs - Regina Spektor\nSomeday - The Strokes\nNew Slang - The Shins",
+      "keep_original": true
+    },
+    {
+      "index": 54,
+      "term": "For dedicated community members, we offer a select few access to The Radiant Retreat, the ultimate escape to undergo a transformation you can only get here. Join us for a magical weekend where fitness, mindfulness, and spirituality meet to bring out a more gorgeous, stronger YOU!",
+      "en": "For dedicated community members, we offer a select few access to The Radiant Retreat, the ultimate escape to undergo a transformation you can only get here. Join us for a magical weekend where fitness, mindfulness, and spirituality meet to bring out a more gorgeous, stronger YOU!",
+      "zh": "针对虔诚投入的社群成员，我们仅向少数受邀者开放光耀静修营——一场唯有在此方能体验的终极蜕变之旅。加入我们，共度一个将体能塑形、正念冥想与灵性修习融为一体的神奇周末，唤醒更迷人、更强大的自己！"
+    },
+    {
+      "index": 55,
+      "term": "Frequently Asked Questions:",
+      "en": "Frequently Asked Questions:",
+      "zh": "常见问题："
+    },
+    {
+      "index": 56,
+      "term": "From: emilyzheng08@gmail.com To: @gmail.com Subject line: Re: How are you?",
+      "en": "<b>From</b>: emilyzheng08@gmail.com\n<b>To</b>: [adminname]@gmail.com\n<b>Subject line</b>: Re: How are you?",
+      "zh": "<b>发件人</b>：emilyzheng08@gmail.com\n<b>收件人</b>：[adminname]@gmail.com\n<b>主题</b>：回复：最近怎么样？"
+    },
+    {
+      "index": 57,
+      "term": "From: irislovesdogs6@hotmail.com To: lilypad088@hotmail.com Subject line: (no subject)",
+      "en": "<b>From</b>: irislovesdogs6@hotmail.com\n<b>To</b>: lilypad088@hotmail.com\n<b>Subject line</b>: (no subject)",
+      "zh": "<b>发件人</b>：irislovesdogs6@hotmail.com\n<b>收件人</b>：lilypad088@hotmail.com\n<b>主题</b>：（无主题）"
+    },
+    {
+      "index": 58,
+      "term": "From: irislovesdogs6@hotmail.com To: lilypad088@hotmail.com Subject line: Re: LISTEN TO THIS SONG",
+      "en": "<b>From</b>: irislovesdogs6@hotmail.com\n<b>To</b>: lilypad088@hotmail.com\n<b>Subject line</b>: Re: LISTEN TO THIS SONG",
+      "zh": "<b>发件人</b>：irislovesdogs6@hotmail.com\n<b>收件人</b>：lilypad088@hotmail.com\n<b>主题</b>：回复：快听这首歌"
+    },
+    {
+      "index": 59,
+      "term": "From: irislovesdogs6@hotmail.com To: lilypad088@hotmail.com Subject line: Re: im moving...",
+      "en": "<b>From</b>: irislovesdogs6@hotmail.com \n<b>To</b>: lilypad088@hotmail.com\n<b>Subject line</b>: Re: im moving...",
+      "zh": "<b>发件人</b>：irislovesdogs6@hotmail.com\n<b>收件人</b>：lilypad088@hotmail.com\n<b>主题</b>：回复：我要搬家了……"
+    },
+    {
+      "index": 60,
+      "term": "From: lilypad088@hotmail.com To: Subject line: palster password",
+      "en": "<b>From</b>: lilypad088@hotmail.com\n<b>To</b>: \r\n<b>Subject line</b>: palster password",
+      "zh": "<b>发件人</b>：lilypad088@hotmail.com\n<b>收件人</b>：\r\n<b>主题</b>：Palster 密码"
+    },
+    {
+      "index": 61,
+      "term": "From: lilypad088@hotmail.com To: alexoutboy@hotmail.com Subject line: pics from the museum!",
+      "en": "<b>From</b>: lilypad088@hotmail.com\n<b>To</b>: alexoutboy@hotmail.com\n<b>Subject line</b>: pics from the museum!",
+      "zh": "<b>发件人</b>：lilypad088@hotmail.com\n<b>收件人</b>：alexoutboy@hotmail.com\n<b>主题</b>：博物馆的照片！"
+    },
+    {
+      "index": 62,
+      "term": "From: lilypad088@hotmail.com To: irislovesdogs6@hotmail.com Subject line: Re: hang 2nite??",
+      "en": "<b>From</b>: lilypad088@hotmail.com\n<b>To</b>: irislovesdogs6@hotmail.com\n<b>Subject line</b>: Re: hang 2nite??",
+      "zh": "<b>发件人</b>：lilypad088@hotmail.com\n<b>收件人</b>：irislovesdogs6@hotmail.com\n<b>主题</b>：回复：今晚出来玩吗？？"
+    },
+    {
+      "index": 63,
+      "term": "From: princessofcharlotte@hotmail.com To: lilypad088@hotmail.com Subject line: READ IF YOU VALUE YOUR LIFE",
+      "en": "<b>From</b>: princessofcharlotte@hotmail.com\n<b>To</b>: lilypad088@hotmail.com\n<b>Subject line</b>: READ IF YOU VALUE YOUR LIFE",
+      "zh": "<b>发件人</b>：princessofcharlotte@hotmail.com\n<b>收件人</b>：lilypad088@hotmail.com\n<b>主题</b>：珍惜生命就点开看"
+    },
+    {
+      "index": 64,
+      "term": "From: username@hotmail.com To: emilyzheng08@gmail.com Subject line: How are you?",
+      "en": "<b>From</b>: username@hotmail.com\n<b>To</b>: emilyzheng08@gmail.com\n<b>Subject line</b>: How are you?",
+      "zh": "<b>发件人</b>：username@hotmail.com\n<b>收件人</b>：emilyzheng08@gmail.com\n<b>主题</b>：最近怎么样？"
+    },
+    {
+      "index": 65,
+      "term": "From: welcom@palster.com To: lilypad088@hotmail.com Subject line: Welcome to Palster!",
+      "en": "<b>From</b>: welcom@palster.com\n<b>To</b>: lilypad088@hotmail.com\n<b>Subject line</b>: Welcome to Palster!",
+      "zh": "<b>发件人</b>：welcom@palster.com\n<b>收件人</b>：lilypad088@hotmail.com\n<b>主题</b>：欢迎加入 Palster！"
+    },
+    {
+      "index": 66,
+      "term": "Fullscreen",
+      "en": "Fullscreen",
+      "zh": "全屏"
+    },
+    {
+      "index": 67,
+      "term": "GUIDING YOU TO ETERNAL BEAUTY",
+      "en": "GUIDING YOU TO ETERNAL BEAUTY",
+      "zh": "引领你走向永恒之美"
+    },
+    {
+      "index": 68,
+      "term": "Gallery",
+      "en": "Gallery",
+      "zh": "图库"
+    },
+    {
+      "index": 69,
+      "term": "GirlsOnly",
+      "en": "GirlsOnly",
+      "zh": "GirlsOnly",
+      "keep_original": true
+    },
+    {
+      "index": 71,
+      "term": "Good News for People Who Love Bad News",
+      "en": "Good News for People Who Love Bad News",
+      "zh": "Good News for People Who Love Bad News",
+      "keep_original": true
+    },
+    {
+      "index": 72,
+      "term": "HAIIII <3",
+      "en": "HAIIII <3 ",
+      "zh": "嗨—— <3"
+    },
+    {
+      "index": 73,
+      "term": "HELLO PEEPS! i m lily, and this is my first blog post! on here, i ll be posting my fav music, pictures of me, and my thoughts on random life things. I m gonna look back on this when im older and see how much i ve changed (hello future lily! hope ur rich and famous) i like going on the computer, playing games, dwnloading music off lemonwire, reading yeah that's pretty much it lolz",
+      "en": "HELLO PEEPS! i’m lily, and this is my first blog post! on here, i’ll be posting my fav music, pictures of me, and my thoughts on random life things. I’m gonna look back on this when im older and see how much i’ve changed (hello future lily! hope ur rich and famous) \r\n\r\ni like going on the computer, playing games, d<sprite name=\"party\">wnloading music off lemonwire, reading…yeah that's pretty much it lolz\r",
+      "zh": "哈喽各位！我是莉莉，这是我的第一篇博客！在这里，我会分享我最喜欢的音乐、我的照片，还有我对生活里各种零碎小事的想法。等我长大了再回头看这些，就能看看自己变了多少（你好呀未来的莉莉！希望你又富又出名）。\r\n\r\n我喜欢玩电脑、打游戏、在 Lemonwire 上下载（d<sprite name=\"party\">wnload）音乐、看书……嗯，大概就这些啦哈哈。\r"
+    },
+    {
+      "index": 74,
+      "term": "HEY IRIS VIRUS (idk another rhyme sorryyyy) omg not surprised LOLOL im sooooo ready to graduate so i never have to see her again lol. i haven t even started the project bc i have 5 OTHER CLASSES I ALSO HAVE HOMEWORK FOR -_- i want outtttt also omg i wanna play prince of persia but dont tell my mom or she wont let me over idk if i can come over tonight bc mom is taking me to therapy. maybe after (if your dad picks me up?) bye bye spoon buddyyyyyy wrote: heeeeeey lily-pad!!! :0 whyyy is mrs. hansen only giving us until friday 4 our physics project! she s been such a bitch but also i heard she might b getting divorced?? yiikes 0_o lol anyways whatevs im boreddd wanna come over after dinner? my mom got me prince of persia so u can watch me play on my tv then we can get froyo! iris",
+      "en": "HEY IRIS VIRUS (idk another rhyme sorryyyy) omg not surprised LOLOL im sooooo ready to graduate so i never have to see her again lol. i haven t even started the project bc i have 5 OTHER CLASSES I ALSO HAVE HOMEWORK FOR -_- i want outtttt also omg i wanna play prince of persia but dont tell my mom or she wont let me over idk if i can come over tonight bc mom is taking me to therapy. maybe after (if your dad picks me up?) bye bye spoon buddyyyyyy wrote: heeeeeey lily-pad!!! :0 whyyy is mrs. hansen only giving us until friday 4 our physics project! she s been such a bitch but also i heard she might b getting divorced?? yiikes 0_o lol anyways whatevs im boreddd wanna come over after dinner? my mom got me prince of persia so u can watch me play on my tv then we can get froyo! iris",
+      "zh": "嘿“病毒艾瑞丝”（对不起我想不出别的顺口押韵词了哈哈）天哪一点都不意外哈哈哈，我超——级盼着毕业，那样就再也不用见到她了哈哈。那个课题我连动都还没动，因为我还有另外五门课的作业要写 -_- 我真想逃离这里啊啊！还有天哪我也好想玩《波斯王子》，不过千万别告诉我妈，不然她肯定不让我去你家。今晚我不知道能不能过去，因为我妈要带我去做心理咨询。也许做完之后可以（如果你爸能顺路来接我的话？）拜拜啦勺子搭档（spoon buddy）！！\n\n写道：\n嘿嘿嘿小荷叶莉莉！！！ :0 汉森老师干嘛——只给我们到周五的时间做物理课题啊！她最近简直刻薄死了，不过我也听说她可能要离婚了？？天呐 0_o 哈哈算了不管她了，我好无聊啊，晚饭后要来我家玩吗？我妈给我买了《波斯王子》，你可以看我在电视上打，然后咱们再去吃冻酸奶！\n艾瑞丝"
+    },
+    {
+      "index": 75,
+      "term": "HI!!!! if u found this ur a kool kat hehe its lily and i listen to music and smetimes i even sleep(do i really???). this is where you can learn more about my life and what i like!! if you like what you see, you can follow :) if you dont lie what you see, go away because i don t like you.",
+      "en": "<color=\"blue\">HI!!!! if u found this ur a kool kat hehe\nits lily and i listen to music and s<sprite name=\"party\">metimes i even sleep(do i really???). this is where you can learn more about my life and what i like!!\nif you like what you see, you can follow :) if you dont li<sprite name=\"watermelon\">e what you see, go away because i don’t like you.",
+      "zh": "<color=\"blue\">嗨！！！！能找到这里说明你是个酷猫猫，嘿嘿。\n我是莉莉，我爱听音乐，有时候（s<sprite name=\"party\">metimes）甚至还会睡觉（真的吗？？？）。在这里你可以更了解我的生活和我的喜好！！\n如果你喜欢你看到的内容，欢迎关注 :) 如果你不喜欢（li<sprite name=\"watermelon\">e）你看到的内容，那就走开吧，因为我也不喜欢你。"
+    },
+    {
+      "index": 76,
+      "term": "HIIIII im here lol thank god u made this. ik it sounds crazy but i feel like my mom has this sixth sense about me she knew i hung out w alex last weeknd when i told her i was going to the mall with you",
+      "en": "HIIIII im here lol\nthank god u made this. ik it sounds crazy but i feel like my mom has this sixth sense about me\r\nshe knew i hung out w alex last weeknd when i told her i was going to the mall with you \r\n",
+      "zh": "嗨——我来啦哈哈\n谢天谢地你建了这个聊天室。我知道听起来很疯，但我总觉得我妈对我有什么第六感\r\n上周末我明明骗她说去跟你逛商场，她居然知道我是跟亚历克斯出去玩了\r\n"
+    },
+    {
+      "index": 77,
+      "term": "HOME",
+      "en": "HOME",
+      "zh": "首页"
+    },
+    {
+      "index": 78,
+      "term": "Hello, my name is Laura Smith. I am only 9 years old. By the time you read this, it is too late. I m dead. Thirteen years ago I was killed by my parents because I didn t listen to them. My neck was broken and they told everyone I died from a strange accident. I seek vengeance now. Send this to 15 people in the next 20 minutes if you don t want to die! A girl named Charlotte ignored this message and her parents died in a mysterious accident. The next day, her neck was broken too. You don t want the same fate. Your time starts NOW! Don t disappoint me, Laura",
+      "en": "Hello, my name is Laura Smith. I am only 9 years old. By the time you read this, it is too late. I’m dead. Thirteen years ago I was killed by my parents because I didn’t listen to them. My neck was broken and they told everyone I died from a strange accident. I seek vengeance now. Send this to 15 people in the next 20 minutes if you don’t want to die! A girl named Charlotte ignored this message and her parents died in a mysterious accident. The next day, her neck was broken too. You don’t want the same fate. Your time starts NOW! \r\n\r\nDon’t disappoint me,\r\nLaura",
+      "zh": "你好，我叫劳拉·史密斯。我今年只有 9 岁。当你读到这封信的时候，一切都已经太晚了。我已经死了。十三年前，我因为不听话被父母杀害。他们扭断了我的脖子，却对外谎称我死于一场离奇的意外。现在，我要复仇。如果你不想死，请在接下来的 20 分钟内把这封邮件转发给 15 个人！有个叫夏洛特的女孩无视了这条消息，她的父母就死于一场离奇的意外。第二天，她的脖子也被扭断了。你不会想落得同样的下场。倒计时现在开始！\r\n\r\n别让我失望，\r\n劳拉"
+    },
+    {
+      "index": 79,
+      "term": "Hey ! It's good to hear from you. I definitely gotta visit soon and see the lucky finds lol. How about next week? See ya soon! Hey! We haven t caught up in so long, I hope you re well! As for me, everything s been a little hectic lately. I ve been trying to spruce up my place. Ok, this sounds gross, but did you know you can get a bunch of nice stuff from dumpster diving? I ll show you all my lucky finds when you visit next week! Anyway, I m actually sending this email from an old laptop I got from (you guessed it) a dumpster. It s so old, I was surprised it even turned on. I m gonna see what else is on here lol See you soon,",
+      "en": "Hey [adminname]!\n\nIt's good to hear from you. I definitely gotta visit soon and see the \"lucky finds\" lol. How about next week?\n\nSee ya soon!\n\n\n\nHey!\r\n\r\nWe haven’t caught up in so long, I hope you’re well!\r\n\r\nAs for me, everything’s been a little hectic lately. I’ve been trying to spruce up my place. Ok, this sounds gross, but did you know you can get a bunch of nice stuff from dumpster diving? I’ll show you all my lucky finds when you visit next week!\r\n\r\nAnyway, I’m actually sending this email from an old laptop I got from  (you guessed it) a dumpster. It’s so old, I was surprised it even turned on. I’m gonna see what else is on here lol\r\n\r\nSee you soon,\r\n[adminname]",
+      "zh": "嘿 [adminname]！\n\n收到你的来信真开心。我过阵子一定去你那儿串门，顺便见识一下你说的“宝贝”哈哈。下周怎么样？\n\n回头见！\n\n\n\n嘿！\r\n\r\n好久没联系了，希望你一切都好！\r\n\r\n我这边最近有点手忙脚乱的，一直在忙着收拾打扮新住处。好吧，这话听起来可能有点恶心，但你知道去大垃圾桶里淘货居然能捡到一堆好东西吗？等你下周来玩的时候，我把淘到的宝贝全给你看！\r\n\r\n对了，我发这封邮件用的其实就是一台老旧笔记本电脑，也是从——（你猜对了）大垃圾桶里捡来的。它旧得我都惊讶它居然还能开机。我打算再翻翻里面还有些什么，哈哈。\r\n\r\n回头见，\r\n[adminname]"
+    },
+    {
+      "index": 80,
+      "term": "Hey! We haven t caught up in so long, I hope you re well! As for me, everything s been a little hectic lately. I ve been trying to spruce up my place. Ok, this sounds gross, but did you know you can get a bunch of nice stuff from dumpster diving? I ll show you all my lucky finds when you visit next week! Anyway, I m actually sending this email from an old laptop I got from (you guessed it) a dumpster. It s so old, I was surprised it even turned on. I m gonna see what else is on here lol See you soon, Username",
+      "en": "Hey!\r\n\r\nWe haven’t caught up in so long, I hope you’re well!\r\n\r\nAs for me, everything’s been a little hectic lately. I’ve been trying to spruce up my place. Ok, this sounds gross, but did you know you can get a bunch of nice stuff from dumpster diving? I’ll show you all my lucky finds when you visit next week!\r\n\r\nAnyway, I’m actually sending this email from an old laptop I got from — (you guessed it) a dumpster. It’s so old, I was surprised it even turned on. I’m gonna see what else is on here lol\r\n\r\nSee you soon,\r\nUsername\r",
+      "zh": "嘿！\r\n\r\n好久没联系了，希望你一切都好！\r\n\r\n我这边最近有点手忙脚乱的，一直在忙着收拾打扮新住处。好吧，这话听起来可能有点恶心，但你知道去大垃圾桶里淘货居然能捡到一堆好东西吗？等你下周来玩的时候，我把淘到的宝贝全给你看！\r\n\r\n对了，我发这封邮件用的其实就是一台老旧笔记本电脑，也是从——（你猜对了）大垃圾桶里捡来的。它旧得我都惊讶它居然还能开机。我打算再翻翻里面还有些什么，哈哈。\r\n\r\n回头见，\r\n用户名\r"
+    },
+    {
+      "index": 81,
+      "term": "Hey, Lily! Thanks for joining Palster! Here s your account info for logging in: Email: lilypad088@hotmail.com Do not share your account information with others. Thank you, Palster",
+      "en": "Hey, Lily!\r\n\r\nThanks for joining Palster!\n\r\nHere’s your account info for logging in:\r\nEmail:<color=\"blue\"> lilypad088@hotmail.com<color=\"black\">\n\r\nDo not share your account information with others.\r\n\nThank you,\nPalster",
+      "zh": "嘿，莉莉！\r\n\r\n感谢加入 Palster！\n\r\n以下是你的登录账号信息：\r\n邮箱：<color=\"blue\"> lilypad088@hotmail.com<color=\"black\">\n\r\n请勿向他人泄露你的账号信息。\r\n\n此致，\nPalster"
+    },
+    {
+      "index": 82,
+      "term": "Home > All Categories > Beauty & Fashion > Open Question",
+      "en": "Home > All Categories > Beauty & Fashion > Open Question",
+      "zh": "首页 > 全部分类 > 美容与时尚 > 待解答问题"
+    },
+    {
+      "index": 83,
+      "term": "How did you find this laptop?",
+      "en": "How did you find this laptop?",
+      "zh": "这台笔记本电脑你是从哪儿找到的？"
+    },
+    {
+      "index": 84,
+      "term": "How do I know if The Radiant Path is right for me? Have you ever felt like life would be better if you were more beautiful? Struggling to find love or success? Jealous of those who seemingly live life on easy mode? If you relate to any of these sentiments, the Radiant Path is for you. How do I start The Radiant Path? Download the free Radiant Path introductory e-book, where our leader has graciously shared how she began her divine elegance journey. The Radiant Path hosts weekly classes for Seraphine to connect with and teach community members. This is where your true life begins. How much does The Radiant Path cost? We don t want to limit anyone interested in fulfilling their dream, which is why your first class is free. We also have paid courses plans ranging from $1,111 to $9,999. Contact Dr. Whitmore to learn more about our payment plans.",
+      "en": "<b>How do I know if The Radiant Path is right for me?</b> Have you ever felt like life would be better if you were more beautiful? Struggling to find love or success? Jealous of those who seemingly live life on “easy” mode? If you relate to any of these sentiments, the Radiant Path is for you.\n\n<b>How do I start The Radiant Path?</b> The Radiant Path hosts weekly classes for Seraphine to connect with and teach community members. This is where your true life begins.\n\n<b>How much does The Radiant Path cost?</b> We don’t want to limit anyone interested in fulfilling their dream, which is why your first class is free. We also have paid courses plans ranging from $1,111 to $9,999. Contact Dr. Whitmore to learn more about our payment plans.",
+      "zh": "<b>我怎么知道光耀之路是否适合我？</b>你是否曾觉得，如果自己再漂亮一点，人生就会顺遂得多？是否一直在苦苦寻觅爱情或成功？是否嫉妒那些仿佛天生开启“简单模式”的人？如果你对其中任何一点感同身受，光耀之路就是为你而设。\n\n<b>我该如何开启光耀之路？</b>光耀之路每周都会举办课程，由塞拉菲娜亲自与社群成员交流并授课。你真正的人生，将从这里启程。\n\n<b>光耀之路的费用是多少？</b>我们不愿让任何怀抱梦想的人受限于金钱，因此你的第一节体验课完全免费。此外，我们也提供从 1,111 美元到 9,999 美元不等的付费课程方案。如需了解分期与付款计划，请联系惠特莫尔医生。"
+    },
+    {
+      "index": 85,
+      "term": "I'm not afraid of dying. I'm afraid I haven't been alive enough. Meet Joe Black Female, 16, Single Location: San Gabriel, California Your URL: http: profiles.palster.com lilyh",
+      "en": "“I'm not afraid of dying. I'm afraid I haven't been alive enough.\" — Meet Joe Black\n\n\n<b>Female, 16, Single</b>\n<b>Location</b>: San Gabriel, California\n<b>Your URL</b>:\nhttp://profiles.palster.com/lilyh",
+      "zh": "“我不怕死，我只怕自己活得不够热烈。”——《第六感生死缘》\n\n\n<b>女，16 岁，单身</b>\n<b>所在地</b>：加利福尼亚州圣盖博\n<b>你的网址</b>：\nhttp://profiles.palster.com/lilyh"
+    },
+    {
+      "index": 86,
+      "term": "IRIS",
+      "en": "IRIS",
+      "zh": "艾瑞丝"
+    },
+    {
+      "index": 87,
+      "term": "IRIS'S PHOTO GALLERY",
+      "en": "IRIS'S PHOTO GALLERY",
+      "zh": "艾瑞丝的照片图库"
+    },
+    {
+      "index": 88,
+      "term": "Inbox",
+      "en": "Inbox",
+      "zh": "收件箱"
+    },
+    {
+      "index": 89,
+      "term": "Incorrect code.",
+      "en": "Incorrect code.",
+      "zh": "密码错误。"
+    },
+    {
+      "index": 90,
+      "term": "Iris",
+      "en": "Iris",
+      "zh": "艾瑞丝"
+    },
+    {
+      "index": 91,
+      "term": "Iris (no subject) 06 10 2004 To Lily's mom, I know you are going to read this. Please let...",
+      "en": "<b>Iris\n<size=80%><color=#D96CD8>(no subject)\t\t \t\t 06/10/2004</b>\n<color=#676767>To Lily's mom, I know you are going to read this. Please let...",
+      "zh": "<b>艾瑞丝\n<size=80%><color=#D96CD8>（无主题）\t\t \t\t 06/10/2004</b>\n<color=#676767>致莉莉的妈妈：我知道你会看到这封邮件。请让我……"
+    },
+    {
+      "index": 92,
+      "term": "Iris Re: LISTEN TO THIS SONG 04 27 2004 OMG HE WAT?? :0 *gasp* OMG OMG OMG and he's recommending...",
+      "en": "<b>Iris\n<size=80%><color=#D96CD8>Re: LISTEN TO THIS SONG\t \t\t 04/27/2004</b>\n<color=#676767>OMG HE WAT?? :0 *gasp* OMG OMG OMG and he's recommending...",
+      "zh": "<b>艾瑞丝\n<size=80%><color=#D96CD8>回复：快听这首歌\t \t\t 04/27/2004</b>\n<color=#676767>天哪他什么？？ :0 *倒吸一口气* 天哪天哪天哪，他居然给你推荐……"
+    },
+    {
+      "index": 93,
+      "term": "Iris Re: hang 2nite?? 12 01 2003 heeeeeey lily-pad!!! :0 whyyy is mrs. hansen only giving us...",
+      "en": "<b>Iris\n<size=80%><color=#D96CD8>Re: hang 2nite??\t\t\t \t12/01/2003</b>\n<color=#676767>heeeeeey lily-pad!!! :0 whyyy is mrs. hansen only giving us...",
+      "zh": "<b>艾瑞丝\n<size=80%><color=#D96CD8>回复：今晚出来玩吗？？\t\t\t \t12/01/2003</b>\n<color=#676767>嘿嘿嘿小荷叶莉莉！！！ :0 汉森老师干嘛只给我们……"
+    },
+    {
+      "index": 94,
+      "term": "Iris Re: im moving... 05 10 2004 call me right now.",
+      "en": "<b>Iris\n<size=80%><color=#D96CD8>Re: im moving...\t\t \t\t 05/10/2004</b>\n<color=#676767>call me right now.",
+      "zh": "<b>艾瑞丝\n<size=80%><color=#D96CD8>回复：我要搬家了……\t\t \t\t 05/10/2004</b>\n<color=#676767>立刻给我打电话。"
+    },
+    {
+      "index": 95,
+      "term": "Iris Wu",
+      "en": "Iris Wu",
+      "zh": "艾瑞丝·王"
+    },
+    {
+      "index": 96,
+      "term": "Is This It",
+      "en": "Is This It",
+      "zh": "Is This It",
+      "keep_original": true
+    },
+    {
+      "index": 97,
+      "term": "JAN 19, 2004",
+      "en": "JAN 19, 2004",
+      "zh": "2004年1月19日"
+    },
+    {
+      "index": 98,
+      "term": "Join Palster",
+      "en": "Join Palster",
+      "zh": "加入 Palster"
+    },
+    {
+      "index": 99,
+      "term": "Journal",
+      "en": "Journal",
+      "zh": "日记"
+    },
+    {
+      "index": 100,
+      "term": "Kenny RE: How are you? Today Hey ! It's good to hear from you. I definitely...",
+      "en": "<b>Kenny\n<size=80%><color=#D96CD8>RE: How are you?\t\t \t\t      Today</b>\n<color=#676767>Hey [adminname]! It's good to hear from you. I definitely...",
+      "zh": "<b>肯尼\n<size=80%><color=#D96CD8>回复：最近怎么样？\t\t \t\t      今天</b>\n<color=#676767>嘿 [adminname]！收到你的来信真开心。我过阵子一定……"
+    },
+    {
+      "index": 101,
+      "term": "LILY",
+      "en": "LILY",
+      "zh": "莉莉"
+    },
+    {
+      "index": 102,
+      "term": "LILY'S PHOTO GALLERY",
+      "en": "LILY'S PHOTO GALLERY",
+      "zh": "莉莉的照片图库"
+    },
+    {
+      "index": 103,
+      "term": "LILY'S TOP FRIENDS",
+      "en": "LILY'S TOP FRIENDS",
+      "zh": "莉莉的挚友榜"
+    },
+    {
+      "index": 104,
+      "term": "Let s be real, you ve been consuming junk. At The Radiant Retreat, purify your body of its waste. With our personalized meal plans and exclusive superfoods, revitalize your strength and beauty to become the best you there is.",
+      "en": "Let’s be real, you’ve been consuming junk. At The Radiant Retreat, <b>purify your body of its waste</b>. With our personalized meal plans and exclusive superfoods, revitalize your strength and beauty to become the best you there is.",
+      "zh": "说句实话，你一直以来吃进去的都是垃圾。在光耀静修营，<b>彻底清除你体内的污浊</b>。借助我们量身定制的膳食计划与独家超级食物，重焕你的活力与美貌，成就最完美的自己。"
+    },
+    {
+      "index": 105,
+      "term": "Lily",
+      "en": "Lily",
+      "zh": "莉莉"
+    },
+    {
+      "index": 106,
+      "term": "Log In",
+      "en": "Log In",
+      "zh": "登录"
+    },
+    {
+      "index": 107,
+      "term": "MAH FIRST POST!!!",
+      "en": "MAH FIRST POST!!! ",
+      "zh": "我的第一篇博客！！！"
+    },
+    {
+      "index": 108,
+      "term": "MAY 10, 2004",
+      "en": "MAY 10, 2004",
+      "zh": "2004年5月10日"
+    },
+    {
+      "index": 109,
+      "term": "MEMBERS AREA",
+      "en": "MEMBERS AREA",
+      "zh": "会员专区"
+    },
+    {
+      "index": 110,
+      "term": "MORE ABOUT ALEX",
+      "en": "MORE ABOUT ALEX",
+      "zh": "关于亚历克斯的更多信息"
+    },
+    {
+      "index": 111,
+      "term": "MORE ABOUT IRIS",
+      "en": "MORE ABOUT IRIS",
+      "zh": "关于艾瑞丝的更多信息"
+    },
+    {
+      "index": 112,
+      "term": "MORE ABOUT LILY",
+      "en": "MORE ABOUT LILY",
+      "zh": "关于莉莉的更多信息"
+    },
+    {
+      "index": 113,
+      "term": "Messenger",
+      "en": "Messenger",
+      "zh": "即时通"
+    },
+    {
+      "index": 114,
+      "term": "Monitor your kid's internet usage: Join Web Watch today!",
+      "en": "Monitor your\nkid's internet\nusage: Join\n<color=#ff9a00>Web Watch\n<color=\"black\">today!",
+      "zh": "监控孩子的\n上网动态：\n加入\n<color=#ff9a00>网视卫士\n<color=\"black\">就在今天！"
+    },
+    {
+      "index": 115,
+      "term": "Music volume",
+      "en": "Music volume",
+      "zh": "音乐音量"
+    },
+    {
+      "index": 116,
+      "term": "My biggest dream! :3",
+      "en": "My biggest dream! :3",
+      "zh": "我最大的梦想！ :3"
+    },
+    {
+      "index": 117,
+      "term": "My favorite",
+      "en": "My favorite <sprite name=\"alien\"><sprite name=\"party\"><sprite name=\"party\"><sprite name=\"watermelon\">",
+      "zh": "我最喜欢的 <sprite name=\"alien\"><sprite name=\"party\"><sprite name=\"party\"><sprite name=\"watermelon\">"
+    },
+    {
+      "index": 118,
+      "term": "Name",
+      "en": "Name",
+      "zh": "姓名"
+    },
+    {
+      "index": 119,
+      "term": "New Email",
+      "en": "New Email",
+      "zh": "写邮件"
+    },
+    {
+      "index": 120,
+      "term": "No friendship is an accident. - O. Henry Female, 16, In a relationship Location: San Gabriel, California Your URL: http: profiles.palster.com irisw",
+      "en": "\"No friendship is an accident.\" - O. Henry\n\n<b>Female, 16, In a relationship</b>\n<b>Location</b>: San Gabriel, California\n<b>Your URL</b>:\nhttp://profiles.palster.com/irisw",
+      "zh": "“没有哪段友谊是偶然的。”——欧·亨利\n\n<b>女，16 岁，恋爱中</b>\n<b>所在地</b>：加利福尼亚州圣盖博\n<b>你的网址</b>：\nhttp://profiles.palster.com/irisw"
+    },
+    {
+      "index": 122,
+      "term": "OK",
+      "en": "OK",
+      "zh": "确定"
+    },
+    {
+      "index": 123,
+      "term": "OMG HE WAT?? :0 *gasp* OMG OMG OMG and he s recommending songs to you?? hes gonna make u a mixtape next and u ll have 2 play it at ur wedding wrote: HEYYYY have u listened to float on by modest mouse? alex told me about it and i ve been playing it on repeat! we were calling yesterday about maybe goin to their concert but the closest place is 2 frickin hours away. you already know what my mom would say about that lol. maybe one day. *fingers crossed* do u know what the chem hmwk today is? i forgot to write it down -_- TTYL spoon buddy!! lily",
+      "en": "OMG HE WAT?? :0 *gasp* OMG OMG OMG and he s recommending songs to you?? hes gonna make u a mixtape next and u ll have 2 play it at ur wedding wrote: HEYYYY have u listened to float on by modest mouse? alex told me about it and i ve been playing it on repeat! we were calling yesterday about maybe goin to their concert but the closest place is 2 frickin hours away. you already know what my mom would say about that lol. maybe one day. *fingers crossed* do u know what the chem hmwk today is? i forgot to write it down -_- TTYL spoon buddy!! lily",
+      "zh": "天哪他什么？？ :0 *倒吸一口气* 天哪天哪天哪，他居然给你推荐歌了？？下一步他就要给你录精选磁带，然后你们婚礼上还得放呢！\n\n写道：\n嘿——你听过 Modest Mouse 的 Float On 吗？亚历克斯推荐给我的，我现在一直在单曲循环！我们昨天打电话还聊到要不要去看他们的演唱会，可惜最近的场次都得开足足两小时车。你肯定知道我妈会怎么说，哈哈。也许总有一天吧。*默默祈祷* 你知道今天的化学作业是什么吗？我忘记记下来了 -_- 回头聊，勺子搭档！！\n莉莉"
+    },
+    {
+      "index": 124,
+      "term": "Palster",
+      "en": "Palster",
+      "zh": "Palster",
+      "keep_original": true
+    },
+    {
+      "index": 125,
+      "term": "Palster Welcome to Palster! 02 01 2004 Hey Lily! Thanks for joining Palster! Here's your account...",
+      "en": "<b>Palster\n<size=80%><color=#D96CD8>Welcome to Palster!\t\t\t \t02/01/2004</b>\n<color=#676767>Hey Lily! Thanks for joining Palster! Here's your account...",
+      "zh": "<b>Palster\n<size=80%><color=#D96CD8>欢迎加入 Palster！\t\t\t \t02/01/2004</b>\n<color=#676767>嘿，莉莉！感谢加入 Palster！以下是你的账号……"
+    },
+    {
+      "index": 126,
+      "term": "Parental Controls Made Discreet",
+      "en": "Parental Controls\nMade <color=#FF00ED>Discreet",
+      "zh": "家长控制\n<color=#FF00ED>隐秘无痕"
+    },
+    {
+      "index": 127,
+      "term": "Password",
+      "en": "Password",
+      "zh": "密码"
+    },
+    {
+      "index": 128,
+      "term": "Playlist best song for my best friend!!! 8 songs",
+      "en": "Playlist\nbest song for my best friend!!!\n8 songs",
+      "zh": "歌单\n送给我最好朋友的最棒的歌！！！\n共 8 首"
+    },
+    {
+      "index": 129,
+      "term": "Please check back later.",
+      "en": "Please check back later.",
+      "zh": "请稍后再回来查看。"
+    },
+    {
+      "index": 130,
+      "term": "Posted by Lily at 09:23 PM No comments",
+      "en": "<color=\"black\">Posted by</color> Lily <color=\"black\">at</color> 09:23 PM\t\tNo comments",
+      "zh": "<color=\"black\">发布者：</color>莉莉 <color=\"black\">发布于</color> 09:23 PM\t\t暂无评论"
+    },
+    {
+      "index": 131,
+      "term": "Posted by Lily at 10:01 PM No comments",
+      "en": "<color=\"black\">Posted by</color> Lily <color=\"black\">at</color> 10:01 PM\t\tNo comments",
+      "zh": "<color=\"black\">发布者：</color>莉莉 <color=\"black\">发布于</color> 10:01 PM\t\t暂无评论"
+    },
+    {
+      "index": 132,
+      "term": "Posted by Lily at 4:35 PM No comments",
+      "en": "<color=\"black\">Posted by</color> Lily <color=\"black\">at</color> 4:35 PM\t\tNo comments",
+      "zh": "<color=\"black\">发布者：</color>莉莉 <color=\"black\">发布于</color> 4:35 PM\t\t暂无评论"
+    },
+    {
+      "index": 133,
+      "term": "Posted by Lily at 5:21 PM No comments",
+      "en": "<color=\"black\">Posted by</color> Lily <color=\"black\">at</color> 5:21 PM\t\tNo comments",
+      "zh": "<color=\"black\">发布者：</color>莉莉 <color=\"black\">发布于</color> 5:21 PM\t\t暂无评论"
+    },
+    {
+      "index": 134,
+      "term": "Profile",
+      "en": "Profile",
+      "zh": "个人主页"
+    },
+    {
+      "index": 135,
+      "term": "Quit Game",
+      "en": "Quit Game",
+      "zh": "退出游戏"
+    },
+    {
+      "index": 136,
+      "term": "RADIANT RETREAT",
+      "en": "RADIANT RETREAT",
+      "zh": "光耀静修营"
+    },
+    {
+      "index": 137,
+      "term": "RANT INCOMING",
+      "en": "RANT INCOMING",
+      "zh": "吐槽预警"
+    },
+    {
+      "index": 138,
+      "term": "Radiant Path",
+      "en": "Radiant Path",
+      "zh": "光耀之路"
+    },
+    {
+      "index": 139,
+      "term": "Rain",
+      "en": "Reading This",
+      "zh": "Reading This",
+      "keep_original": true
+    },
+    {
+      "index": 140,
+      "term": "Reach your physical limits, and surpass them. Ever look at old photos and think, I miss when I was that skinny? You will not only return to your old body, but you will sculpt a better body. Attend workout classes that go beyond fitness these sessions won t be easy, but they will teach you to unlock your inner resilience.",
+      "en": "<b>Reach your physical limits, and surpass them</b>. Ever look at old photos and think, “I miss when I was that skinny?” You will not only return to your old body, but you will sculpt a better body. Attend workout classes that go beyond fitness — these sessions won’t be easy, but they will teach you to unlock your inner resilience.",
+      "zh": "<b>触及你的体能极限，然后超越它</b>。你是否也曾翻看旧照片，心里想着“真怀念我当年那么瘦的时候”？在这里，你不仅能重拾昔日身姿，更能雕琢出更完美的体态。参加超越常规健身的训练课程——这些课程绝不轻松，但它们将教会你释放内在的坚韧力量。"
+    },
+    {
+      "index": 141,
+      "term": "Reply",
+      "en": "Reply",
+      "zh": "回复"
+    },
+    {
+      "index": 142,
+      "term": "Running Down a Dream",
+      "en": "Running Down a Dream",
+      "zh": "Running Down a Dream",
+      "keep_original": true
+    },
+    {
+      "index": 143,
+      "term": "SFX Volume",
+      "en": "SFX Volume",
+      "zh": "音效音量"
+    },
+    {
+      "index": 144,
+      "term": "Saturday, January 24, 2004",
+      "en": "Saturday, January 24, 2004",
+      "zh": "2004年1月24日，星期六"
+    },
+    {
+      "index": 145,
+      "term": "Search",
+      "en": "Search",
+      "zh": "搜索"
+    },
+    {
+      "index": 146,
+      "term": "Seclink/3 photos Public",
+      "en": "3 photos\nPublic",
+      "zh": "3 张照片\n公开"
+    },
+    {
+      "index": 147,
+      "term": "Seclink/A new way to chat privately",
+      "en": "A new way to chat privately",
+      "zh": "私密聊天新方式"
+    },
+    {
+      "index": 148,
+      "term": "Seraphine found out and it made her REAAAALLY mad Seraphine told my mom we needed to move that i need more preparation for the next retreat",
+      "en": "Seraphine found out and it made her REAAAALLY mad\nSeraphine told my mom we needed to move\nthat i need more preparation for the next retreat",
+      "zh": "塞拉菲娜知道了，而且她超——级生气\n塞拉菲娜跟我妈说我们必须搬家\n说我需要为下一次静修营做更充分的准备"
+    },
+    {
+      "index": 149,
+      "term": "Seraphine is the founder of The Radiant Path. After struggling to attract her true love, she committed to transforming herself not only on the inside, but the outside through meditation, diet, and the cleansing ritual. With her hard work and grit, she unlocked her potential and met her soulmate. Serpahine started The Radiant Path to share her process of achieving luminous beauty and pure joy.",
+      "en": "“Seraphine” is the founder of The Radiant Path. After struggling to attract her true love, she committed to transforming herself — not only on the inside, but the outside through meditation, diet, and the cleansing ritual. With her hard work and grit, she unlocked her potential and met her soulmate. “Serpahine” started The Radiant Path to share her process of achieving luminous beauty and pure joy.",
+      "zh": "“塞拉菲娜”是光耀之路的创始人。在历经寻觅真爱的坎坷之后，她决心彻底重塑自我——不仅从内在，更从外在，通过冥想、严格控制饮食与净化仪式焕然一新。凭借不懈的努力与毅力，她释放了自身潜能，终遇灵魂伴侣。“塞拉菲娜”创立光耀之路，正是为了将这套通往光彩之美与纯粹喜悦的方法分享给世人。"
+    },
+    {
+      "index": 150,
+      "term": "Settings",
+      "en": "Settings",
+      "zh": "设置"
+    },
+    {
+      "index": 151,
+      "term": "So you're honest. Let me ask",
+      "en": "So you're honest. Let me ask",
+      "zh": "看来你很诚实。那我再问你"
+    },
+    {
+      "index": 152,
+      "term": "Someday",
+      "en": "Someday",
+      "zh": "Someday",
+      "keep_original": true
+    },
+    {
+      "index": 153,
+      "term": "Sorry for the inconvenience, but we are performing maintenance. Please check back soon",
+      "en": "Sorry for the inconvenience, but we are performing maintenance. Please check back soon",
+      "zh": "抱歉给您带来不便，我们正在进行系统维护，请稍后再访问。"
+    },
+    {
+      "index": 155,
+      "term": "Start your own room or enter a secret code to unlock chat.",
+      "en": "Start your own room or enter a secret code to unlock chat.",
+      "zh": "创建专属房间，或输入密码解锁聊天室。"
+    },
+    {
+      "index": 156,
+      "term": "Stephanie",
+      "en": "Stephanie",
+      "zh": "斯蒂芬妮"
+    },
+    {
+      "index": 157,
+      "term": "Study Guide",
+      "en": "Study Guide",
+      "zh": "学习指南"
+    },
+    {
+      "index": 158,
+      "term": "Style",
+      "en": "Style",
+      "zh": "Style",
+      "keep_original": true
+    },
+    {
+      "index": 159,
+      "term": "Submit",
+      "en": "Submit",
+      "zh": "提交"
+    },
+    {
+      "index": 160,
+      "term": "Sunday, December 21, 2003",
+      "en": "Sunday, December 21, 2003",
+      "zh": "2003年12月21日，星期日"
+    },
+    {
+      "index": 161,
+      "term": "TESTIMONIALS AND COMMENTS",
+      "en": "TESTIMONIALS AND COMMENTS",
+      "zh": "感言与留言"
+    },
+    {
+      "index": 162,
+      "term": "THE RADIANT RETREAT",
+      "en": "THE RADIANT RETREAT",
+      "zh": "光耀静修营"
+    },
+    {
+      "index": 163,
+      "term": "TOP SECRET CHAT!!!",
+      "en": "TOP SECRET CHAT!!!",
+      "zh": "绝密聊天室！！！"
+    },
+    {
+      "index": 164,
+      "term": "Thanks, .",
+      "en": "Thanks, [adminname]",
+      "zh": "谢谢，[adminname]"
+    },
+    {
+      "index": 165,
+      "term": "That doesn't sound right. Let me",
+      "en": "That doesn't sound right. Let me",
+      "zh": "这话听起来不对劲。让我"
+    },
+    {
+      "index": 166,
+      "term": "The Radiant Path",
+      "en": "© The Radiant Path",
+      "zh": "© 光耀之路"
+    },
+    {
+      "index": 167,
+      "term": "The Radiant Path has helped me heal through heartbreak that has hurt me for years. For the first time in my life, I felt understood. Your true potential is waiting to be freed. What are you waiting for?",
+      "en": "\"The Radiant Path has helped me heal through heartbreak that has hurt me for years. For the first time in my life, I felt understood.\"\n\nYour true potential is waiting to be freed. What are you waiting for?",
+      "zh": "“光耀之路帮我走出了困扰多年的情伤。生平第一次，我感到自己被真正理解了。”\n\n你真正的潜能正等待被唤醒。你还在犹豫什么？"
+    },
+    {
+      "index": 168,
+      "term": "The Radiant Path is a transformative journey that elevates your natural beauty through fitness, mindfulness, and spiritual retreats. Through the teachings of our glorious leader, you can achieve everlasting love, financial freedom, and inner peace. Meet our team below:",
+      "en": "The Radiant Path is a transformative journey that elevates your natural beauty through fitness, mindfulness, and spiritual retreats. Through the teachings of our glorious leader, you can achieve everlasting love, financial freedom, and inner peace.\n\nMeet our team below:",
+      "zh": "光耀之路是一场脱胎换骨的蜕变之旅，通过体能训练、正念冥想与灵性静修，升华你与生俱来的美。追随我们伟大领袖的指引，你将收获永恒的爱、财务自由与内心平静。\n\n认识我们的团队："
+    },
+    {
+      "index": 169,
+      "term": "Thursday, December 25, 2003",
+      "en": "Thursday, December 25, 2003",
+      "zh": "2003年12月25日，星期四"
+    },
+    {
+      "index": 170,
+      "term": "Tired of being called the ugly duckling? Sick of being constantly rejected? The Radiant Path may be for you. We will help you achieve beauty and heal the scars that have kept your true radiance from shining through. Unlock your natural beauty where your mind, body, and spirit become one. Below are some enlightened individuals who have found love and inner peace because they chose the Radiant Path.",
+      "en": "Tired of being called the ugly duckling? Sick of being constantly rejected? The Radiant Path may be for you.\n\nWe will help you achieve beauty and heal the scars that have kept your true radiance from shining through. Unlock your natural beauty where your mind, body, and spirit become one.\n\nBelow are some enlightened individuals who have found love and inner peace because they chose the Radiant Path.",
+      "zh": "受够了被人叫作丑小鸭吗？厌倦了一次次被拒绝的滋味吗？光耀之路或许正是你的归宿。\n\n我们将助你收获美貌，抚平那些曾掩盖你真正光彩的伤痕。让身心灵合而为一，绽放你浑然天成的美。\n\n以下是几位因选择光耀之路而找到爱与内心平静的觉醒者。"
+    },
+    {
+      "index": 171,
+      "term": "Title",
+      "en": "Title",
+      "zh": "标题"
+    },
+    {
+      "index": 172,
+      "term": "To Lily s mom, I know you re going to read this. Please let me talk to Lily one last time. I won't say anything bad. I'm sorry about what happened but please understand I care about her. Can I at least say goodbye? - Iris",
+      "en": "To Lily’s mom,\r\n\r\nI know you’re going to read this. Please let me talk to Lily one last time. I won't say anything bad. I'm sorry about what happened but please understand I care about her. Can I at least say goodbye?\r\n\r\n-\r\nIris\r",
+      "zh": "致莉莉的妈妈：\r\n\r\n我知道你会看到这封邮件。请让我最后再跟莉莉说一次话吧。我什么坏话都不会说。之前发生的事我很抱歉，但请相信我是真心在乎她的。我至少能跟她好好道个别吗？\r\n\r\n-\r\n艾瑞丝\r"
+    },
+    {
+      "index": 173,
+      "term": "United",
+      "en": "United",
+      "zh": "United",
+      "keep_original": true
+    },
+    {
+      "index": 174,
+      "term": "Update Complete!",
+      "en": "Update Complete!",
+      "zh": "更新完成！"
+    },
+    {
+      "index": 175,
+      "term": "We'll be back soon!",
+      "en": "We'll be back soon!",
+      "zh": "我们很快回来！"
+    },
+    {
+      "index": 176,
+      "term": "We're all pretty bizarre. Some of us are just better at hiding it, is all. - The Breakfast Club Male, 17, Single Location: San Gabriel, California Your URL: http: profiles.palster.com alexm",
+      "en": "\"We're all pretty bizarre. Some of us are just better at hiding it, is all.\" - The Breakfast Club\n\n\n<b>Male, 17, Single</b>\n<b>Location</b>: San Gabriel, California\n<b>Your URL</b>:\nhttp://profiles.palster.com/alexm",
+      "zh": "“其实我们都很古怪，只是有些人更擅长掩饰罢了。”——《早餐俱乐部》\n\n\n<b>男，17 岁，单身</b>\n<b>所在地</b>：加利福尼亚州圣盖博\n<b>你的网址</b>：\nhttp://profiles.palster.com/alexm"
+    },
+    {
+      "index": 177,
+      "term": "Web Watch",
+      "en": "Web Watch",
+      "zh": "网视卫士"
+    },
+    {
+      "index": 178,
+      "term": "Web Watch Updating",
+      "en": "Web Watch Updating",
+      "zh": "网视卫士正在更新"
+    },
+    {
+      "index": 179,
+      "term": "Web Watch is the best parental control app on the market! Limit screen time, monitor computer usage, track location, and more.",
+      "en": "<color=\"red\">Web Watch <color=\"black\">is the best\nparental control app\non the market!\n\nLimit screen time,\nmonitor computer\nusage, track location,\nand more.",
+      "zh": "<color=\"red\">网视卫士<color=\"black\">是市面上\n最好用的家长控制\n软件！\n\n限制屏幕时间、\n监控电脑使用、\n追踪定位，\n更多功能一应俱全。"
+    },
+    {
+      "index": 180,
+      "term": "Welcome to Seclink!",
+      "en": "Welcome to Seclink!",
+      "zh": "欢迎使用 Seclink！"
+    },
+    {
+      "index": 181,
+      "term": "Welcome to Secret Diary",
+      "en": "Welcome to Secret Diary",
+      "zh": "欢迎来到秘密日记"
+    },
+    {
+      "index": 182,
+      "term": "White Blood Cells",
+      "en": "White Blood Cells",
+      "zh": "White Blood Cells",
+      "keep_original": true
+    },
+    {
+      "index": 183,
+      "term": "Who are you?",
+      "en": "Who are you?",
+      "zh": "你是谁？"
+    },
+    {
+      "index": 184,
+      "term": "With encrypted messaging and additional security, speak freely to the people you care about. Your privacy is safe with us.",
+      "en": "With encrypted messaging and additional security, speak freely to the people you care about. Your privacy is safe with us.",
+      "zh": "依托加密通信与多重安全防护，让你与在意的人畅所欲言。你的隐私由我们守护。"
+    },
+    {
+      "index": 185,
+      "term": "Wrong username and or password.",
+      "en": "Wrong username and/or password.",
+      "zh": "用户名和/或密码错误。"
+    },
+    {
+      "index": 186,
+      "term": "Yoshimi Battles the Pink Robots",
+      "en": "Yoshimi Battles the Pink Robots",
+      "zh": "Yoshimi Battles the Pink Robots",
+      "keep_original": true
+    },
+    {
+      "index": 187,
+      "term": "You have no drafts.",
+      "en": "You have no drafts.",
+      "zh": "暂无草稿。"
+    },
+    {
+      "index": 188,
+      "term": "Your conversations, your business.",
+      "en": "Your conversations, your business.",
+      "zh": "你的对话，只属于你自己。"
+    },
+    {
+      "index": 189,
+      "term": "Your kid's safety matters",
+      "en": "<color=\"blue\">Your kid's safety\n<color=#a60065>matters",
+      "zh": "<color=\"blue\">孩子的安全\n<color=#a60065>至关重要"
+    },
+    {
+      "index": 190,
+      "term": "about me",
+      "en": "about me",
+      "zh": "关于我"
+    },
+    {
+      "index": 191,
+      "term": "age: 16 relationship status: single :) dream: to become a bestselling author would i rather have a bunch of friends who hated me or be a friendless loser? friendless loser any pets? i have a cat name dumpling! she's been with me since mom got her in 1993. dumpling was just a baby back then <3 current obsession: tea, puzzles, decorating my room with stupid items THANK YOU FOR READING THIS!!!",
+      "en": "<color=\"purple\">age: <color=\"black\">16\n<color=#4F6A00>relationship status: <color=\"black\">single :)\n<color=#009CA6>dream: <color=\"black\">to become a bestselling author\n<color=\"red\">would i rather have a bunch of friends who hated me or be a friendless loser? <color=\"black\">friendless loser \n<color=#E57C00>any pets?<color=\"black\"> i have a cat name dumpling! she's been with me since mom got her in 1993. dumpling was just a baby back then <3\n<color=\"blue\">current obsessions: <color=\"black\">tea, puzzles, yoga\nTHANKS FOR READING THIS!",
+      "zh": "<color=\"purple\">年龄：<color=\"black\">16\n<color=#4F6A00>感情状态：<color=\"black\">单身 :)\n<color=#009CA6>梦想：<color=\"black\">成为畅销书作家\n<color=\"red\">宁愿有一群讨厌我的朋友，还是当个没朋友的失败者？<color=\"black\">当没朋友的失败者 \n<color=#E57C00>养宠物了吗？<color=\"black\"> 我养了一只叫饺子的猫！从 1993 年我妈带它回家起就一直陪着我。那时候饺子还只是只小奶猫呢 <3\n<color=\"blue\">最近痴迷：<color=\"black\">喝茶、解谜、瑜伽\n谢谢你看到这里！"
+    },
+    {
+      "index": 192,
+      "term": "alexfob4eva",
+      "en": "alexfob4eva",
+      "zh": "alexfob4eva",
+      "keep_original": true
+    },
+    {
+      "index": 193,
+      "term": "another question",
+      "en": "another question. Who are you?",
+      "zh": "一个问题。你是谁？"
+    },
+    {
+      "index": 194,
+      "term": "ask another question:",
+      "en": "ask another question: Who are you?",
+      "zh": "再问一个问题：你是谁？"
+    },
+    {
+      "index": 195,
+      "term": "baby lily :)",
+      "en": "baby lily :)",
+      "zh": "小时候的莉莉 :)"
+    },
+    {
+      "index": 196,
+      "term": "call me right now. On May 2 2004, Lily lilypad088@hotmail.com> wrote: Ur probably still mad at me but i wanted to tell you I m moving away. Mom s making us move to a community 4 more serious Radiant Path members. something Seraphine is trying to make. please dont hate me. it wasn t my choice. lily",
+      "en": "call me right now.\n\n<b>On May 2 2004, Lily <<color=\"blue\">lilypad088@hotmail.com<color=\"black\">> wrote:</b>\n\nUr probably still mad at me but i wanted to tell you I’m moving away. Mom’s making us move to a community 4 more serious Radiant Path members. something Seraphine is trying to make. please dont hate me. it wasn’t my choice.\r\n\r\nlily\r",
+      "zh": "立刻给我打电话。\n\n<b>2004年5月2日，莉莉 <<color=\"blue\">lilypad088@hotmail.com<color=\"black\">> 写道：</b>\n\n你现在大概还在生我的气，但我还是想告诉你，我要搬走了。我妈非要带我们搬去一个面向更虔诚的光耀之路成员的社群，好像是塞拉菲娜正在筹办的地方。求你别恨我。这真的不是我选的。\r\n\r\n莉莉\r"
+    },
+    {
+      "index": 197,
+      "term": "can u sneak out? my brother said he will help u. my mom won't tell ur mom.",
+      "en": "can u sneak out? my brother said he will help u. my mom won't tell ur mom.\r",
+      "zh": "你能偷偷溜出来吗？我哥说他愿意帮你。我妈绝对不会告诉你妈的。\r"
+    },
+    {
+      "index": 198,
+      "term": "crazy about my best friend <3",
+      "en": "crazy about my best friend <3",
+      "zh": "为我最好的朋友发疯 <3"
+    },
+    {
+      "index": 199,
+      "term": "current mood",
+      "en": "current mood",
+      "zh": "当前心情"
+    },
+    {
+      "index": 200,
+      "term": "customize background color!!!",
+      "en": "customize background color!!!",
+      "zh": "自定义背景颜色！！！"
+    },
+    {
+      "index": 201,
+      "term": "emo kid for lyfe :3 <3 fall out boy...ur cool if u know what that is ) looking to start a band!!!",
+      "en": "emo kid for lyfe :3\n\n<3 fall out boy...ur cool if u know what that is ;)\n\nlooking to start a band!!!",
+      "zh": "一辈子的 emo 少年 :3\n\n<3 Fall Out Boy……你要是知道他们那你太酷了 ;)\n\n正在找人组乐队！！！"
+    },
+    {
+      "index": 202,
+      "term": "explain?",
+      "en": "explain?",
+      "zh": "怎么回事？"
+    },
+    {
+      "index": 203,
+      "term": "fashion",
+      "en": "fashion",
+      "zh": "时尚"
+    },
+    {
+      "index": 204,
+      "term": "fine ill try <3",
+      "en": "fine ill try <3",
+      "zh": "好吧，我试试看 <3"
+    },
+    {
+      "index": 205,
+      "term": "girl we ve been best friends for years. ik u u were OBSESSED with this retreat. wat happened",
+      "en": "…\ngirl we’ve been best friends for years. ik u\nu were OBSESSED with this retreat. wat happened",
+      "zh": "……\n姐妹咱们都当了这么多年死党了。我还不了解你吗\n你之前对那个静修营着魔成那样。到底怎么了"
+    },
+    {
+      "index": 206,
+      "term": "good",
+      "en": "good",
+      "zh": "挺好的"
+    },
+    {
+      "index": 207,
+      "term": "haiiiiii ^_^! i'm lily aka spoon buddy (inside joke w iris sorry if u don't get it)!! i'm totally obsessed with writing, mango froyo, and hanging with my friendz my fav book is kite runner and my favorite artist is the shins <3 check out mah blog!!",
+      "en": "haiiiiii ^_^! i'm lily aka spoon buddy (inside joke w iris sorry if u don't get it)!! i'm totally obsessed with writing, mango froyo, and hanging with my friendz\n\n\nmy fav book is kite runner and my favorite artist is the shins <3\ncheck out mah blog!! <color=#0025DB><u><link=\"https://lilysworldxd.com\">https://lilysworldxd.com</link></u>",
+      "zh": "嗨—— ^_^！我是莉莉，外号勺子搭档（spoon buddy，我和艾瑞丝之间的专属梗，看不懂的话抱歉啦）！！我超级痴迷写作、芒果冻酸奶，还有跟朋友们一起玩。\n\n\n我最喜欢的书是《追风筝的人》（The Kite Runner），最喜欢的乐队是 The Shins <3\n来看看我的博客吧！！<color=#0025DB><u><link=\"https://lilysworldxd.com\">https://lilysworldxd.com</link></u>"
+    },
+    {
+      "index": 208,
+      "term": "haiiiiii blog! today I want to tell you a little about my best friend, iris. she ll be in a lot of future posts so she deserves a proper introduction we ve been friends since 6th grade when our moms met at our community pool. ever since, we ve talked everyday. iris always makes me laugh and is soooo smart (even tho her grades could use some work LOL). she IS THE BEST ARTIST EVER and i can't wait to see her work in art galleries ). we looooove doing puzzles together too. i honestly don t know what i d do without her because she s like the one person i can tolerate for long periods of time lol iris if u read this i luv uuuuuu spoons buddies 4 lyfe Story time: when iris and I were in 7th grade, we were fighting with balloon swords, but her mom kept getting mad at us for popping the balloons. i had the idea of battling with spoons instead! we couldn t decide who was the winner (it was me) so we decided to fight on the same side from now on and be spoon uddies that s why we call each other that. recently we made time capsules to open when we re adults! chec it out!",
+      "en": "haiiiiii blog! today I want to tell you a little about my best friend, iris. she’ll be in a lot of future posts so she deserves a proper introduction\n\r\nwe’ve been friends since 6th grade when our moms met at our community pool. ever since, we’ve talked everyday. iris always makes me laugh and is soooo smart (even tho her grades could use some work LOL). she IS THE BEST ARTIST EVER and i can't wait to see her work in art galleries ;). we looooove doing puzzles together too. i honestly don’t know what i’d do without her because she’s like the one person i can tolerate for long periods of time lol iris if u read this i luv uuuuuu spoons buddies 4 lyfe\r\n\r\nStory time: when iris and I were in 7th grade, we were fighting with balloon swords, but her mom kept getting mad at us for popping the balloons. i had the idea of battling with spoons instead! we couldn’t decide who was the winner (it was me) so we decided to fight on the same side from now on and be spoon <sprite name=\"alien\">uddies – that’s why we call each other that.\r\n\r\nrecently we made time capsules to open when we’re adults! chec<sprite name=\"watermelon\">  it out!\r\n",
+      "zh": "嗨——博客的读者们！今天我想稍微介绍一下我最好的朋友——艾瑞丝。她以后肯定会经常出现在我的博客里，所以必须郑重介绍一下。\n\r\n我们从六年级起就是好朋友了，当时我俩的妈妈在社区泳池认识的。从那以后，我们每天都有聊不完的话。艾瑞丝总能逗得我哈哈大笑，而且超——级聪明（虽然她的学习成绩还有待加强哈哈）。她绝对是全天下最棒的画家，我迫不及待想在美术馆里看到她的作品 ;)。我们还超——喜欢一起玩解谜游戏。老实说，没有她我真不知道该怎么办，因为她大概是唯一一个我能长时间忍受的人了哈哈。艾瑞丝你要是看到这篇，我超爱你的啊啊啊，一辈子的勺子搭档（spoon buddy）！\r\n\r\n小故事时间：七年级的时候，我和艾瑞丝拿气球剑打架，结果她妈老嫌我们把气球弄爆，气得直骂人。我就出了个主意，改用勺子决斗！结果咱俩谁也不服输（明明是我赢了），干脆决定以后并肩作战，当一对勺子搭档（spoon <sprite name=\"alien\">uddies）——这就是我们这么叫彼此的原因。\r\n\r\n最近我们还做了时间胶囊，等长大了再打开！快来看看（chec<sprite name=\"watermelon\"> it out）吧！\r\n"
+    },
+    {
+      "index": 209,
+      "term": "haven't talked to you in a bit, i miss ya < 3",
+      "en": "haven't talked to you in a bit, i miss ya </3",
+      "zh": "好一阵子没跟你聊天了，想你啦 </3"
+    },
+    {
+      "index": 210,
+      "term": "hello! i am starting this journal because seraphine (my therapist) told me i should have a place to write down my thoughts. i've been having some problems recently. Sooo i guess i ll write about that i know im not pretty. i don t mean that in a self-deprecating way, it s more like i am aware i am kind of ugly. guys don t look at me, girls dont try to be my friend. even my own mom thinks I m ugly. she hasn't said it outright but i can tell when she glares at me when i eat too much. life would be so much easier if i were prettier. another big update: i got pills for my depression. so far i ve just been getting terrible headaches from it but dr. whitmore told me i have to stick it through. honestly, i m shaking even typing this. will i still be me on these meds? am i going to need medication to feel normal for the rest of my life? i havent told anyone but iris about this cuz i dont want everyone to think im some friendless freak who needs drugs to be normal. im sure someone at school will find out and ill be psycho girl soon enough.",
+      "en": "hello! i am starting this journal because seraphine (my therapist) told me i should have a place to write down my thoughts. i've been having some \"problems\" recently. Sooo i guess i’ll write about that\r\n\r\ni know im not pretty. i don’t mean that in a self-deprecating way, it’s more like i am aware i am kind of ugly. even my own mom thinks I’m ugly. she hasn't said it outright but i can tell. last week, i was eating chips and she was like, \"do you realize how many calories are in that?\" i completely lost my appetite after that. life would be so much easier if i were prettier.<sprite name=\"despair\">\r\n\r\nanother big update: i got pills for my “depression.” so far i’ve just been getting terrible headaches from it but dr. whitmore told me i have to stick it through. honestly, i’m shaking even typing this. will i still be “me” on these meds? am i going to need medication to feel normal for the rest of my life? <sprite name=\"cry\"> i dont want people to think im some friendless freak who needs drugs to be “normal.” im sure someone at school will find out and ill be psycho girl soon enough.\r\n",
+      "zh": "你好！我开始写这本日记，是因为塞拉菲娜（我的心理治疗师）告诉我，我应该有个地方把心里的想法写下来。我最近遇到了一些“困扰”。所——以，我就从这里写起吧。\r\n\r\n我知道自己不好看。我不是在自贬，更像是清醒地意识到我长得确实有点丑。连我亲妈都觉得我丑。她嘴上没明说，但我感觉得到。上周我吃薯片的时候，她来了一句：“你知道这里面有多少卡路里吗？”听完我瞬间一点胃口都没了。如果我能长得漂亮一点，人生一定会轻松得多。<sprite name=\"despair\">\r\n\r\n另一个大变动：我拿到了治“抑郁症”的药。目前为止，吃了只会让我头疼欲裂，但惠特莫尔医生说我必须坚持吃下去。说实话，我连打下这些字的时候手都在发抖。吃了这些药，我还是原来的“我”吗？我这辈子是不是都得靠吃药才能感觉像个正常人？<sprite name=\"cry\"> 我不想让别人觉得我是个没朋友的怪胎，得靠药物才能装成“正常人”。我敢肯定学校里迟早会有人发现，用不了多久我就会变成大家口中的神经病女孩。\r\n"
+    },
+    {
+      "index": 211,
+      "term": "home",
+      "en": "home",
+      "zh": "首页"
+    },
+    {
+      "index": 214,
+      "term": "i cant tell you",
+      "en": "i cant tell you\n",
+      "zh": "我不能告诉你\n"
+    },
+    {
+      "index": 215,
+      "term": "i just find writing so special and i can't wait for the day a book of mine hits the bookshelves. also, i added the ability for you guys to change the background color of my blog! go try it :)",
+      "en": "i just find writing so special and i can't wait for the day a book of mine hits the bookshelves. also, i added the ability for you guys to change the background color of my blog! go try it :)",
+      "zh": "我就是觉得写作特别神奇，好盼着有一天我写的书能摆上书店书架。对了，我还给博客加了切换背景颜色的功能！快去试试吧 :)"
+    },
+    {
+      "index": 216,
+      "term": "i loooove dress up games! they're so fun but sometimes they make me kinda sad because i know im not pretty enough to wear cute outfits like that...recently i found a dress up game a bit more my style XD in other news, i really can t stand mom. she s on a health cleanse and it s made her even more annoying. i came home from school and i was hungry so i asked if there was food but she just yelled at me. ever since dad left us, she s been obsessed with her diet. seraphine says i should try to understand what my mom is going through but i feel like that doesn t justify her for insulting me all the time. another thing is living in the present. my entire life is school (the only thing im good at) and helping mom now that its just us two. i realized lately, what am i living for? from the moment i wake up to when i go to bed, all i do is study. and for what? i want to have dreams. i want to find who i am. i want to stay up late swapping stories with people i just met. i want to have long phone calls with iris, pacing around in my room, talking quickly cuz i have that much to say. i want to go to a concert for the first time and learn how to surf and fall in love, not just with a boy, but myself, with life, with the small joys. i want to dance with strangers and finally write that novel. but you know what i do? i study. i just dont know anymore if its worth anything.",
+      "en": "i loooove dress up games! they're so fun but sometimes they make me kinda sad because i know im not pretty enough to wear cute outfits like that...recently i found a dress up game a bit more my style XD\r\n\r<link=\"girlygames.com/dressup\"><color=blue><u>girlygames.com/dressup</u></color></link>\nin other news, i really can’t stand mom. she’s on a “health cleanse” and it’s made her even more annoying. i came home from school and i was hungry so i asked if there was food but she just yelled at me. ever since dad left us, she’s been obsessed with her diet. seraphine says i should try to understand what my mom is going through but i feel like that doesn’t justify her for insulting me all the time.\n\r\nanother thing is living in the present. my entire life is school (the only thing im good at) and helping mom now that its just us two. i realized lately, what am i living for? from the moment i wake up to when i go to bed, all i do is study. and for what? i want to have dreams. i want to find who i am. i want to stay up late swapping stories with people i just met. i want to have long phone calls with iris, pacing around in my room, talking quickly cuz i have that much to say. i want to go to a concert for the first time and learn how to surf and fall in love, not just with a boy, but myself, with life, with the small joys. i want to dance with strangers and finally write that novel.\r\n\r\nbut you know what i do? i study. i just dont know anymore if its worth anything.",
+      "zh": "我超——喜欢换装小游戏！真的太好玩了，不过有时候玩着玩着也会有点难过，因为我知道自己不够漂亮，穿不了那么可爱的衣服……不过最近我找到一个更合我口味的换装游戏 XD\r\n\r<link=\"girlygames.com/dressup\"><color=blue><u>girlygames.com/dressup</u></color></link>\n另外一件事，我真的受不了我妈了。她最近在搞什么“健康排毒”，整个人变得更加难相处。我放学回家饿得不行，问她有没有吃的，结果她直接冲我大吼大叫。自从我爸抛下我们以后，她就对节食魔怔了。塞拉菲娜说我应该试着体谅妈妈正在经历的痛苦，可我觉得这也不是她天天贬低我的理由。\n\r\n还有就是“活在当下”这件事。我的整个人生就只剩下学习（唯一我擅长的事），还有现在家里只剩我们母女俩以后帮着照顾我妈。我最近突然意识到，我到底是为了什么在活着？从早上一睁眼到晚上躺上床，我干的所有事就是学习。可这到底是为了什么？我也想有梦想。我想弄明白自己到底是谁。我想熬夜和刚认识的人互相讲彼此的故事。我想和艾瑞丝煲很久的电话粥，在房间里来回踱步，语速飞快地讲着说不完的心事。我想第一次去听演唱会，想学冲浪，想坠入爱河——不只是爱上一个男孩，更是爱上我自己，爱上生活，爱上那些微小的快乐。我想和陌生人一起跳舞，想终于动笔写出那本小说。\r\n\r\n可你知道我每天在干什么吗？我在学习。我真的不知道这一切到底还有什么意义了。"
+    },
+    {
+      "index": 217,
+      "term": "i made a lil game for u to find the code, check",
+      "en": "<color=#0025DB><u><link=\"https://seclink.com\">https://seclink.com</link></u><color=\"black\"> i made a lil game for u to find the code, check",
+      "zh": "<color=#0025DB><u><link=\"https://seclink.com\">https://seclink.com</link></u><color=\"black\"> 我给你做了个找密码的小游戏，快去看"
+    },
+    {
+      "index": 218,
+      "term": "im not gonna stop messaging you until u tell me what it is cmon lily answer tell me what happened",
+      "en": "im not gonna stop messaging you until u tell me what it is\ncmon\nlily answer\ntell me what happened",
+      "zh": "你不告诉我怎么回事，我就一直给你发消息\n快点\n莉莉回话\n告诉我到底发生什么了"
+    },
+    {
+      "index": 220,
+      "term": "invite me to ur wedding lol )",
+      "en": "invite me to ur wedding lol ;)",
+      "zh": "结婚记得请我哈哈 ;)"
+    },
+    {
+      "index": 221,
+      "term": "irislovesdogs",
+      "en": "irislovesdogs",
+      "zh": "irislovesdogs",
+      "keep_original": true
+    },
+    {
+      "index": 222,
+      "term": "irislovesdogs is typing...",
+      "en": "irislovesdogs is typing...",
+      "zh": "irislovesdogs 正在输入……"
+    },
+    {
+      "index": 223,
+      "term": "it s really hard to talk about, sry",
+      "en": "it’s really hard to talk about, sry",
+      "zh": "这事真的很难说出口，抱歉"
+    },
+    {
+      "index": 224,
+      "term": "it was all my fault.",
+      "en": "it was all my fault. ",
+      "zh": "全都是我的错。"
+    },
+    {
+      "index": 225,
+      "term": "lily ur moving? i saw ur email.",
+      "en": "lily ur moving? i saw ur email.",
+      "zh": "莉莉你要搬家了？我看到你的邮件了。"
+    },
+    {
+      "index": 226,
+      "term": "lily's world XD",
+      "en": "lily's world XD",
+      "zh": "莉莉的世界 XD"
+    },
+    {
+      "index": 227,
+      "term": "lily..please dont hate me for this but u KNOW somethings wrong with Seraphine. my mom tried to research her cuz she said the way she acts is not right for a therapist. She has creep vibes. ik ur mad at me right now but PLZ talk to my mom. shes really worried, lily.",
+      "en": "lily..please dont hate me for this but u KNOW somethings wrong with \nSeraphine. \r\nmy mom tried to research her cuz she said the way she acts is not right for a therapist. \r\nShe has creep vibes.\r\nik ur mad at me right now but PLZ talk to my mom. shes really worried, lily.\r\n",
+      "zh": "莉莉……求你别因为这话恨我，但你自己心里清楚\n塞拉菲娜绝对有问题。\r\n我妈试着查过她的底细，她说她那副做派根本不像正经心理治疗师。\r\n她给人感觉毛骨悚然的。\r\n我知道你现在在生我的气，但求你跟我妈聊聊吧。她真的很担心你，莉莉。\r\n"
+    },
+    {
+      "index": 229,
+      "term": "lmk when u find this chat )",
+      "en": "lmk when u find this chat ;)",
+      "zh": "找到这个聊天室跟我说一声 ;)"
+    },
+    {
+      "index": 230,
+      "term": "mah gorgeous gurl <3 mah ride or die <3",
+      "en": "mah gorgeous gurl <3 mah ride or die <3",
+      "zh": "我的绝美大宝贝 <3 我一辈子的死党 <3"
+    },
+    {
+      "index": 231,
+      "term": "me",
+      "en": "me",
+      "zh": "我"
+    },
+    {
+      "index": 232,
+      "term": "memories",
+      "en": "memories",
+      "zh": "回忆"
+    },
+    {
+      "index": 233,
+      "term": "miss you so much bb )",
+      "en": "miss you so much bb ;)",
+      "zh": "好想你呀宝贝 ;)"
+    },
+    {
+      "index": 234,
+      "term": "mom says im grounded for what happened at the retreat and she s really serious about it.",
+      "en": "mom says im grounded for what happened at the retreat and she’s really serious about it.\r",
+      "zh": "我妈说因为静修营里发生的事要禁我的足，而且她这次是来真的。\r"
+    },
+    {
+      "index": 235,
+      "term": "my bffl<3",
+      "en": "my bffl<3",
+      "zh": "我一辈子的好闺蜜 <3"
+    },
+    {
+      "index": 236,
+      "term": "my brother s gonna be at ur place at 1am. TTYL. ur gonna be ok.",
+      "en": "my brother’s gonna be at ur place at 1am. TTYL. ur gonna be ok.\r",
+      "zh": "我哥凌晨 1 点会到你家门口。回头聊。你会没事的。\r"
+    },
+    {
+      "index": 237,
+      "term": "my crush's name + my cat's age",
+      "en": "my crush's name + my cat's age",
+      "zh": "暗恋对象的名字 + 我家猫的年龄"
+    },
+    {
+      "index": 238,
+      "term": "my fav photo of you was taken",
+      "en": "you was taken",
+      "zh": "你的照片的拍摄日期"
+    },
+    {
+      "index": 239,
+      "term": "my fav songs",
+      "en": "♪♫ my fav songs",
+      "zh": "♪♫ 我最喜欢的歌"
+    },
+    {
+      "index": 240,
+      "term": "oh ok :( how was the retreat?",
+      "en": "oh ok :( how was the retreat? ",
+      "zh": "哦好吧 :( 静修营怎么样？"
+    },
+    {
+      "index": 241,
+      "term": "owner of the CUTEST cat, artist, and gamer. summer break in 56 days!!!! likes: my drawing tablet, summer, horror games, being cRaZy dislikes: oil painting (watercolor supremacy!), ap english, middle schoolers, SPIDERS cam 09 12 2003 <3",
+      "en": "owner of the CUTEST cat, artist, and gamer. summer break in 56 days!!!!\n\nlikes: my drawing tablet, summer, horror games, being cRaZy\ndislikes: oil painting (watercolor supremacy!), ap english, middle schoolers, SPIDERS\n\ncam 09/12/2003 <3",
+      "zh": "全世界最可爱猫咪的主人、画师、游戏玩家。距离暑假还有 56 天！！！！\n\n喜欢：我的数位板、夏天、恐怖游戏、发疯搞怪\n讨厌：油画（水彩万岁！）、AP 英语课、初中生、大蜘蛛\n\n卡姆 09/12/2003 <3"
+    },
+    {
+      "index": 242,
+      "term": "palster",
+      "en": "palster",
+      "zh": "Palster",
+      "keep_original": true
+    },
+    {
+      "index": 243,
+      "term": "pls IM me back i can't figure out the math hmwkkkkk",
+      "en": "pls IM me back i can't figure out the math hmwkkkkk",
+      "zh": "拜托快回我消息，数学作业我实在做不出来了啊啊"
+    },
+    {
+      "index": 244,
+      "term": "posts",
+      "en": "posts",
+      "zh": "帖子"
+    },
+    {
+      "index": 245,
+      "term": "random lol",
+      "en": "random lol",
+      "zh": "随手乱拍哈哈"
+    },
+    {
+      "index": 246,
+      "term": "rawr XD",
+      "en": "rawr XD",
+      "zh": "嗷呜 XD"
+    },
+    {
+      "index": 247,
+      "term": "recording 1",
+      "en": "recording 1",
+      "zh": "录音 1"
+    },
+    {
+      "index": 248,
+      "term": "recording 2",
+      "en": "recording 2",
+      "zh": "录音 2"
+    },
+    {
+      "index": 249,
+      "term": "scorpiobby45",
+      "en": "scorpiobby45",
+      "zh": "scorpiobby45",
+      "keep_original": true
+    },
+    {
+      "index": 250,
+      "term": "see u after school for practice! can't wait ya see ya shred the guitar :p",
+      "en": "see u after school for practice! can't wait ya see ya shred the guitar :p",
+      "zh": "放学排练见！等不及看你狂飙吉他啦 :p"
+    },
+    {
+      "index": 251,
+      "term": "seraphine and i were talking about my goal of meeting new people and she asked if i d like to go to one of her community gatherings for the radiant path. my mom s already been attending but this time we went together. everyone there was soooo nice and it was really inspiring. mom was happy i went. alex and i have calling each other every night and i have QUITE the crush. even though iris insists there are signs he likes me, i feel like it s probably wishful thinking. i'd rather willingly be alone than try and have no one want me. i really can t fathom a reality where someone like alex likes someone like me. i want to feel wanted. i want to feel important. iris is really happy with cam, and i m happy for her, but i can t help but be a bit jealous. if only I were prettier Now, gotta do my nighttime exercise routine before bed.",
+      "en": "seraphine and i were talking about my goal of meeting new people and she asked if i’d like to go to one of her community gatherings for \"the radiant path.\" my mom’s already been attending but this time we went together. everyone there was soooo nice and it was really inspiring. mom was happy i went.<sprite name=\"happy\">\n\r\nalex and i have calling each other every night and i have QUITE the crush. <sprite name=\"blush\"> we were on the phone the other day and he was like \"you know i'm a bit of a hopeless romantic\" and i was screaming inside because ME TOO. even though iris insists there are signs he likes me, i feel like it’s probably wishful thinking. i'd rather willingly be alone than try and have no one want me. i want to feel wanted. i want to feel important. iris is really happy with cam, and i’m happy for her, but i can’t help but be a bit jealous. Now, gotta do my nighttime exercise routine before bed.\r",
+      "zh": "我和塞拉菲娜聊到我想多认识些新朋友的目标，她问我愿不愿意去参加一场她办的“光耀之路”社群聚会。我妈之前就一直在参加了，不过这次是我们俩一起去的。那里的每个人都超——级友善，而且特别鼓舞人心。我妈看到我肯去也特别开心。<sprite name=\"happy\">\n\r\n亚历克斯和我现在每天晚上都会通电话，我真是彻底迷上他了。<sprite name=\"blush\"> 前几天通电话的时候，他跟我说“其实我这人挺无可救药地相信浪漫的”，我当时在心里都要尖叫了，因为我也是啊！虽然艾瑞丝一口咬定种种迹象都说明他喜欢我，但我总觉得那只是我一厢情愿。与其主动去试探却发现根本没人要我，我宁可自己主动选择孤单一个人。我想被人需要，想觉得自己很重要。艾瑞丝和卡姆在一起特别幸福，我真替她高兴，可我还是忍不住有一点点嫉妒。好啦，睡前得去做我的晚间锻炼计划了。\r"
+    },
+    {
+      "index": 252,
+      "term": "so much hmwk :",
+      "en": "so much hmwk :/",
+      "zh": "作业也太多了吧 :/"
+    },
+    {
+      "index": 253,
+      "term": "some of you might be wondering, lily, why did you start a blog? today, i will answer that! (>.<) my dream job is to be an author and a blog is a way for me to practice more casual writing. iris keeps begging me to show my stories to others since she s the only person who s read them. hence, i started lily s world XD! i m just a girl who lives with her mom in a boring ol town. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and make them feel less alone. i can create worlds that live even when i die. So lie, basically immortality )",
+      "en": "some of you might be wondering, “lily, why did you start a blog?” today, i will answer that! (>.<) my dream job is to be an author and a blog is a way for me to practice more casual writing. iris keeps begging me to show my stories to others since she’s the only person who’s read them. hence, i started lily’s world XD!\r\n\r\ni’m just a girl who lives with her mom in a boring ol town. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and make them feel less alone. i can create worlds that live even when i die. So li<sprite name=\"watermelon\">e, basically immortality ;)\r\n\r\n",
+      "zh": "可能有人会好奇：“莉莉，你为什么要开博客呀？”今天我就来回答这个问题！(>.<) 我梦想的职业是当作家，写博客正好能让我练练随笔写作。艾瑞丝一直央求我把写的故事发给别人看，因为之前只有她一个人读过。于是我就开了“莉莉的世界 XD”！\r\n\r\n我只是个跟妈妈住在一个无聊小镇上的普通女孩。但在写作的时候，我可以变成挥舞咒语拯救世界的女巫、破解百年悬案的侦探，或者名扬天下的大画家！我可以讲出让读者欣喜、勾起他们好奇心、让他们不再感到孤单的故事。我可以创造出哪怕我死去以后依然鲜活的世界。所以说（li<sprite name=\"watermelon\">e），这基本上就等于永生啦 ;)\r\n\r\n"
+    },
+    {
+      "index": 254,
+      "term": "tbh, you're kinda quiet but you seem cool! we should kick it sometime :)",
+      "en": "tbh, you're kinda quiet but you seem cool! we should kick it sometime :)",
+      "zh": "说实话，你平时挺安静的，但感觉人很酷！改天咱们一起出来玩吧 :)"
+    },
+    {
+      "index": 255,
+      "term": "the playlist in our messages ) hint: it's a date",
+      "en": "the playlist in our messages ;) hint: it's the date my fav photo of",
+      "zh": "咱们聊天里的歌单 ;) 提示：是我最喜欢的那张"
+    },
+    {
+      "index": 256,
+      "term": "the retreat wasn t what i expected",
+      "en": "the retreat wasn’t what i expected",
+      "zh": "静修营根本不是我想象的那样"
+    },
+    {
+      "index": 257,
+      "term": "ur crazy iris",
+      "en": "ur crazy iris",
+      "zh": "艾瑞丝你疯了吧"
+    },
+    {
+      "index": 258,
+      "term": "welcome to my happy place :) i like radiohead, reading, and manga, and i HATE schol!!! if you know me irl no u dont xD",
+      "en": " ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ \nwelcome to my happy place :) i like singing, reading, and my cat, and i HATE sch<sprite name=\"party\">ol!!!\n\nif you know me irl no u dont xD ",
+      "zh": " ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ \n欢迎来到我的快乐小窝 :) 我喜欢唱歌、看书、我家猫，而且我超讨厌上学（sch<sprite name=\"party\">ol）！！！\n\n如果你现实里认识我，不你并不认识 xD "
+    },
+    {
+      "index": 259,
+      "term": "what was",
+      "en": "what was",
+      "zh": "什么事？"
+    },
+    {
+      "index": 260,
+      "term": "where?",
+      "en": "where?",
+      "zh": "搬去哪儿？"
+    },
+    {
+      "index": 261,
+      "term": "wow it s been a long time since i ve written in here. a lot has happened! i ve been going to the radiant path meetings more frequently and recently seraphine told me i qualified for the radiant retreat. i was confused at first but i read more about it on the website and talked to some people who've gone before. they said it s the best thing that s happened to them. i told mom i could go and she said she s proud of me. i said thank you in the moment but after i went to my room and cried. i ve just never heard my mom say that to me before. the preparation for the retreat is really intense. i can only eat specific foods, i have to do the shadow exercise multiple times a day and i need to wake up at 5am, even on the weekends to start the day with quick cardio. i really think this will mark a new me. i just want to be pretty.",
+      "en": "wow it’s been a long time since i’ve written in here. a lot has happened! i’ve been going to the radiant path meetings more frequently and recently seraphine told me i qualified for “the radiant retreat.” i was confused at first but i read more about it on the website and talked to some people who've gone before. they said it’s the best thing that’s happened to them. i told mom i could go and she said she’s proud of me. i said thank you in the moment but after i went to my room and cried. i’ve just never heard my mom say that to me before. <sprite name=\"despair\"> \n\r\nthe preparation for the retreat is really intense. i can only eat specific foods, i have to do the shadow exercise multiple times a day and i need to wake up at 5am, even on the weekends to start the day with quick cardio. i really think this will mark a new me. i just want to be pretty.",
+      "zh": "天哪，距离我上次在这里写日记已经过去好久了。最近发生了好多事！我去参加光耀之路聚会的次数越来越多了，前阵子塞拉菲娜告诉我，我已经获得了参加“光耀静修营”的资格。一开始我还有点懵，后来我去官网查了更多资料，也跟以前去过的人聊了聊。他们都说那是自己人生中发生过最棒的事。我告诉我妈我能去了，她说她为我感到骄傲。我当时说了声谢谢，但回到房间后就大哭了一场。我从来没听过妈妈对我说这样的话。<sprite name=\"despair\"> \n\r\n静修营的准备工作真的非常高强度。我只能吃规定的食物，每天要做很多次阴影练习，连周末也必须清晨 5 点起床，先做一轮快速有氧运动开启新的一天。我真的相信，这会成为全新自我的起点。我只是想变漂亮。"
+    },
+    {
+      "index": 262,
+      "term": "yea",
+      "en": "yea",
+      "zh": "嗯"
+    },
+    {
+      "index": 263,
+      "term": "New Text",
+      "en": "Internet\nHistory",
+      "zh": "浏览\n历史"
+    },
+    {
+      "index": 264,
+      "term": "Throwback Archive",
+      "en": "Throwback <color=#BA1E1E>Archive",
+      "zh": "回溯<color=#BA1E1E>档案馆"
+    },
+    {
+      "index": 265,
+      "term": "Preserving Internet sites and other digital artifacts",
+      "en": "Preserving Internet sites and other digital artifacts",
+      "zh": "保存互联网网页与其他数字档案"
+    },
+    {
+      "index": 267,
+      "term": "Enter URL",
+      "en": "Enter URL",
+      "zh": "输入网址"
+    },
+    {
+      "index": 268,
+      "term": "No results found. Please try again.",
+      "en": "No results found. Please try again.",
+      "zh": "未找到结果，请重试。"
+    },
+    {
+      "index": 269,
+      "term": "Button",
+      "en": "Jan 14, 2006",
+      "zh": "2006年1月14日"
+    },
+    {
+      "index": 270,
+      "term": "Saved 1 time between December 1, 2003 and date",
+      "en": "Saved 1 time between December 1, 2003 and date",
+      "zh": "2003年12月1日至今日期间共存档 1 次"
+    },
+    {
+      "index": 272,
+      "term": "1 capture",
+      "en": "1 capture",
+      "zh": "1 次快照"
+    },
+    {
+      "index": 273,
+      "term": "new year's resolutions!!",
+      "en": "new year's resolutions!!",
+      "zh": "新年愿望！！"
+    },
+    {
+      "index": 275,
+      "term": "IRIS I'M DELETING THIS",
+      "en": "IRIS I'M DELETING THIS",
+      "zh": "艾瑞丝我要删掉这个"
+    },
+    {
+      "index": 276,
+      "term": "Chinese",
+      "en": "Chinese",
+      "zh": "简体中文"
+    },
+    {
+      "index": 278,
+      "term": "english",
+      "en": "english",
+      "zh": "English"
+    },
+    {
+      "index": 279,
+      "term": "Hint: What is my favorite animal?",
+      "en": "Hint: What is my favorite animal?",
+      "zh": "提示：我最喜欢的动物是什么？"
+    },
+    {
+      "index": 281,
+      "term": "OMG HE WAT?? :0 *gasp* OMG OMG OMG and he s recommending songs to you?? hes gonna make u a mixtape next and u ll have 2 play it at ur wedding wrote: HEYYYY have u listened to float on by modest mouse? alex told me about it and i ve been playing it on repeat! we were calling yesterday about maybe goin to their concert but the closest place is 2 frickin hours away. you already know what my mom would say about that lol. maybe one day. *fingers crossed* do u know what the chem hmwk today is? i forgot to write it down TTYL spoon buddy!! lily",
+      "en": "OMG HE WAT?? :0 *gasp* OMG OMG OMG and he s recommending songs to you?? hes gonna make u a mixtape next and u ll have 2 play it at ur wedding wrote: HEYYYY have u listened to float on by modest mouse? alex told me about it and i ve been playing it on repeat! we were calling yesterday about maybe goin to their concert but the closest place is 2 frickin hours away. you already know what my mom would say about that lol. maybe one day. *fingers crossed* do u know what the chem hmwk today is? i forgot to write it down TTYL spoon buddy!! lily",
+      "zh": "天哪他什么？？ :0 *倒吸一口气* 天哪天哪天哪，他居然给你推荐歌了？？下一步他就要给你录精选磁带，然后你们婚礼上还得放呢！\n\n写道：\n嘿——你听过 Modest Mouse 的 Float On 吗？亚历克斯推荐给我的，我现在一直在单曲循环！我们昨天打电话还聊到要不要去看他们的演唱会，可惜最近的场次都得开足足两小时车。你肯定知道我妈会怎么说，哈哈。也许总有一天吧。*默默祈祷* 你知道今天的化学作业是什么吗？我忘记记下来了。回头聊，勺子搭档！！\n莉莉"
+    },
+    {
+      "index": 282,
+      "term": "OMG HE WAT?? :0 OMG OMG OMG and he s recommending songs to you?? hes gonna make u a mixtape next and u ll have 2 play it at ur wedding wrote: HEYYYY have u listened to float on by modest mouse? alex told me about it and i ve been playing it on repeat! we were calling yesterday about maybe goin to their concert but the closest place is 2 frickin hours away. you already know what my mom would say about that lol. maybe one day. *fingers crossed* do u know what the chem hmwk today is? i forgot to write it down TTYL spoon buddy!! lily",
+      "en": "OMG HE WAT?? :0 OMG OMG OMG and he s recommending songs to you?? hes gonna make u a mixtape next and u ll have 2 play it at ur wedding wrote: HEYYYY have u listened to float on by modest mouse? alex told me about it and i ve been playing it on repeat! we were calling yesterday about maybe goin to their concert but the closest place is 2 frickin hours away. you already know what my mom would say about that lol. maybe one day. *fingers crossed* do u know what the chem hmwk today is? i forgot to write it down TTYL spoon buddy!! lily",
+      "zh": "天哪他什么？？ :0 天哪天哪天哪，他居然给你推荐歌了？？下一步他就要给你录精选磁带，然后你们婚礼上还得放呢！\n\n写道：\n嘿——你听过 Modest Mouse 的 Float On 吗？亚历克斯推荐给我的，我现在一直在单曲循环！我们昨天打电话还聊到要不要去看他们的演唱会，可惜最近的场次都得开足足两小时车。你肯定知道我妈会怎么说，哈哈。也许总有一天吧。*默默祈祷* 你知道今天的化学作业是什么吗？我忘记记下来了。回头聊，勺子搭档！！\n莉莉"
+    },
+    {
+      "index": 283,
+      "term": "OMG HE WAT?? :0 OMG OMG OMG and he s recommending songs to you?? hes gonna make u a mixtape next and u ll have 2 play it at ur wedding wrote: HEYYYY have u listened to float on by modest mouse? alex told me about it and i ve been playing it on repeat! we were calling yesterday about maybe goin to their concert but the closest place is 2 frickin hours away. you already know what my mom would say about that lol. maybe one day. do u know what the chem hmwk today is? i forgot to write it down TTYL spoon buddy!! lily",
+      "en": "OMG HE WAT?? :0 OMG OMG OMG and he s recommending songs to you?? hes gonna make u a mixtape next and u ll have 2 play it at ur wedding wrote: HEYYYY have u listened to float on by modest mouse? alex told me about it and i ve been playing it on repeat! we were calling yesterday about maybe goin to their concert but the closest place is 2 frickin hours away. you already know what my mom would say about that lol. maybe one day. do u know what the chem hmwk today is? i forgot to write it down TTYL spoon buddy!! lily",
+      "zh": "天哪他什么？？ :0 天哪天哪天哪，他居然给你推荐歌了？？下一步他就要给你录精选磁带，然后你们婚礼上还得放呢！\n\n写道：\n嘿——你听过 Modest Mouse 的 Float On 吗？亚历克斯推荐给我的，我现在一直在单曲循环！我们昨天打电话还聊到要不要去看他们的演唱会，可惜最近的场次都得开足足两小时车。你肯定知道我妈会怎么说，哈哈。也许总有一天吧。你知道今天的化学作业是什么吗？我忘记记下来了。回头聊，勺子搭档！！\n莉莉"
+    },
+    {
+      "index": 284,
+      "term": "OMG HE WAT?? :0 OMG OMG OMG and he s recommending songs to you?? hes gonna make u a mixtape next and u ll have 2 play it at ur wedding :) HEHEH brb buying 3 modest mouse tix so i can stalk your first date and secure my place as maid of honor jk the chem hmwk is to answer questions 13-30 on page 36 but i haven t started yet so no answers 4 u this time, lol waiting patiently 4 ur date ) iris On April 27, 2004 Lily lilypad088@hotmail.com> wrote: HEYYYY have u listened to float on by modest mouse? alex told me about it and i ve been playing it on repeat! we were calling yesterday about maybe goin to their concert but the closest place is 2 frickin hours away. you already know what my mom would say about that lol. maybe one day. do u know what the chem hmwk today is? i forgot to write it down TTYL spoon buddy!! lily",
+      "en": "OMG HE WAT?? :0\n\r\nOMG OMG OMG and he’s recommending songs to you?? hes gonna make u a mixtape next and u’ll have 2 play it at ur wedding :) HEHEH brb buying 3 modest mouse tix so i can stalk your first date and secure my place as maid of honor…jk\r\n\r\nthe chem hmwk is to answer questions 13-30 on page 36 but i haven’t started yet so no answers 4 u this time, lol\n\r\nwaiting patiently 4 ur date ;)\r\niris\r\n\n<b>On April 27, 2004 Lily <<color=\"blue\">lilypad088@hotmail.com<color=\"black\">> wrote:</b>\n\nHEYYYY\r\n\r\nhave u listened to float on by modest mouse? alex told me about it and i’ve been playing it on repeat! we were calling yesterday about maybe goin to their concert but the closest place is 2 frickin hours away. you already know what my mom would say about that lol. maybe one day. \r\n\r\ndo u know what the chem hmwk today is? i forgot to write it down\n\r\nTTYL spoon buddy!!\r\nlily\r\n",
+      "zh": "天哪他什么？？ :0\n\r\n天哪天哪天哪，他居然给你推荐歌了？？下一步他就要给你录精选磁带，然后你们婚礼上还得放呢 :) 嘿嘿，我去去就回，这就去买三张 Modest Mouse 的票，好暗中围观你们的第一次约会，顺便提前锁定伴娘席位……开玩笑的\r\n\r\n今天的化学作业是做第 36 页的第 13 到 30 题，但我还没开始写呢，所以这次没答案抄啦，哈哈\n\r\n耐心坐等你们约会 ;)\r\n艾瑞丝\r\n\n<b>2004年4月27日，莉莉 <<color=\"blue\">lilypad088@hotmail.com<color=\"black\">> 写道：</b>\n\n嘿——\r\n\r\n你听过 Modest Mouse 的 Float On 吗？亚历克斯推荐给我的，我现在一直在单曲循环！我们昨天打电话还聊到要不要去看他们的演唱会，可惜最近的场次都得开足足两小时车。你肯定知道我妈会怎么说，哈哈。也许总有一天吧。\r\n\r\n你知道今天的化学作业是什么吗？我忘记记下来了\n\r\n回头聊，勺子搭档！！\r\n莉莉\r\n"
+    },
+    {
+      "index": 285,
+      "term": "Dear Alex, i had a good time too! thanks 4 sending me this pic I look so ugly BUT OMG im suddenly excited to go to school now lolol!! UR mom is so awesome and i wish my mom would buy me cookies sighh. also, meet me tomorrow morning by the track and we can walk inside together if u want :) see you tomorrow! Lily On March 3, 2004, Alex alexoutboy@hotmail.com> wrote: Dear Lily, it was so much fun hanging out last weekend :3 i told my mom about that bakery we stopped at and she just bought a tooooon of cookies from there!! i can bring snickerdoodle to skool 4 you if u want also just wanted to send you this pic I took, you look so cute in it haha. xD ttyl",
+      "en": "Dear Alex, i had a good time too! thanks 4 sending me this pic I look so ugly BUT OMG im suddenly excited to go to school now lolol!! UR mom is so awesome and i wish my mom would buy me cookies sighh. also, meet me tomorrow morning by the track and we can walk inside together if u want :) see you tomorrow! Lily On March 3, 2004, Alex alexoutboy@hotmail.com> wrote: Dear Lily, it was so much fun hanging out last weekend :3 i told my mom about that bakery we stopped at and she just bought a tooooon of cookies from there!! i can bring snickerdoodle to skool 4 you if u want also just wanted to send you this pic I took, you look so cute in it haha. xD ttyl",
+      "zh": "亲爱的亚历克斯：\n\n我也玩得很开心！谢谢你把这张照片发给我，我拍得丑死了，但是天哪，我现在突然超期待去上学了哈哈哈！！你妈妈人太好了，真希望我妈也会给我买饼干，唉。对了，明天早上在跑道旁边碰头吧，如果你愿意的话，我们可以一起走进教学楼 :)\n\n明天见！\n莉莉\n\n2004年3月3日，亚历克斯（alexoutboy@hotmail.com）写道：\n\n亲爱的莉莉：\n\n上周末跟你一起出去玩真的超开心 :3 我回家跟我妈夸了咱们路过的那家烘焙店，结果她一口气从那儿买了一大堆饼干！！你要是想吃，我明天可以带肉桂糖霜饼干去学校给你。另外就是想把这张我拍的照片发给你，你在里面看起来好可爱哈哈。xD 回头聊"
+    },
+    {
+      "index": 286,
+      "term": "HEY IRIS VIRUS (idk another rhyme sorryyyy) omg not surprised LOLOL im sooooo ready to graduate so i never have to see her again lol. i haven t even started the project bc i have 5 OTHER CLASSES I ALSO HAVE HOMEWORK FOR. i want outtttt also omg i wanna play prince of persia but dont tell my mom or she wont let me over idk if i can come over tonight bc mom is taking me to therapy. maybe after (if your dad picks me up?) bye bye spoon buddyyyyyy lily On December 1, 2003 Lily irislovesdogs6@hotmail> wrote: heeeeeey lily-pad!!! whyyy is mrs. hansen only giving us until friday 4 our physics project! she s been such a bitch but also i heard she might b getting divorced?? yiikes lol anyways whatevs im boreddd wanna come over after dinner? my mom got me prince of persia so u can watch me play on my tv then we can get froyo! iris",
+      "en": "HEY IRIS VIRUS (idk another rhyme sorryyyy) omg not surprised LOLOL im sooooo ready to graduate so i never have to see her again lol. i haven t even started the project bc i have 5 OTHER CLASSES I ALSO HAVE HOMEWORK FOR. i want outtttt also omg i wanna play prince of persia but dont tell my mom or she wont let me over idk if i can come over tonight bc mom is taking me to therapy. maybe after (if your dad picks me up?) bye bye spoon buddyyyyyy lily On December 1, 2003 Lily irislovesdogs6@hotmail> wrote: heeeeeey lily-pad!!! whyyy is mrs. hansen only giving us until friday 4 our physics project! she s been such a bitch but also i heard she might b getting divorced?? yiikes lol anyways whatevs im boreddd wanna come over after dinner? my mom got me prince of persia so u can watch me play on my tv then we can get froyo! iris",
+      "zh": "嘿“病毒艾瑞丝”（对不起我想不出别的顺口押韵词了哈哈）天哪一点都不意外哈哈哈，我超——级盼着毕业，那样就再也不用见到她了哈哈。那个课题我连动都还没动，因为我还有另外五门课的作业要写。我真想逃离这里啊啊！还有天哪我也好想玩《波斯王子》，不过千万别告诉我妈，不然她肯定不让我去你家。今晚我不知道能不能过去，因为我妈要带我去做心理咨询。也许做完之后可以（如果你爸能顺路来接我的话？）拜拜啦勺子搭档（spoon buddy）！！\n莉莉\n\n2003年12月1日，莉莉（irislovesdogs6@hotmail）写道：\n嘿嘿嘿小荷叶莉莉！！！汉森老师干嘛——只给我们到周五的时间做物理课题啊！她最近简直刻薄死了，不过我也听说她可能要离婚了？？天呐哈哈算了不管她了，我好无聊啊，晚饭后要来我家玩吗？我妈给我买了《波斯王子》，你可以看我在电视上打，然后咱们再去吃冻酸奶！\n艾瑞丝"
+    },
+    {
+      "index": 304,
+      "term": "Music Player",
+      "en": "Music Player",
+      "zh": "音乐播放器"
+    },
+    {
+      "index": 305,
+      "term": "End Demo",
+      "en": "End Demo",
+      "zh": "结束试玩版"
+    },
+    {
+      "index": 318,
+      "term": "Web Browser",
+      "en": "Web Browser",
+      "zh": "网页浏览器"
+    },
+    {
+      "index": 319,
+      "term": "@TheRadiantPath_",
+      "en": "@TheRadiantPath_",
+      "zh": "@TheRadiantPath_",
+      "keep_original": true
+    },
+    {
+      "index": 324,
+      "term": "Members area temporarily down",
+      "en": "Members area temporarily down",
+      "zh": "会员专区暂时无法访问"
+    },
+    {
+      "index": 326,
+      "term": "Username",
+      "en": "Username",
+      "zh": "用户名"
+    },
+    {
+      "index": 327,
+      "term": "Enter Username...",
+      "en": "Enter Username...",
+      "zh": "输入用户名……"
+    },
+    {
+      "index": 328,
+      "term": "Enter Password...",
+      "en": "Enter Password...",
+      "zh": "输入密码……"
+    },
+    {
+      "index": 329,
+      "term": "Login",
+      "en": "Login",
+      "zh": "登录"
+    },
+    {
+      "index": 330,
+      "term": "Invalid username or password.",
+      "en": "Invalid username or password.",
+      "zh": "用户名或密码无效。"
+    },
+    {
+      "index": 331,
+      "term": "Forgot Password?",
+      "en": "Forgot Password?",
+      "zh": "忘记密码？"
+    },
+    {
+      "index": 332,
+      "term": "Enter message...",
+      "en": "Enter message...",
+      "zh": "输入消息……"
+    },
+    {
+      "index": 336,
+      "term": "Ready to join?",
+      "en": "Ready to join?",
+      "zh": "准备好加入了吗？"
+    },
+    {
+      "index": 337,
+      "term": "some of you might be wondering, lily, why did you start a blog? today, i will answer that! my dream job is to be an author and a log is a way for me to practice more casual writing. hence, i started lily s world XD! i'm so tired of living in my suburban town where nothing happens. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and make them feel less alone. i can create worlds that live even when i die. So lie, basically immortality )",
+      "en": "some of you might be wondering, “lily, why did you start a blog?” today, i will answer that! my dream job is to be an author and a  <sprite name=\"alien\">log is a way for me to practice more casual writing. hence, i started lily’s world XD!\r\n\r\ni'm so tired of living in my suburban town where nothing happens. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and make them feel less alone. i can create worlds that live even when i die. So li<sprite name=\"watermelon\">e, basically immortality ;)\r\n\n",
+      "zh": "可能有人会好奇：“莉莉，你为什么要开博客呀？”今天我就来回答这个问题！我梦想的职业是当作家，而写博客（<sprite name=\"alien\">log）能让我练练随笔写作。于是我就开了“莉莉的世界 XD”！\r\n\r\n我真受够了住在这座什么事都不会发生的郊区小镇。但在写作的时候，我可以变成挥舞咒语拯救世界的女巫、破解百年悬案的侦探，或者名扬天下的大画家！我可以讲出让读者欣喜、勾起他们好奇心、让他们不再感到孤单的故事。我可以创造出哪怕我死去以后依然鲜活的世界。所以说（li<sprite name=\"watermelon\">e），这基本上就等于永生啦 ;)\r\n\n"
+    },
+    {
+      "index": 338,
+      "term": "also, i added the ability for you guys to change the background color of my blog! go try it :)",
+      "en": "also, i added the ability for you guys to change the background color of my blog! go try it :)",
+      "zh": "对了，我还给博客加了切换背景颜色的功能！快去试试吧 :)"
+    },
+    {
+      "index": 339,
+      "term": "ALEX",
+      "en": "ALEX",
+      "zh": "亚历克斯"
+    },
+    {
+      "index": 340,
+      "term": "3 photos Public",
+      "en": "3 photos\nPublic",
+      "zh": "3 张照片\n公开"
+    },
+    {
+      "index": 341,
+      "term": "Fashion",
+      "en": "Fashion",
+      "zh": "时尚"
+    },
+    {
+      "index": 342,
+      "term": "Members",
+      "en": "Members",
+      "zh": "成员"
+    },
+    {
+      "index": 343,
+      "term": "Email:",
+      "en": "Email:",
+      "zh": "邮箱："
+    },
+    {
+      "index": 344,
+      "term": "welcome",
+      "en": "welcome",
+      "zh": "欢迎"
+    },
+    {
+      "index": 345,
+      "term": "hello!",
+      "en": "hello!",
+      "zh": "你好！"
+    },
+    {
+      "index": 346,
+      "term": "lilypadXD",
+      "en": "lilypadXD",
+      "zh": "lilypadXD",
+      "keep_original": true
+    },
+    {
+      "index": 347,
+      "term": "F16 am i ugly? be brutally honest. i m not feeling well...what can i do to make myself prettier?",
+      "en": "F16 am i ugly? be brutally honest. i’m not feeling well...what can i do to make myself prettier?",
+      "zh": "女，16 岁，我长得很丑吗？请实话实说，别客气。我最近状态很不好……我要怎么做才能变漂亮一点？"
+    },
+    {
+      "index": 348,
+      "term": "You re a 5.5. Mostly positive facial features but some negative apparent. You d be prettier if you grew your hair out. Have you tried wearing more makeup?",
+      "en": "You’re a 5.5. Mostly positive facial features but some negative apparent. You’d be prettier if you grew your hair out. Have you tried wearing more makeup?",
+      "zh": "打 5.5 分吧。五官优点居多，但有几个缺点挺明显的。你要是把头发留长会更漂亮。试过多化点妆吗？"
+    },
+    {
+      "index": 349,
+      "term": "sexiijenn",
+      "en": "sexiijenn",
+      "zh": "sexiijenn",
+      "keep_original": true
+    },
+    {
+      "index": 350,
+      "term": "your facial symmetry is off (your left eye is bigger than your right) which you can fix through surgery when you re 18. you are slim but your body could be toned more (focus on chest and ab exercises). you have nice full lips which you could accentuate through lipstick.",
+      "en": "your facial symmetry is off (your left eye is bigger than your right) which you can fix through surgery when you’re 18. you are slim but your body could be toned more (focus on chest and ab exercises). you have nice full lips which you could accentuate through lipstick.",
+      "zh": "你的脸左右不对称（左眼比右眼大），不过满 18 岁可以做手术调整。你挺瘦的，但身材还可以再紧致点（重点练练胸部和腹部）。你的嘴唇挺饱满好看的，可以涂口红突出一下。"
+    },
+    {
+      "index": 351,
+      "term": "Guccixoxo",
+      "en": "Guccixoxo",
+      "zh": "Guccixoxo",
+      "keep_original": true
+    },
+    {
+      "index": 352,
+      "term": "nose is too flat, you should learn how to contour. u have thick hair but it doesn t frame ur face well, maybe get layers? also, try wearing low-rise pants instead of what you have on now.",
+      "en": "nose is too flat, you should learn how to contour. u have thick hair but it doesn’t frame ur face well, maybe get layers? also, try wearing low-rise pants instead of what you have on now.",
+      "zh": "鼻梁太塌了，你得学学怎么画鼻影修容。头发很厚但修饰不了脸型，要不要剪个层次？另外，试试穿低腰裤，别穿你身上那条了。"
+    },
+    {
+      "index": 353,
+      "term": "leoluver2",
+      "en": "leoluver2",
+      "zh": "leoluver2",
+      "keep_original": true
+    },
+    {
+      "index": 354,
+      "term": "Open Question",
+      "en": "Open Question",
+      "zh": "待解答问题"
+    },
+    {
+      "index": 355,
+      "term": "Answers (3)",
+      "en": "Answers (3)",
+      "zh": "全部回答（3）"
+    },
+    {
+      "index": 357,
+      "term": "Page not found",
+      "en": "Page not found",
+      "zh": "找不到页面"
+    },
+    {
+      "index": 358,
+      "term": "The page you are looking for does not exist. Please try again.",
+      "en": "The page you are looking for does not exist.\nPlease try again.",
+      "zh": "您访问的页面不存在。\n请重试。"
+    },
+    {
+      "index": 359,
+      "term": "Calculator",
+      "en": "Calculator",
+      "zh": "计算器"
+    },
+    {
+      "index": 360,
+      "term": "Enable webcam",
+      "en": "Enable webcam",
+      "zh": "启用摄像头"
+    },
+    {
+      "index": 361,
+      "term": "Use computer admin name",
+      "en": "Use computer admin name",
+      "zh": "使用电脑管理员名称"
+    },
+    {
+      "index": 362,
+      "term": "DECEMBER 15, 2003 irislovesdogs: yo wassup? lilypad89: reading the kite runner :) it s soooo good irislovesdogs: i have big news . lilypad89: ???? irislovesdogs: cam asked me out lilypad89: OMFG DID YOU SAY YES irislovesdogs: maybe XD irislovesdogs: ok i said yes lol lilypad89: omg YAY IM SO HAPPY FOR YOU!! cam better treat u right or he s going to face my wrath irislovesdogs: wow LOL ty 4 protecting me, my swordswoman ) im excited!!!! might see mean girls next weekend lilypad89: lucky, my mom won t let me but tell me how it goes!! irislovesdogs: omg I will!! gtg hw JANUARY 5, 2004 irislovesdogs: i have BIG news .. cam asked me to be his gf lilypad89: YAYYYY U GUYS are SO CUTE OMGGGGGG lilypad89: when will it be my turn :( lilypad89: forever alone bc im ugly *sigh* irislovesdogs: what about alex?? hes in love with you lol if he doesnt marry you i will ) irislovesdogs: also girl wtf ur not ugly. dont say that about my best friend < 3 lilypad89: trust me he doesn t. and remember when laurence called me pancake face? irislovesdogs: lily stfu yes alex does and ur GORGEOUS. laurence is a piece of shit and his opinion doesnt matter lilypad89: yeah but why would he say it if he didn t mean it? i wasn t even mad when he told me, if anything relieved. like finally someone is being honest about the way i look. irislovesdogs: laurence is only saying that cuz he has no life. DO NOT LISTEN TO HIM. anyway, are you free tn? i wanna tell you about me and cam and show you my new art piece! lilypad89: i canttttt cuz mom is taking me to a radiant path meeting thing. lilypad89: let's hang trmrw tho! gtg 4 the meeting irislovesdogs: before you go, i finally finished ur playlist. don't change the order of the songs! it'll remind you of my fav photo of you ) APRIL 25, 2004 irislovesdogs: im soooo hungry, wanna get a burger later? lilypad89: sorry, i can t have fast food before the retreat irislovesdogs: .k lilypad89: what? irislovesdogs: idk we barely hang out anymore and now ur acting weird with the retreat lilypad89: by being healthy? irislovesdogs: no, cuz ur not irislovesdogs: u dont bring lunch to school irislovesdogs: ur obsessed with everything Seraphine says irislovesdogs: also u look so skinny now. thats not being healthy lilypad89: im fine. the prep work is intense to show im committed to getting better lilypad89: and whats wrong with being skinny? i look good for once and seraphine is helping me. irislovesdogs: lily you were pretty then and you are pretty now. this has nothing to do with that. irislovesdogs: why have you been ignoring me? lilypad89: didnt wanna be a burden. u got cam to worry about now. lilypad89: i wish u d give Seraphine a chance. meet us this weekend! irislovesdogs: i cant dude. i told mom and she says Seraphine is not a good person. she wont let me lilypad89: WTF? u hate ur mom tho y did u tell her? irislovesdogs: maybe its all in my head but i dont like seraphine lilypad89: you met her 1 TIME omg wtf lilypad89: why dont u understand shes HELPING me??? irislovesdogs: can you please try to see it from my perspective? lilypad89: k",
+      "en": "DECEMBER 15, 2003 irislovesdogs: yo wassup? lilypad89: reading the kite runner :) it s soooo good irislovesdogs: i have big news . lilypad89: ???? irislovesdogs: cam asked me out lilypad89: OMFG DID YOU SAY YES irislovesdogs: maybe XD irislovesdogs: ok i said yes lol lilypad89: omg YAY IM SO HAPPY FOR YOU!! cam better treat u right or he s going to face my wrath irislovesdogs: wow LOL ty 4 protecting me, my swordswoman ) im excited!!!! might see mean girls next weekend lilypad89: lucky, my mom won t let me but tell me how it goes!! irislovesdogs: omg I will!! gtg hw JANUARY 5, 2004 irislovesdogs: i have BIG news .. cam asked me to be his gf lilypad89: YAYYYY U GUYS are SO CUTE OMGGGGGG lilypad89: when will it be my turn :( lilypad89: forever alone bc im ugly *sigh* irislovesdogs: what about alex?? hes in love with you lol if he doesnt marry you i will ) irislovesdogs: also girl wtf ur not ugly. dont say that about my best friend < 3 lilypad89: trust me he doesn t. and remember when laurence called me pancake face? irislovesdogs: lily stfu yes alex does and ur GORGEOUS. laurence is a piece of shit and his opinion doesnt matter lilypad89: yeah but why would he say it if he didn t mean it? i wasn t even mad when he told me, if anything relieved. like finally someone is being honest about the way i look. irislovesdogs: laurence is only saying that cuz he has no life. DO NOT LISTEN TO HIM. anyway, are you free tn? i wanna tell you about me and cam and show you my new art piece! lilypad89: i canttttt cuz mom is taking me to a radiant path meeting thing. lilypad89: let's hang trmrw tho! gtg 4 the meeting irislovesdogs: before you go, i finally finished ur playlist. don't change the order of the songs! it'll remind you of my fav photo of you ) APRIL 25, 2004 irislovesdogs: im soooo hungry, wanna get a burger later? lilypad89: sorry, i can t have fast food before the retreat irislovesdogs: .k lilypad89: what? irislovesdogs: idk we barely hang out anymore and now ur acting weird with the retreat lilypad89: by being healthy? irislovesdogs: no, cuz ur not irislovesdogs: u dont bring lunch to school irislovesdogs: ur obsessed with everything Seraphine says irislovesdogs: also u look so skinny now. thats not being healthy lilypad89: im fine. the prep work is intense to show im committed to getting better lilypad89: and whats wrong with being skinny? i look good for once and seraphine is helping me. irislovesdogs: lily you were pretty then and you are pretty now. this has nothing to do with that. irislovesdogs: why have you been ignoring me? lilypad89: didnt wanna be a burden. u got cam to worry about now. lilypad89: i wish u d give Seraphine a chance. meet us this weekend! irislovesdogs: i cant dude. i told mom and she says Seraphine is not a good person. she wont let me lilypad89: WTF? u hate ur mom tho y did u tell her? irislovesdogs: maybe its all in my head but i dont like seraphine lilypad89: you met her 1 TIME omg wtf lilypad89: why dont u understand shes HELPING me??? irislovesdogs: can you please try to see it from my perspective? lilypad89: k",
+      "zh": "2003年12月15日\nirislovesdogs：哟，干嘛呢？\nlilypad89：在看《追风筝的人》（The Kite Runner） :) 超——级好看\nirislovesdogs：我有个大消息……\nlilypad89：？？？？\nirislovesdogs：卡姆约我出去玩了\nlilypad89：我的天啊你答应了吗\nirislovesdogs：……可能吧 XD\nirislovesdogs：好啦我答应了哈哈\nlilypad89：天哪太棒了！！我真替你开心！！卡姆最好好好对你，不然他就等着承受我的怒火吧\nirislovesdogs：哇哈哈谢谢你罩着我，我的女侠 ;) 我好激动！！！！下周末可能会去看《贱女孩》\nlilypad89：真羡慕，我妈不让我看，不过你看完一定要跟我讲！！\nirislovesdogs：那必须的！！先闪了，写作业去\n2004年1月5日\nirislovesdogs：我有个超大的消息……卡姆问我要不要当他女朋友了\nlilypad89：耶——！！你们俩也太甜了吧天哪啊啊啊\nlilypad89：什么时候才能轮到我呀 :(\nlilypad89：注定孤独终老，因为我太丑了 *叹气*\nirislovesdogs：那亚历克斯呢？？他明明迷死你了哈哈，他要是不娶你我就娶你 ;)\nirislovesdogs：还有姐妹搞什么鬼你才不丑。不许这么说我最好的朋友 </3\nlilypad89：相信我他真没有。你还记得劳伦斯叫我大饼脸吗？\nirislovesdogs：莉莉你快闭嘴，亚历克斯绝对喜欢你，而且你超美的。劳伦斯就是个人渣，他的鬼话根本不值一提\nlilypad89：话是这么说，可他要不是真心这么觉得，干嘛那么说呢？他跟我说的时候我甚至都没生气，反而松了口气。好像终于有人肯对我长什么样说句实话了。\nirislovesdogs：劳伦斯那么说纯粹是因为他自己闲得发慌。千万别听他瞎扯。对了，你今晚有空吗？我想跟你聊聊我和卡姆，还想给你看我新画的画！\nlilypad89：我实在去不了啦，我妈要带我去参加一个叫光耀之路的聚会什么的。\nlilypad89：不过明天咱们一起玩吧！我得先去那个聚会了\nirislovesdogs：走之前跟你说一声，你的歌单我终于做完啦。千万别打乱曲目顺序！它会让你想起我最喜欢的那张你的照片 ;)\n2004年4月25日\nirislovesdogs：我饿——死了，待会儿去吃汉堡吗？\nlilypad89：抱歉，去静修营之前我不能再吃快餐了\nirislovesdogs：……行吧\nlilypad89：怎么了？\nirislovesdogs：说不上来，咱们现在几乎都不一起玩了，而且为了那个静修营你整个人都怪怪的\nlilypad89：变得更健康也算怪？\nirislovesdogs：不是，因为你根本就不健康\nirislovesdogs：你连午饭都不带去学校了\nirislovesdogs：塞拉菲娜说什么你都魔怔似的听进去\nirislovesdogs：而且你现在瘦得吓人。那不叫“健康”\nlilypad89：我没事。营前准备本来就强度很高，这样才能证明我是真心想变好的\nlilypad89：再说瘦一点有什么不好？我头一次觉得自己挺好看的，而且塞拉菲娜是在帮我。\nirislovesdogs：莉莉，你以前就漂亮，现在也漂亮。这根本不是漂不漂亮的事。\nirislovesdogs：你为什么一直躲着我？\nlilypad89：我不想给你添麻烦。你现在还有卡姆要顾着呢。\nlilypad89：我真希望你能给塞拉菲娜一个机会。这周末来见见我们吧！\nirislovesdogs：我真去不了啊姐妹。我跟我妈说了，她说塞拉菲娜不是什么好人，不让我去\nlilypad89：搞什么鬼？你平时不是最讨厌你妈吗，干嘛跟她说？\nirislovesdogs：也许是我多心了，但我就是不喜欢塞拉菲娜\nlilypad89：你才见过她一次好吗，什么鬼\nlilypad89：你怎么就是不明白她是在帮我呢？？？\nirislovesdogs：你能不能试着站在我的角度想想？\nlilypad89：嗯"
+    },
+    {
+      "index": 363,
+      "term": "Casey Edwards, Robin Adams",
+      "en": "Casey Edwards, Robin Adams",
+      "zh": "Casey Edwards, Robin Adams",
+      "keep_original": true
+    },
+    {
+      "index": 365,
+      "term": "Voiceover Volume",
+      "en": "Voiceover Volume",
+      "zh": "语音音量"
+    },
+    {
+      "index": 366,
+      "term": "Resolution",
+      "en": "Resolution",
+      "zh": "分辨率"
+    }
+  ]
+}

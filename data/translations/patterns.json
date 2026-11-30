@@ -1,0 +1,190 @@
+{
+  "patterns": [
+    {
+      "id": "shooter_score",
+      "regex": "^Score:\\s*(?<n>\\d+)$",
+      "replacement": "得分：${n}",
+      "scope": "global"
+    },
+    {
+      "id": "chat_members_count",
+      "regex": "^(?<n>\\d+)\\s+members?$",
+      "replacement": "${n} 位成员",
+      "scope": "global"
+    },
+    {
+      "id": "email_quote_header_bold",
+      "regex": "^<b>On\\s+(?<date>[^,]+,\\s*\\d{4}),\\s+(?<sender>.+?)\\s+(?<emailTag><color=[^>]+><u><[^>]+></u></color>)\\s+wrote:</b>$",
+      "replacement": "<b>于 ${date}，${sender} ${emailTag} 写道：</b>",
+      "scope": "global"
+    },
+    {
+      "id": "email_quote_header_plain",
+      "regex": "^On\\s+(?<date>[^,]+,\\s*\\d{4}|\\d{1,2}/\\d{1,2}/\\d{4}),\\s+(?<sender>.+?)\\s+(?<emailTag><?\\s*<color=[^>]+>[^<]+</color>\\s*>?)\\s+wrote:$",
+      "replacement": "于 ${date}，${sender} ${emailTag} 写道：",
+      "scope": "global"
+    },
+    {
+      "id": "chat_is_typing",
+      "regex": "^(?<name>[^\\r\\n]+?)\\s+is typing\\.\\.\\.$",
+      "replacement": "${name} 正在输入……",
+      "scope": "global"
+    },
+    {
+      "id": "phonechat_help_echo",
+      "regex": "^(?<prefix><color=[^>]+><b>[^<]+</b></color>):\\s*help$",
+      "replacement": "${prefix}：帮助",
+      "scope": "global"
+    },
+    {
+      "id": "resolution_native_4k",
+      "regex": "^2160p\\s*\\(4K\\)\\s*\\(Native\\)$",
+      "replacement": "2160p（4K）（原生）",
+      "scope": "global"
+    },
+    {
+      "id": "resolution_native",
+      "regex": "^(?<res>\\d{3,4}(?:p|x\\d{3,4}))\\s*\\(Native\\)$",
+      "replacement": "${res}（原生）",
+      "scope": "global"
+    },
+    {
+      "id": "welcome_user",
+      "regex": "^Welcome,\\s*(?<name>[^!.,\\r\\n]+)!$",
+      "replacement": "欢迎，${name}！",
+      "scope": "global"
+    },
+    {
+      "id": "welcome_back_user",
+      "regex": "^Welcome back,\\s*(?<name>[^!.,\\r\\n]+)!$",
+      "replacement": "欢迎回来，${name}！",
+      "scope": "global"
+    },
+    {
+      "id": "thanks_user",
+      "regex": "^Thanks,\\s*(?<name>[^!.,\\r\\n]+)$",
+      "replacement": "谢谢，${name}",
+      "scope": "global"
+    },
+    {
+      "id": "throwback_saved_between",
+      "regex": "^Saved (?<n>\\d+) times? between December 1, 2003 and (?<date>.+)$",
+      "replacement": "自 2003年12月1日 至 ${date} 期间共存档 ${n} 次",
+      "scope": "global"
+    },
+    {
+      "id": "sys_operating_system",
+      "regex": "^<b>OPERATING SYSTEM:</b>\\s*(?<val>.+)$",
+      "replacement": "<b>操作系统：</b> ${val}",
+      "scope": "global"
+    },
+    {
+      "id": "sys_session_length",
+      "regex": "^<b>SESSION LENGTH:</b>\\s*(?<val>.+)$",
+      "replacement": "<b>会话时长：</b> ${val}",
+      "scope": "global"
+    },
+    {
+      "id": "sys_local_time",
+      "regex": "^<b>LOCAL TIME:</b>\\s*(?<val>.+)$",
+      "replacement": "<b>本地时间：</b> ${val}",
+      "scope": "global"
+    },
+    {
+      "id": "date_jan",
+      "regex": "(?i)^January\\s+(?<d>\\d{1,2}),\\s*(?<y>\\d{4})$",
+      "replacement": "${y}年1月${d}日",
+      "scope": "global"
+    },
+    {
+      "id": "date_feb",
+      "regex": "(?i)^February\\s+(?<d>\\d{1,2}),\\s*(?<y>\\d{4})$",
+      "replacement": "${y}年2月${d}日",
+      "scope": "global"
+    },
+    {
+      "id": "date_mar",
+      "regex": "(?i)^March\\s+(?<d>\\d{1,2}),\\s*(?<y>\\d{4})$",
+      "replacement": "${y}年3月${d}日",
+      "scope": "global"
+    },
+    {
+      "id": "date_apr",
+      "regex": "(?i)^April\\s+(?<d>\\d{1,2}),\\s*(?<y>\\d{4})$",
+      "replacement": "${y}年4月${d}日",
+      "scope": "global"
+    },
+    {
+      "id": "date_may",
+      "regex": "(?i)^May\\s+(?<d>\\d{1,2}),\\s*(?<y>\\d{4})$",
+      "replacement": "${y}年5月${d}日",
+      "scope": "global"
+    },
+    {
+      "id": "date_jun",
+      "regex": "(?i)^June\\s+(?<d>\\d{1,2}),\\s*(?<y>\\d{4})$",
+      "replacement": "${y}年6月${d}日",
+      "scope": "global"
+    },
+    {
+      "id": "date_jul",
+      "regex": "(?i)^July\\s+(?<d>\\d{1,2}),\\s*(?<y>\\d{4})$",
+      "replacement": "${y}年7月${d}日",
+      "scope": "global"
+    },
+    {
+      "id": "date_aug",
+      "regex": "(?i)^August\\s+(?<d>\\d{1,2}),\\s*(?<y>\\d{4})$",
+      "replacement": "${y}年8月${d}日",
+      "scope": "global"
+    },
+    {
+      "id": "date_sep",
+      "regex": "(?i)^September\\s+(?<d>\\d{1,2}),\\s*(?<y>\\d{4})$",
+      "replacement": "${y}年9月${d}日",
+      "scope": "global"
+    },
+    {
+      "id": "date_oct",
+      "regex": "(?i)^October\\s+(?<d>\\d{1,2}),\\s*(?<y>\\d{4})$",
+      "replacement": "${y}年10月${d}日",
+      "scope": "global"
+    },
+    {
+      "id": "date_nov",
+      "regex": "(?i)^November\\s+(?<d>\\d{1,2}),\\s*(?<y>\\d{4})$",
+      "replacement": "${y}年11月${d}日",
+      "scope": "global"
+    },
+    {
+      "id": "date_dec",
+      "regex": "(?i)^December\\s+(?<d>\\d{1,2}),\\s*(?<y>\\d{4})$",
+      "replacement": "${y}年12月${d}日",
+      "scope": "global"
+    },
+    {
+      "id": "clock_am_hms",
+      "regex": "(?i)^(?<h>\\d{1,2}):(?<m>\\d{2}):(?<s>\\d{2})\\s*AM$",
+      "replacement": "上午 ${h}:${m}:${s}",
+      "scope": "global"
+    },
+    {
+      "id": "clock_pm_hms",
+      "regex": "(?i)^(?<h>\\d{1,2}):(?<m>\\d{2}):(?<s>\\d{2})\\s*PM$",
+      "replacement": "下午 ${h}:${m}:${s}",
+      "scope": "global"
+    },
+    {
+      "id": "clock_am_hm",
+      "regex": "(?i)^(?<h>\\d{1,2}):(?<m>\\d{2})\\s*AM$",
+      "replacement": "上午 ${h}:${m}",
+      "scope": "global"
+    },
+    {
+      "id": "clock_pm_hm",
+      "regex": "(?i)^(?<h>\\d{1,2}):(?<m>\\d{2})\\s*PM$",
+      "replacement": "下午 ${h}:${m}",
+      "scope": "global"
+    }
+  ]
+}

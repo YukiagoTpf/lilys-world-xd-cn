@@ -1,0 +1,40 @@
+# Python virtual environment and bytecode caches
+tools/.venv/
+.venv/
+**/__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# .NET / C# build outputs and IDE caches
+plugin/bin/
+plugin/obj/
+plugin/tests/bin/
+plugin/tests/obj/
+.vs/
+*.user
+*.suo
+
+# Release staging, archives, and local install manifests
+dist/
+*.zip
+
+# Compiled translation packs and reports (regenerated via build_pack.py / validate_translations.py)
+data/build/
+
+# Raw extracted English dumps from licensed game assets (keep summary.json for statistics)
+data/extracted/*.json
+!data/extracted/summary.json
+
+# Generated localized media binaries (distributed via GitHub Releases, regenerated locally)
+assets-media/textures/out/
+assets-media/textures/_work/
+assets-media/pdf/RadiantPathEbook_zh.pdf
+assets-media/pdf/_ebook_zh_build.html
+
+# Logs, crash dumps, and temporary files
+*.dmp
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

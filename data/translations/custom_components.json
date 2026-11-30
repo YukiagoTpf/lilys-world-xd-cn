@@ -1,0 +1,1852 @@
+{
+  "entries": [
+    {
+      "id": "comp_0001",
+      "pack_bucket": "consoleHack",
+      "en": "C:\\Users\\Lily>",
+      "zh": "C:\\Users\\Lily>",
+      "keep_original": true
+    },
+    {
+      "id": "comp_0002",
+      "pack_bucket": "emailErrors",
+      "en": "Password changed 21 years ago",
+      "zh": "密码已于 21 年前更改"
+    },
+    {
+      "id": "comp_0003",
+      "pack_bucket": "flavorTexts",
+      "en": "<i>Veckatimest</i> by Grizzly Bear is on the turntable.",
+      "zh": "唱机上正放着 Grizzly Bear 的<i>《Veckatimest》</i>。"
+    },
+    {
+      "id": "comp_0004",
+      "pack_bucket": "flavorTexts",
+      "en": "A flower, a blue sky; these are life's simple pleasures.",
+      "zh": "一朵花，一片蓝天；这就是生活中最简单的快乐。"
+    },
+    {
+      "id": "comp_0005",
+      "pack_bucket": "flavorTexts",
+      "en": "Dust coats the yarn; this hasn't been touched in years.",
+      "zh": "毛线落满了灰，已经很多年没人碰过了。"
+    },
+    {
+      "id": "comp_0006",
+      "pack_bucket": "flavorTexts",
+      "en": "Paintings of the night sky. She truly is a skilled painter.",
+      "zh": "描绘夜空的画作。她确实很有绘画天赋。"
+    },
+    {
+      "id": "comp_0007",
+      "pack_bucket": "flavorTexts",
+      "en": "Peaches are her favorite fruit.",
+      "zh": "桃子是她最喜欢的水果。"
+    },
+    {
+      "id": "comp_0008",
+      "pack_bucket": "flavorTexts",
+      "en": "She wonders where the woman in the tapestry is going.",
+      "zh": "她想知道挂毯里的女人究竟要去往何方。"
+    },
+    {
+      "id": "comp_0009",
+      "pack_bucket": "flavorTexts",
+      "en": "Smile!",
+      "zh": "笑一个！"
+    },
+    {
+      "id": "comp_0010",
+      "pack_bucket": "flavorTexts",
+      "en": "Some of the brushes are still wet from being recently used.",
+      "zh": "几支画笔还湿润着，显然刚用过不久。"
+    },
+    {
+      "id": "comp_0011",
+      "pack_bucket": "flavorTexts",
+      "en": "The lightbulb needs to be replaced.",
+      "zh": "灯泡该换了。"
+    },
+    {
+      "id": "comp_0012",
+      "pack_bucket": "flavorTexts",
+      "en": "This is a painting",
+      "zh": "这是一幅画"
+    },
+    {
+      "id": "comp_0013",
+      "pack_bucket": "flavorTexts",
+      "en": "This is a record player",
+      "zh": "这是一台唱片机"
+    },
+    {
+      "id": "comp_0014",
+      "pack_bucket": "flavorTexts",
+      "en": "You need to stay inside.\n",
+      "zh": "你得待在屋里。\n"
+    },
+    {
+      "id": "comp_0015",
+      "pack_bucket": "flavorTexts",
+      "en": "You're not ready to leave.",
+      "zh": "你还没准备好离开。"
+    },
+    {
+      "id": "comp_0016",
+      "pack_bucket": "journal",
+      "en": "1/5\r\ni found this cool dress up game!! i already know iris would love this. note to self: send it to her and don't say anything xD\n\nin other news, i really can’t stand mom. she’s on a “health cleanse” and it’s made her even more annoying. i came home from school and i was hungry so i asked if there was food but she just yelled at me. ever since dad left us, she’s been obsessed with her diet. seraphine says i should try to understand what my mom is going through but i feel like that doesn’t justify her for insulting me all the time.\r\n\r\nanother big update: i got pills for my “depression.” so far i’ve just been getting terrible headaches from it but dr. whitmore told me i have to stick it through. honestly, i’m shaking even typing this. will i still be “me” on these meds? am i going to need medication to feel normal for the rest of my life? i havent told anyone but iris about this cuz i dont want everyone to think im some friendless freak who needs drugs to be “normal.” im sure someone at school will find out and ill be psycho girl soon enough.\r\n",
+      "zh": "1月5日\n我找到一个超酷的换装游戏！！我就知道艾瑞丝肯定会喜欢的。提醒自己：直接发给她，什么也别说 xD\n\n另外，我真是受够我妈了。她最近在搞什么“健康排毒”，整个人变得更让人抓狂了。我放学回家饿得要命，问了句有没有吃的，结果她直接冲我大吼大叫。自从我爸离开我们以后，她就对节食魔怔了。塞拉菲娜说我应该试着体谅我妈的处境，但我觉得这也不是她天天辱骂我的理由。\n\n还有件大事：我拿到治“抑郁症”的药了。到目前为止，吃了只觉得头疼得要死，但惠特莫尔医生说我必须坚持下去。说真的，我连打下这行字手都在抖。吃了这些药之后，我还是“我”吗？难道我这辈子都得靠吃药才能像个正常人一样活下去吗？除了艾瑞丝我谁也没告诉，因为我不想让别人觉得我是个没朋友的怪胎，连当个“正常人”都得靠吃药。学校里肯定早晚会有人知道的，用不了多久我就会变成大家口中的神经病女孩了。\n"
+    },
+    {
+      "id": "comp_0017",
+      "pack_bucket": "journal",
+      "en": "do i look pretty?",
+      "zh": "我好看吗？"
+    },
+    {
+      "id": "comp_0018",
+      "pack_bucket": "journal",
+      "en": "please make me beautiful",
+      "zh": "求求你让我变漂亮"
+    },
+    {
+      "id": "comp_0019",
+      "pack_bucket": "notepadAndTts",
+      "en": "BEHIND YOU.",
+      "zh": "就在你身后。"
+    },
+    {
+      "id": "comp_0020",
+      "pack_bucket": "notepadAndTts",
+      "en": "GET OUT.",
+      "zh": "滚出去。"
+    },
+    {
+      "id": "comp_0021",
+      "pack_bucket": "notepadAndTts",
+      "en": "G̷̅̓̕̕Õ̶̌̈́̚Ŏ̴͒̆̃D̷̓͑̀̇ ̵̃̃͂͝L̷̬̏̄͌UCK",
+      "zh": "祝 你 好 运"
+    },
+    {
+      "id": "comp_0022",
+      "pack_bucket": "notepadAndTts",
+      "en": "I SEE YOU.",
+      "zh": "我看见你了。"
+    },
+    {
+      "id": "comp_0023",
+      "pack_bucket": "notepadAndTts",
+      "en": "TOO LATE.",
+      "zh": "太晚了。"
+    },
+    {
+      "id": "comp_0024",
+      "pack_bucket": "notifications",
+      "en": "Good luck",
+      "zh": "祝你好运"
+    },
+    {
+      "id": "comp_0025",
+      "pack_bucket": "notifications",
+      "en": "Good luck.",
+      "zh": "祝你好运。"
+    },
+    {
+      "id": "comp_0026",
+      "pack_bucket": "phoneDialer",
+      "en": "*beep*",
+      "zh": "*“滴”声*"
+    },
+    {
+      "id": "comp_0027",
+      "pack_bucket": "phoneDialer",
+      "en": "*ringing*",
+      "zh": "*电话铃响*"
+    },
+    {
+      "id": "comp_0028",
+      "pack_bucket": "phoneDialer",
+      "en": "for more information about our practice",
+      "zh": "如需了解更多诊所信息"
+    },
+    {
+      "id": "comp_0029",
+      "pack_bucket": "phoneDialer",
+      "en": "hang up and call 911",
+      "zh": "挂断电话并拨打 911"
+    },
+    {
+      "id": "comp_0030",
+      "pack_bucket": "phoneDialer",
+      "en": "hello you've reached the voicemail",
+      "zh": "您好，您已接通语音信箱"
+    },
+    {
+      "id": "comp_0031",
+      "pack_bucket": "phoneDialer",
+      "en": "if this is an emergency please",
+      "zh": "如遇紧急情况，请"
+    },
+    {
+      "id": "comp_0032",
+      "pack_bucket": "phoneDialer",
+      "en": "of hope therapy center",
+      "zh": "这里是希望心理治疗中心"
+    },
+    {
+      "id": "comp_0033",
+      "pack_bucket": "phoneDialer",
+      "en": "otherwise please leave a message after the tone",
+      "zh": "否则请在提示音后留言"
+    },
+    {
+      "id": "comp_0034",
+      "pack_bucket": "phoneDialer",
+      "en": "you can visit our website at hopetherapycenter.com",
+      "zh": "请访问我们的网站 hopetherapycenter.com"
+    },
+    {
+      "id": "comp_0035",
+      "pack_bucket": "quizzes",
+      "en": "\rDo you want to be happy?",
+      "zh": "你想获得快乐吗？"
+    },
+    {
+      "id": "comp_0036",
+      "pack_bucket": "quizzes",
+      "en": "\rIs there something about yourself you wish you could change?",
+      "zh": "你身上有没有什么地方，是你希望能够改变的？"
+    },
+    {
+      "id": "comp_0037",
+      "pack_bucket": "quizzes",
+      "en": "Do looks matter?",
+      "zh": "外貌重要吗？"
+    },
+    {
+      "id": "comp_0038",
+      "pack_bucket": "quizzes",
+      "en": "Do you believe extreme actions can be justified?",
+      "zh": "你相信极端行为有时是情有可原的吗？"
+    },
+    {
+      "id": "comp_0039",
+      "pack_bucket": "quizzes",
+      "en": "Have you ever felt jealous of a friend?",
+      "zh": "你曾嫉妒过自己的朋友吗？"
+    },
+    {
+      "id": "comp_0040",
+      "pack_bucket": "quizzes",
+      "en": "Have you ever felt lonely?",
+      "zh": "你曾感到过孤独吗？"
+    },
+    {
+      "id": "comp_0041",
+      "pack_bucket": "quizzes",
+      "en": "Have you ever felt that the lives of those around you would be better if you weren’t in them?",
+      "zh": "你曾觉得，如果没有你的存在，身边人的生活会变得更好吗？"
+    },
+    {
+      "id": "comp_0042",
+      "pack_bucket": "quizzes",
+      "en": "Have you ever looked in the mirror and been disappointed with your appearance?",
+      "zh": "你曾看着镜子，对自己的外表感到失望吗？"
+    },
+    {
+      "id": "comp_0043",
+      "pack_bucket": "quizzes",
+      "en": "Have you ever wanted to die?",
+      "zh": "你曾有过想死的念头吗？"
+    },
+    {
+      "id": "comp_0044",
+      "pack_bucket": "quizzes",
+      "en": "Would you give up everything to be truly happy?",
+      "zh": "为了获得真正的快乐，你愿意放弃一切吗？"
+    },
+    {
+      "id": "comp_0045",
+      "pack_bucket": "quizzes",
+      "en": "Disappointed. I thought we were close enough to be besties.",
+      "zh": "挺失落的，我以为我们好到可以算死党了。"
+    },
+    {
+      "id": "comp_0046",
+      "pack_bucket": "quizzes",
+      "en": "Do you actually trust her or just have fun with her?",
+      "zh": "你是真的信任她，还是只是觉得跟她玩得开心？"
+    },
+    {
+      "id": "comp_0047",
+      "pack_bucket": "quizzes",
+      "en": "Encourage her to break up with him but do not tell her what you saw.",
+      "zh": "劝她跟他分手，但不告诉她你亲眼看到的事。"
+    },
+    {
+      "id": "comp_0048",
+      "pack_bucket": "quizzes",
+      "en": "Every day",
+      "zh": "每天都聊"
+    },
+    {
+      "id": "comp_0049",
+      "pack_bucket": "quizzes",
+      "en": "Every week",
+      "zh": "每周都聊"
+    },
+    {
+      "id": "comp_0050",
+      "pack_bucket": "quizzes",
+      "en": "Go to her house with ice cream and face masks. Telling her this news won’t be easy and she needs comfort.",
+      "zh": "带上冰淇淋和面膜去她家。这消息太难开口了，她需要安慰。"
+    },
+    {
+      "id": "comp_0051",
+      "pack_bucket": "quizzes",
+      "en": "Have you had a serious fight? What happened?",
+      "zh": "你们俩大吵过一架吗？后来怎么样了？"
+    },
+    {
+      "id": "comp_0052",
+      "pack_bucket": "quizzes",
+      "en": "Her. We tell each other everything!",
+      "zh": "当然是她，我们俩无话不谈！"
+    },
+    {
+      "id": "comp_0053",
+      "pack_bucket": "quizzes",
+      "en": "Here and there",
+      "zh": "偶尔聊几句"
+    },
+    {
+      "id": "comp_0054",
+      "pack_bucket": "quizzes",
+      "en": "How often do you talk?",
+      "zh": "你们多久聊一次天？"
+    },
+    {
+      "id": "comp_0055",
+      "pack_bucket": "quizzes",
+      "en": "How would she react if you called her out of the blue?",
+      "zh": "如果你突然给她打电话，她会是什么反应？"
+    },
+    {
+      "id": "comp_0056",
+      "pack_bucket": "quizzes",
+      "en": "I trust her, but not with all of my secrets.",
+      "zh": "我信任她，但不会把所有秘密都告诉她。"
+    },
+    {
+      "id": "comp_0057",
+      "pack_bucket": "quizzes",
+      "en": "If she called someone else her best friend, how would you feel?",
+      "zh": "如果她管别人叫自己最好的朋友，你会怎么想？"
+    },
+    {
+      "id": "comp_0058",
+      "pack_bucket": "quizzes",
+      "en": "My group chat of besties, which of course she’s in!",
+      "zh": "闺蜜群聊，当然里面肯定也有她！"
+    },
+    {
+      "id": "comp_0059",
+      "pack_bucket": "quizzes",
+      "en": "No. What if she steals him?",
+      "zh": "不会，万一她把他抢走了怎么办？"
+    },
+    {
+      "id": "comp_0060",
+      "pack_bucket": "quizzes",
+      "en": "Nothing. That’s what I expected.",
+      "zh": "无所谓，本来就在意料之中。"
+    },
+    {
+      "id": "comp_0061",
+      "pack_bucket": "quizzes",
+      "en": "Nothing. This isn’t your business.",
+      "zh": "什么也不做，这不关我的事。"
+    },
+    {
+      "id": "comp_0062",
+      "pack_bucket": "quizzes",
+      "en": "She knows all of my secrets AND we have the best time together.",
+      "zh": "她知道我所有的秘密，而且我们在一起总是超开心。"
+    },
+    {
+      "id": "comp_0063",
+      "pack_bucket": "quizzes",
+      "en": "She would never do that!",
+      "zh": "她才不会这么做呢！"
+    },
+    {
+      "id": "comp_0064",
+      "pack_bucket": "quizzes",
+      "en": "She wouldn’t answer.",
+      "zh": "她压根不会接。"
+    },
+    {
+      "id": "comp_0065",
+      "pack_bucket": "quizzes",
+      "en": "She’s a vibe, and that’s it!",
+      "zh": "就是气场挺合得来，仅此而已！"
+    },
+    {
+      "id": "comp_0066",
+      "pack_bucket": "quizzes",
+      "en": "Someone else. She’ll hear from me eventually.",
+      "zh": "先告诉别人，反正她早晚会听我说的。"
+    },
+    {
+      "id": "comp_0067",
+      "pack_bucket": "quizzes",
+      "en": "We both apologized, and now we’re stronger than ever!",
+      "zh": "我们俩互相道了歉，现在感情比以前更铁了！"
+    },
+    {
+      "id": "comp_0068",
+      "pack_bucket": "quizzes",
+      "en": "We’re not close enough to fight / We fought, and we’re not as close anymore.",
+      "zh": "我们还没熟到会吵架 / 吵过一架，之后就不像以前那么亲近了。"
+    },
+    {
+      "id": "comp_0069",
+      "pack_bucket": "quizzes",
+      "en": "We’re okay now, but getting through that wasn’t easy.",
+      "zh": "现在算是和好了，不过当时挺难熬的。"
+    },
+    {
+      "id": "comp_0070",
+      "pack_bucket": "quizzes",
+      "en": "Yes, and we have a secret nickname for him too!",
+      "zh": "会啊，我们还会悄悄给他起个专属代号！"
+    },
+    {
+      "id": "comp_0071",
+      "pack_bucket": "quizzes",
+      "en": "Yes. Someone has to call dibs!",
+      "zh": "会，毕竟总得先占个坑！"
+    },
+    {
+      "id": "comp_0072",
+      "pack_bucket": "quizzes",
+      "en": "You catch her boyfriend cheating. What do you do?",
+      "zh": "你撞见她男朋友劈腿了，你会怎么做？"
+    },
+    {
+      "id": "comp_0073",
+      "pack_bucket": "quizzes",
+      "en": "You have a crush. Do you tell her?",
+      "zh": "你有暗恋的对象了，会告诉她吗？"
+    },
+    {
+      "id": "comp_0074",
+      "pack_bucket": "quizzes",
+      "en": "You just got MAJOR gossip. Who do you tell first?",
+      "zh": "你刚听说了一个超大八卦，你会第一个告诉谁？"
+    },
+    {
+      "id": "comp_0075",
+      "pack_bucket": "quizzes",
+      "en": "“Hey girl! Tell me EVERYTHING.”",
+      "zh": "“姐妹！快把所有事都告诉我！”"
+    },
+    {
+      "id": "comp_0076",
+      "pack_bucket": "quizzes",
+      "en": "“What’s up? Why are you calling?”",
+      "zh": "“怎么啦？突然打电话有什么事？”"
+    },
+    {
+      "id": "comp_0077",
+      "pack_bucket": "uiMisc",
+      "en": "Ohio",
+      "zh": "俄亥俄州"
+    },
+    {
+      "id": "comp_0078",
+      "pack_bucket": "uiMisc",
+      "en": "Colin",
+      "zh": "科林"
+    },
+    {
+      "id": "comp_0079",
+      "pack_bucket": "uiMisc",
+      "en": "Me",
+      "zh": "我"
+    },
+    {
+      "id": "comp_0080",
+      "pack_bucket": "uiMisc",
+      "en": "Stephen",
+      "zh": "史蒂芬"
+    },
+    {
+      "id": "comp_0081",
+      "pack_bucket": "uiMisc",
+      "en": "1440p (Native)",
+      "zh": "1440p（原生）"
+    },
+    {
+      "id": "comp_0082",
+      "pack_bucket": "uiMisc",
+      "en": "5star",
+      "zh": "5star",
+      "keep_original": true
+    },
+    {
+      "id": "comp_0083",
+      "pack_bucket": "uiMisc",
+      "en": "Alex Never Sleeps",
+      "zh": "不眠亚历克斯"
+    },
+    {
+      "id": "comp_0084",
+      "pack_bucket": "uiMisc",
+      "en": "BFF Test",
+      "zh": "闺蜜测试"
+    },
+    {
+      "id": "comp_0085",
+      "pack_bucket": "uiMisc",
+      "en": "Bella Witch",
+      "zh": "贝拉女巫"
+    },
+    {
+      "id": "comp_0086",
+      "pack_bucket": "uiMisc",
+      "en": "Business Search",
+      "zh": "企业查询"
+    },
+    {
+      "id": "comp_0087",
+      "pack_bucket": "uiMisc",
+      "en": "CallNow",
+      "zh": "CallNow",
+      "keep_original": true
+    },
+    {
+      "id": "comp_0088",
+      "pack_bucket": "uiMisc",
+      "en": "Dr. Oberon",
+      "zh": "奥伯伦医生"
+    },
+    {
+      "id": "comp_0089",
+      "pack_bucket": "uiMisc",
+      "en": "Dressup Game",
+      "zh": "换装游戏"
+    },
+    {
+      "id": "comp_0090",
+      "pack_bucket": "uiMisc",
+      "en": "Error",
+      "zh": "错误"
+    },
+    {
+      "id": "comp_0091",
+      "pack_bucket": "uiMisc",
+      "en": "Find Real People",
+      "zh": "真实寻人网"
+    },
+    {
+      "id": "comp_0092",
+      "pack_bucket": "uiMisc",
+      "en": "Flutter",
+      "zh": "Flutter",
+      "keep_original": true
+    },
+    {
+      "id": "comp_0093",
+      "pack_bucket": "uiMisc",
+      "en": "GirlsOnly",
+      "zh": "GirlsOnly",
+      "keep_original": true
+    },
+    {
+      "id": "comp_0094",
+      "pack_bucket": "uiMisc",
+      "en": "History",
+      "zh": "历史记录"
+    },
+    {
+      "id": "comp_0095",
+      "pack_bucket": "uiMisc",
+      "en": "Hope Therapy",
+      "zh": "希望治疗中心"
+    },
+    {
+      "id": "comp_0096",
+      "pack_bucket": "uiMisc",
+      "en": "Hosty",
+      "zh": "Hosty",
+      "keep_original": true
+    },
+    {
+      "id": "comp_0097",
+      "pack_bucket": "uiMisc",
+      "en": "Iris Inks",
+      "zh": "艾瑞丝画记"
+    },
+    {
+      "id": "comp_0098",
+      "pack_bucket": "uiMisc",
+      "en": "Life After Cults",
+      "zh": "走出邪教"
+    },
+    {
+      "id": "comp_0099",
+      "pack_bucket": "uiMisc",
+      "en": "Lily's World XD",
+      "zh": "莉莉的世界 XD"
+    },
+    {
+      "id": "comp_0100",
+      "pack_bucket": "uiMisc",
+      "en": "Loopster",
+      "zh": "Loopster",
+      "keep_original": true
+    },
+    {
+      "id": "comp_0101",
+      "pack_bucket": "uiMisc",
+      "en": "Love Again",
+      "zh": "再次去爱"
+    },
+    {
+      "id": "comp_0102",
+      "pack_bucket": "uiMisc",
+      "en": "Medical Board",
+      "zh": "医疗委员会"
+    },
+    {
+      "id": "comp_0103",
+      "pack_bucket": "uiMisc",
+      "en": "Missing People",
+      "zh": "失踪人口"
+    },
+    {
+      "id": "comp_0104",
+      "pack_bucket": "uiMisc",
+      "en": "New Tab",
+      "zh": "新标签页"
+    },
+    {
+      "id": "comp_0105",
+      "pack_bucket": "uiMisc",
+      "en": "News",
+      "zh": "新闻"
+    },
+    {
+      "id": "comp_0106",
+      "pack_bucket": "uiMisc",
+      "en": "Newsletter",
+      "zh": "个人专栏"
+    },
+    {
+      "id": "comp_0107",
+      "pack_bucket": "uiMisc",
+      "en": "Outdated",
+      "zh": "页面已过期"
+    },
+    {
+      "id": "comp_0108",
+      "pack_bucket": "uiMisc",
+      "en": "Palster",
+      "zh": "Palster",
+      "keep_original": true
+    },
+    {
+      "id": "comp_0109",
+      "pack_bucket": "uiMisc",
+      "en": "Portfolio",
+      "zh": "作品集"
+    },
+    {
+      "id": "comp_0110",
+      "pack_bucket": "uiMisc",
+      "en": "Quiz",
+      "zh": "心理测验"
+    },
+    {
+      "id": "comp_0111",
+      "pack_bucket": "uiMisc",
+      "en": "Secret Chat",
+      "zh": "私密聊天"
+    },
+    {
+      "id": "comp_0112",
+      "pack_bucket": "uiMisc",
+      "en": "Seekle",
+      "zh": "Seekle",
+      "keep_original": true
+    },
+    {
+      "id": "comp_0113",
+      "pack_bucket": "uiMisc",
+      "en": "The Radiant Path",
+      "zh": "光耀之路"
+    },
+    {
+      "id": "comp_0114",
+      "pack_bucket": "uiMisc",
+      "en": "Throwback Archive",
+      "zh": "回溯档案馆"
+    },
+    {
+      "id": "comp_0115",
+      "pack_bucket": "uiMisc",
+      "en": "UpGig",
+      "zh": "UpGig",
+      "keep_original": true
+    },
+    {
+      "id": "comp_0116",
+      "pack_bucket": "uiMisc",
+      "en": "Alex",
+      "zh": "亚历克斯"
+    },
+    {
+      "id": "comp_0117",
+      "pack_bucket": "uiMisc",
+      "en": "Audio",
+      "zh": "音频"
+    },
+    {
+      "id": "comp_0118",
+      "pack_bucket": "uiMisc",
+      "en": "Before",
+      "zh": "修图前"
+    },
+    {
+      "id": "comp_0119",
+      "pack_bucket": "uiMisc",
+      "en": "Browser",
+      "zh": "浏览器"
+    },
+    {
+      "id": "comp_0120",
+      "pack_bucket": "uiMisc",
+      "en": "Buddy List",
+      "zh": "好友列表"
+    },
+    {
+      "id": "comp_0121",
+      "pack_bucket": "uiMisc",
+      "en": "Calculator",
+      "zh": "计算器"
+    },
+    {
+      "id": "comp_0122",
+      "pack_bucket": "uiMisc",
+      "en": "Cat video",
+      "zh": "猫咪视频"
+    },
+    {
+      "id": "comp_0123",
+      "pack_bucket": "uiMisc",
+      "en": "Diet Log",
+      "zh": "饮食记录"
+    },
+    {
+      "id": "comp_0124",
+      "pack_bucket": "uiMisc",
+      "en": "E. Tan Post-Op",
+      "zh": "E. Tan 术后指南"
+    },
+    {
+      "id": "comp_0125",
+      "pack_bucket": "uiMisc",
+      "en": "Email",
+      "zh": "邮件"
+    },
+    {
+      "id": "comp_0126",
+      "pack_bucket": "uiMisc",
+      "en": "File Explorer",
+      "zh": "文件资源管理器"
+    },
+    {
+      "id": "comp_0127",
+      "pack_bucket": "uiMisc",
+      "en": "Files",
+      "zh": "文件"
+    },
+    {
+      "id": "comp_0128",
+      "pack_bucket": "uiMisc",
+      "en": "Hidden Photos",
+      "zh": "隐藏照片"
+    },
+    {
+      "id": "comp_0129",
+      "pack_bucket": "uiMisc",
+      "en": "Holes",
+      "zh": "打孔照片"
+    },
+    {
+      "id": "comp_0130",
+      "pack_bucket": "uiMisc",
+      "en": "Iris",
+      "zh": "艾瑞丝"
+    },
+    {
+      "id": "comp_0131",
+      "pack_bucket": "uiMisc",
+      "en": "Meditation",
+      "zh": "冥想"
+    },
+    {
+      "id": "comp_0132",
+      "pack_bucket": "uiMisc",
+      "en": "Messenger",
+      "zh": "即时通"
+    },
+    {
+      "id": "comp_0133",
+      "pack_bucket": "uiMisc",
+      "en": "Music Player",
+      "zh": "音乐播放器"
+    },
+    {
+      "id": "comp_0134",
+      "pack_bucket": "uiMisc",
+      "en": "Notepad",
+      "zh": "记事本"
+    },
+    {
+      "id": "comp_0135",
+      "pack_bucket": "uiMisc",
+      "en": "Notes",
+      "zh": "便签"
+    },
+    {
+      "id": "comp_0136",
+      "pack_bucket": "uiMisc",
+      "en": "Observed",
+      "zh": "监控状态"
+    },
+    {
+      "id": "comp_0137",
+      "pack_bucket": "uiMisc",
+      "en": "Photo Gallery",
+      "zh": "照片图库"
+    },
+    {
+      "id": "comp_0138",
+      "pack_bucket": "uiMisc",
+      "en": "Photos",
+      "zh": "相册"
+    },
+    {
+      "id": "comp_0139",
+      "pack_bucket": "uiMisc",
+      "en": "Recovered Files",
+      "zh": "已恢复文件"
+    },
+    {
+      "id": "comp_0140",
+      "pack_bucket": "uiMisc",
+      "en": "Recycle Bin",
+      "zh": "回收站"
+    },
+    {
+      "id": "comp_0141",
+      "pack_bucket": "uiMisc",
+      "en": "Save",
+      "zh": "保存"
+    },
+    {
+      "id": "comp_0142",
+      "pack_bucket": "uiMisc",
+      "en": "Secret",
+      "zh": "机密"
+    },
+    {
+      "id": "comp_0143",
+      "pack_bucket": "uiMisc",
+      "en": "Secret Diary",
+      "zh": "秘密日记"
+    },
+    {
+      "id": "comp_0144",
+      "pack_bucket": "uiMisc",
+      "en": "Settings",
+      "zh": "设置"
+    },
+    {
+      "id": "comp_0145",
+      "pack_bucket": "uiMisc",
+      "en": "Stephanie",
+      "zh": "斯蒂芬妮"
+    },
+    {
+      "id": "comp_0146",
+      "pack_bucket": "uiMisc",
+      "en": "Study Guide",
+      "zh": "学习指南"
+    },
+    {
+      "id": "comp_0147",
+      "pack_bucket": "uiMisc",
+      "en": "ToSeraphine",
+      "zh": "致塞拉菲娜"
+    },
+    {
+      "id": "comp_0148",
+      "pack_bucket": "uiMisc",
+      "en": "Videos",
+      "zh": "视频"
+    },
+    {
+      "id": "comp_0149",
+      "pack_bucket": "uiMisc",
+      "en": "Web Watch",
+      "zh": "网视卫士"
+    },
+    {
+      "id": "comp_0150",
+      "pack_bucket": "uiMisc",
+      "en": "ovfuim",
+      "zh": "ovfuim",
+      "keep_original": true
+    },
+    {
+      "id": "comp_0151",
+      "pack_bucket": "uiMisc",
+      "en": "simon",
+      "zh": "西蒙"
+    },
+    {
+      "id": "comp_0152",
+      "pack_bucket": "uiMisc",
+      "en": "Iris Apology",
+      "zh": "艾瑞丝的道歉"
+    },
+    {
+      "id": "comp_0153",
+      "pack_bucket": "uiMisc",
+      "en": "Iris Threat",
+      "zh": "艾瑞丝的威胁"
+    },
+    {
+      "id": "comp_0154",
+      "pack_bucket": "uiMisc",
+      "en": "FBI Surveillance Van 4",
+      "zh": "FBI Surveillance Van 4",
+      "keep_original": true
+    },
+    {
+      "id": "comp_0155",
+      "pack_bucket": "uiMisc",
+      "en": "Linksys_Guest",
+      "zh": "Linksys_Guest",
+      "keep_original": true
+    },
+    {
+      "id": "comp_0156",
+      "pack_bucket": "uiMisc",
+      "en": "Local Area Connection",
+      "zh": "本地连接"
+    },
+    {
+      "id": "comp_0157",
+      "pack_bucket": "uiMisc",
+      "en": "NETGEAR-2.4G",
+      "zh": "NETGEAR-2.4G",
+      "keep_original": true
+    },
+    {
+      "id": "comp_0158",
+      "pack_bucket": "uiMisc",
+      "en": "PrettyFlyForAWifi",
+      "zh": "PrettyFlyForAWifi",
+      "keep_original": true
+    },
+    {
+      "id": "comp_0159",
+      "pack_bucket": "videoSubtitles",
+      "en": "\rthe amenities here are just incredible",
+      "zh": "这里的设施条件简直令人惊叹"
+    },
+    {
+      "id": "comp_0160",
+      "pack_bucket": "videoSubtitles",
+      "en": " a self-help group that I suspect is a cult",
+      "zh": "一个我怀疑是邪教的自助组织"
+    },
+    {
+      "id": "comp_0161",
+      "pack_bucket": "videoSubtitles",
+      "en": " and I need your help finding her.",
+      "zh": "我需要大家帮我找到她。"
+    },
+    {
+      "id": "comp_0162",
+      "pack_bucket": "videoSubtitles",
+      "en": " and no one is looking for her but me",
+      "zh": "如今除了我，再也没人在找她"
+    },
+    {
+      "id": "comp_0163",
+      "pack_bucket": "videoSubtitles",
+      "en": "(Lily) trying to reach her",
+      "zh": "（莉莉）正在伸手够她呢"
+    },
+    {
+      "id": "comp_0164",
+      "pack_bucket": "videoSubtitles",
+      "en": "(Lily) uh film her?",
+      "zh": "（莉莉）呃，拍她？"
+    },
+    {
+      "id": "comp_0165",
+      "pack_bucket": "videoSubtitles",
+      "en": "(man) well I'm trying to film her here",
+      "zh": "（男子）我这不正打算拍她嘛"
+    },
+    {
+      "id": "comp_0166",
+      "pack_bucket": "videoSubtitles",
+      "en": "(man) what careful don't push me over",
+      "zh": "（男子）喂，小心点，别把我撞倒了"
+    },
+    {
+      "id": "comp_0167",
+      "pack_bucket": "videoSubtitles",
+      "en": "*mumbling*",
+      "zh": "*低声嘟囔*"
+    },
+    {
+      "id": "comp_0168",
+      "pack_bucket": "videoSubtitles",
+      "en": "As the years have passed",
+      "zh": "这些年来"
+    },
+    {
+      "id": "comp_0169",
+      "pack_bucket": "videoSubtitles",
+      "en": "How did you feel driving one",
+      "zh": "当你最后一次开车驶向"
+    },
+    {
+      "id": "comp_0170",
+      "pack_bucket": "videoSubtitles",
+      "en": "I can't even believe their relationship lasted that long",
+      "zh": "我简直不敢相信他俩竟然撑了这么久"
+    },
+    {
+      "id": "comp_0171",
+      "pack_bucket": "videoSubtitles",
+      "en": "I challenged my mind and body in ways that I didn't think were possible",
+      "zh": "我以前所未有的方式挑战了身心的极限"
+    },
+    {
+      "id": "comp_0172",
+      "pack_bucket": "videoSubtitles",
+      "en": "I did my final piece on you",
+      "zh": "我的结项作品画的就是你"
+    },
+    {
+      "id": "comp_0173",
+      "pack_bucket": "videoSubtitles",
+      "en": "I felt so proud of myself for putting in the work",
+      "zh": "我为自己付出的努力感到无比自豪"
+    },
+    {
+      "id": "comp_0174",
+      "pack_bucket": "videoSubtitles",
+      "en": "I have a group chat with my retreat members and we still talk in there to this week",
+      "zh": "我和同营伙伴建了个群，直到这周我们还在里面热聊"
+    },
+    {
+      "id": "comp_0175",
+      "pack_bucket": "videoSubtitles",
+      "en": "I hope in another universe you get to grow old",
+      "zh": "愿你在另一个宇宙里能够慢慢变老"
+    },
+    {
+      "id": "comp_0176",
+      "pack_bucket": "videoSubtitles",
+      "en": "I hope you enjoy this art piece",
+      "zh": "希望你会喜欢这幅画"
+    },
+    {
+      "id": "comp_0177",
+      "pack_bucket": "videoSubtitles",
+      "en": "I just finished my time at the Radiant Retreat",
+      "zh": "我刚刚结束了在光耀静修营的旅程"
+    },
+    {
+      "id": "comp_0178",
+      "pack_bucket": "videoSubtitles",
+      "en": "I just want my best friend back",
+      "zh": "我只想找回我最好的朋友"
+    },
+    {
+      "id": "comp_0179",
+      "pack_bucket": "videoSubtitles",
+      "en": "I love you girl",
+      "zh": "我爱你，好姐妹"
+    },
+    {
+      "id": "comp_0180",
+      "pack_bucket": "videoSubtitles",
+      "en": "I made so many new friends that are focused on self growth like I am",
+      "zh": "我结交了许多志同道合、专注自我成长的新朋友"
+    },
+    {
+      "id": "comp_0181",
+      "pack_bucket": "videoSubtitles",
+      "en": "I took a sabbatical from my job to do an artist residency",
+      "zh": "我休了段长假，去参加一个艺术家驻留项目"
+    },
+    {
+      "id": "comp_0182",
+      "pack_bucket": "videoSubtitles",
+      "en": "I want someone to ask about her",
+      "zh": "我希望有人能主动问起她"
+    },
+    {
+      "id": "comp_0183",
+      "pack_bucket": "videoSubtitles",
+      "en": "I want to talk about the time she accidentally put a tablespoon",
+      "zh": "我想聊聊那次她误放了一汤匙"
+    },
+    {
+      "id": "comp_0184",
+      "pack_bucket": "videoSubtitles",
+      "en": "I went into it expecting to attend some meditation workshops,",
+      "zh": "一开始我以为只是去参加几场冥想工作坊，"
+    },
+    {
+      "id": "comp_0185",
+      "pack_bucket": "videoSubtitles",
+      "en": "I went to a Shins concert and they were so good",
+      "zh": "我去了 The Shins 的演唱会，现场超棒"
+    },
+    {
+      "id": "comp_0186",
+      "pack_bucket": "videoSubtitles",
+      "en": "I wish I could rewind to then",
+      "zh": "真希望时光能倒流回那时"
+    },
+    {
+      "id": "comp_0187",
+      "pack_bucket": "videoSubtitles",
+      "en": "I wish you could've seen it",
+      "zh": "真希望你能亲眼看到"
+    },
+    {
+      "id": "comp_0188",
+      "pack_bucket": "videoSubtitles",
+      "en": "I'd love to be at your side through it all",
+      "zh": "我很想一路陪在你身边"
+    },
+    {
+      "id": "comp_0189",
+      "pack_bucket": "videoSubtitles",
+      "en": "I'll be here",
+      "zh": "我就在这儿等着"
+    },
+    {
+      "id": "comp_0190",
+      "pack_bucket": "videoSubtitles",
+      "en": "I'm not going to lie, I was happy when she told me",
+      "zh": "说实话，她告诉我的时候我挺替她高兴的"
+    },
+    {
+      "id": "comp_0191",
+      "pack_bucket": "videoSubtitles",
+      "en": "I'm so grateful for the healing that Seraphine provided",
+      "zh": "我非常感激塞拉菲娜带给我的疗愈"
+    },
+    {
+      "id": "comp_0192",
+      "pack_bucket": "videoSubtitles",
+      "en": "I'm still single",
+      "zh": "我还是单身"
+    },
+    {
+      "id": "comp_0193",
+      "pack_bucket": "videoSubtitles",
+      "en": "I'm sure you'll be able to find me",
+      "zh": "我相信你肯定找得到我"
+    },
+    {
+      "id": "comp_0194",
+      "pack_bucket": "videoSubtitles",
+      "en": "I've been a member of The Radiant Path for about a year now",
+      "zh": "我加入光耀之路大概有一年了"
+    },
+    {
+      "id": "comp_0195",
+      "pack_bucket": "videoSubtitles",
+      "en": "If you came with me we would've sung our hearts out together",
+      "zh": "要是你也在，我们肯定会一起放声大唱"
+    },
+    {
+      "id": "comp_0196",
+      "pack_bucket": "videoSubtitles",
+      "en": "Iris",
+      "zh": "艾瑞丝"
+    },
+    {
+      "id": "comp_0197",
+      "pack_bucket": "videoSubtitles",
+      "en": "Kevin quit his job to do music full time",
+      "zh": "凯文辞了职，全职做音乐去了"
+    },
+    {
+      "id": "comp_0198",
+      "pack_bucket": "videoSubtitles",
+      "en": "Lily Han went missing in 2004",
+      "zh": "莉莉·韩在 2004 年失踪了"
+    },
+    {
+      "id": "comp_0199",
+      "pack_bucket": "videoSubtitles",
+      "en": "Lily, how did you feel",
+      "zh": "莉莉，那一刻你是什么感受"
+    },
+    {
+      "id": "comp_0200",
+      "pack_bucket": "videoSubtitles",
+      "en": "Mia got a divorce from Daniel",
+      "zh": "米娅和丹尼尔离婚了"
+    },
+    {
+      "id": "comp_0201",
+      "pack_bucket": "videoSubtitles",
+      "en": "Spoon buddies forever",
+      "zh": "永远的勺子搭档"
+    },
+    {
+      "id": "comp_0202",
+      "pack_bucket": "videoSubtitles",
+      "en": "The goal of perfection is impossible",
+      "zh": "完美本就是一个不可能抵达的目标"
+    },
+    {
+      "id": "comp_0203",
+      "pack_bucket": "videoSubtitles",
+      "en": "You are loved",
+      "zh": "你此刻依然被爱着"
+    },
+    {
+      "id": "comp_0204",
+      "pack_bucket": "videoSubtitles",
+      "en": "You don't need to be Jessica",
+      "zh": "你不需要变成杰西卡"
+    },
+    {
+      "id": "comp_0205",
+      "pack_bucket": "videoSubtitles",
+      "en": "You were loved",
+      "zh": "你曾被深深爱着"
+    },
+    {
+      "id": "comp_0206",
+      "pack_bucket": "videoSubtitles",
+      "en": "You will always be loved for as long as I am alive",
+      "zh": "只要我还活着，你就会一直被爱着"
+    },
+    {
+      "id": "comp_0207",
+      "pack_bucket": "videoSubtitles",
+      "en": "a fantasy, a distraction meant to keep us",
+      "zh": "它只是一场幻象、一种诱饵，用来分散我们的注意"
+    },
+    {
+      "id": "comp_0208",
+      "pack_bucket": "videoSubtitles",
+      "en": "a good daughter, a supportive friend, or the best artist I can be",
+      "zh": "好女儿、可靠的朋友，或尽我所能成为最好的画家"
+    },
+    {
+      "id": "comp_0209",
+      "pack_bucket": "videoSubtitles",
+      "en": "a road you thought you'd see a million more times",
+      "zh": "那条你以为还会走上无数遍的路"
+    },
+    {
+      "id": "comp_0210",
+      "pack_bucket": "videoSubtitles",
+      "en": "all the food is so delicious and just so wonderful",
+      "zh": "所有餐食都既美味又精致"
+    },
+    {
+      "id": "comp_0211",
+      "pack_bucket": "videoSubtitles",
+      "en": "all those life moments big and small",
+      "zh": "人生中大大小小的所有时刻"
+    },
+    {
+      "id": "comp_0212",
+      "pack_bucket": "videoSubtitles",
+      "en": "and I still think about her every day",
+      "zh": "直到现在，我每天都还会想起她"
+    },
+    {
+      "id": "comp_0213",
+      "pack_bucket": "videoSubtitles",
+      "en": "and I was really able to find my tribe there",
+      "zh": "在那里，我真正找到了属于自己的归属"
+    },
+    {
+      "id": "comp_0214",
+      "pack_bucket": "videoSubtitles",
+      "en": "and appreciative for the community that I found when I was there",
+      "zh": "也无比感恩在那里遇到的这个社群"
+    },
+    {
+      "id": "comp_0215",
+      "pack_bucket": "videoSubtitles",
+      "en": "and don't forget to use code junebug for 20% off your first lesson plan",
+      "zh": "别忘了用折扣码 junebug，首期课程享 8 折"
+    },
+    {
+      "id": "comp_0216",
+      "pack_bucket": "videoSubtitles",
+      "en": "and everyone just wants each other to succeed",
+      "zh": "每个人都真心希望彼此变得更好"
+    },
+    {
+      "id": "comp_0217",
+      "pack_bucket": "videoSubtitles",
+      "en": "and for food you're allowed to bring your own snacks if you get hungry",
+      "zh": "吃的方面，要是饿了也允许你自己带零食"
+    },
+    {
+      "id": "comp_0218",
+      "pack_bucket": "videoSubtitles",
+      "en": "and how she'd recommend me the best books",
+      "zh": "还有她总能给我推荐最棒的书"
+    },
+    {
+      "id": "comp_0219",
+      "pack_bucket": "videoSubtitles",
+      "en": "and it was the best week of my life",
+      "zh": "那是我人生中最棒的一周"
+    },
+    {
+      "id": "comp_0220",
+      "pack_bucket": "videoSubtitles",
+      "en": "and missing her never stops",
+      "zh": "对她的思念也从未停止"
+    },
+    {
+      "id": "comp_0221",
+      "pack_bucket": "videoSubtitles",
+      "en": "and realize that too ",
+      "zh": "也终于明白这个道理"
+    },
+    {
+      "id": "comp_0222",
+      "pack_bucket": "videoSubtitles",
+      "en": "and said I couldn’t talk to her anymore",
+      "zh": "还说以后不准我再和她联系"
+    },
+    {
+      "id": "comp_0223",
+      "pack_bucket": "videoSubtitles",
+      "en": "and tell you how much I appreciate you",
+      "zh": "让我亲口告诉你，我有多感激你"
+    },
+    {
+      "id": "comp_0224",
+      "pack_bucket": "videoSubtitles",
+      "en": "and that has never kept me from being",
+      "zh": "可这从未妨碍我成为"
+    },
+    {
+      "id": "comp_0225",
+      "pack_bucket": "videoSubtitles",
+      "en": "and the lodging is extremely comfortable",
+      "zh": "住宿环境也非常舒适"
+    },
+    {
+      "id": "comp_0226",
+      "pack_bucket": "videoSubtitles",
+      "en": "and there are late night sessions but you don't have to go to them",
+      "zh": "确实有深夜课程，但并不是强制参加的"
+    },
+    {
+      "id": "comp_0227",
+      "pack_bucket": "videoSubtitles",
+      "en": "and there's so many myths and misunderstandings so let's go through them shall we",
+      "zh": "网上有太多谣言和误解，咱们一条条来说吧"
+    },
+    {
+      "id": "comp_0228",
+      "pack_bucket": "videoSubtitles",
+      "en": "and these are all the thing I want to update her on",
+      "zh": "这些都是我想讲给她听的近况"
+    },
+    {
+      "id": "comp_0229",
+      "pack_bucket": "videoSubtitles",
+      "en": "and you just have to be in the present if you want to do that",
+      "zh": "要做到这一点，你就必须全身心活在当下"
+    },
+    {
+      "id": "comp_0230",
+      "pack_bucket": "videoSubtitles",
+      "en": "anyway I'm still looking for you and I hope you're doing okay",
+      "zh": "总之，我一直在找你，希望你一切安好"
+    },
+    {
+      "id": "comp_0231",
+      "pack_bucket": "videoSubtitles",
+      "en": "as life passes the more she misses",
+      "zh": "岁月流逝，她错过的也越来越多"
+    },
+    {
+      "id": "comp_0232",
+      "pack_bucket": "videoSubtitles",
+      "en": "bring Lily and I'll throw this away",
+      "zh": "把莉莉带回来，我就把它毁掉"
+    },
+    {
+      "id": "comp_0233",
+      "pack_bucket": "videoSubtitles",
+      "en": "but suddenly, this was the last",
+      "zh": "却猝不及防成了最后一次"
+    },
+    {
+      "id": "comp_0234",
+      "pack_bucket": "videoSubtitles",
+      "en": "but that's just part of growth",
+      "zh": "但这都是成长的一部分"
+    },
+    {
+      "id": "comp_0235",
+      "pack_bucket": "videoSubtitles",
+      "en": "but they never do",
+      "zh": "可从来没人问起"
+    },
+    {
+      "id": "comp_0236",
+      "pack_bucket": "videoSubtitles",
+      "en": "can't say I've really been looking though",
+      "zh": "不过我也算不上真的在找对象"
+    },
+    {
+      "id": "comp_0237",
+      "pack_bucket": "videoSubtitles",
+      "en": "can't support you anymore for promoting a literal cult",
+      "zh": "竟然给邪教做推广，没法再支持你了"
+    },
+    {
+      "id": "comp_0238",
+      "pack_bucket": "videoSubtitles",
+      "en": "for all the times you've stayed up late talking to me",
+      "zh": "感激你无数次熬夜陪我聊天"
+    },
+    {
+      "id": "comp_0239",
+      "pack_bucket": "videoSubtitles",
+      "en": "for believing in my art before I did",
+      "zh": "感激你比我更早相信我的画"
+    },
+    {
+      "id": "comp_0240",
+      "pack_bucket": "videoSubtitles",
+      "en": "for leaving my favorite snack",
+      "zh": "感激你悄悄把我最爱的零食"
+    },
+    {
+      "id": "comp_0241",
+      "pack_bucket": "videoSubtitles",
+      "en": "from caring about the things that actually matter",
+      "zh": "让我们顾不上真正重要的东西"
+    },
+    {
+      "id": "comp_0242",
+      "pack_bucket": "videoSubtitles",
+      "en": "go above and beyond to make sure that you succeed",
+      "zh": "竭尽全力帮助你走向成功"
+    },
+    {
+      "id": "comp_0243",
+      "pack_bucket": "videoSubtitles",
+      "en": "guys nobody humiliates anybody we're like a big family",
+      "zh": "拜托，这里没人羞辱任何人，我们就像一个大家庭"
+    },
+    {
+      "id": "comp_0244",
+      "pack_bucket": "videoSubtitles",
+      "en": "hey Seraphine",
+      "zh": "喂，塞拉菲娜"
+    },
+    {
+      "id": "comp_0245",
+      "pack_bucket": "videoSubtitles",
+      "en": "hi my name is Kyle",
+      "zh": "大家好，我叫凯尔"
+    },
+    {
+      "id": "comp_0246",
+      "pack_bucket": "videoSubtitles",
+      "en": "if you know anything about her, the radiant path",
+      "zh": "如果你知道关于她、光耀之路"
+    },
+    {
+      "id": "comp_0247",
+      "pack_bucket": "videoSubtitles",
+      "en": "instead of a teaspoon of salt in her brownies",
+      "zh": "而不是一茶匙盐进布朗尼里的事"
+    },
+    {
+      "id": "comp_0248",
+      "pack_bucket": "videoSubtitles",
+      "en": "instilled values that I'll have for the rest of my life",
+      "zh": "也让我树立了受益终生的价值观"
+    },
+    {
+      "id": "comp_0249",
+      "pack_bucket": "videoSubtitles",
+      "en": "it taught me so many lessons and",
+      "zh": "它教会了我太多道理，"
+    },
+    {
+      "id": "comp_0250",
+      "pack_bucket": "videoSubtitles",
+      "en": "it's because of the radiant path",
+      "zh": "这一切都多亏了光耀之路"
+    },
+    {
+      "id": "comp_0251",
+      "pack_bucket": "videoSubtitles",
+      "en": "it's kind of like how you wouldn't bring your phone to a therapy meeting",
+      "zh": "就像你去心理咨询时也不会带手机一样"
+    },
+    {
+      "id": "comp_0252",
+      "pack_bucket": "videoSubtitles",
+      "en": "it's so you stay in the present moment",
+      "zh": "这是为了让你专注于当下"
+    },
+    {
+      "id": "comp_0253",
+      "pack_bucket": "videoSubtitles",
+      "en": "last time to our favorite park",
+      "zh": "我们最喜欢的那个公园"
+    },
+    {
+      "id": "comp_0254",
+      "pack_bucket": "videoSubtitles",
+      "en": "like my dog miso passed and she wasn't there for me",
+      "zh": "比如我的狗味噌去世时，她不在我身边"
+    },
+    {
+      "id": "comp_0255",
+      "pack_bucket": "videoSubtitles",
+      "en": "meet new people, eat good food, but it was so much more than that",
+      "zh": "认识些新朋友、吃点美食，但收获远不止于此"
+    },
+    {
+      "id": "comp_0256",
+      "pack_bucket": "videoSubtitles",
+      "en": "my best friend disappeared when we were 16",
+      "zh": "我们 16 岁那年，我最好的朋友失踪了"
+    },
+    {
+      "id": "comp_0257",
+      "pack_bucket": "videoSubtitles",
+      "en": "my best friend went missing in 2004",
+      "zh": "我最好的朋友在 2004 年失踪了"
+    },
+    {
+      "id": "comp_0258",
+      "pack_bucket": "videoSubtitles",
+      "en": "my best friend went missing when I was sixteen",
+      "zh": "我十六岁那年，最好的朋友失踪了"
+    },
+    {
+      "id": "comp_0259",
+      "pack_bucket": "videoSubtitles",
+      "en": "my body has changed, shrunk, grown",
+      "zh": "我的身体变了又变，瘦过，也胖过"
+    },
+    {
+      "id": "comp_0260",
+      "pack_bucket": "videoSubtitles",
+      "en": "my favorite part of the retreat was the graduation where I ascended to my higher self",
+      "zh": "最难忘的是结业仪式，那一刻我升华为了更高的自我"
+    },
+    {
+      "id": "comp_0261",
+      "pack_bucket": "videoSubtitles",
+      "en": "number one they don't let you sleep or eat",
+      "zh": "第一条，说他们不让睡觉也不让吃饭"
+    },
+    {
+      "id": "comp_0262",
+      "pack_bucket": "videoSubtitles",
+      "en": "number three the leaders humiliate you",
+      "zh": "第三条，说领袖们会当众羞辱你"
+    },
+    {
+      "id": "comp_0263",
+      "pack_bucket": "videoSubtitles",
+      "en": "number two they take away your phone",
+      "zh": "第二条，说他们会没收你的手机"
+    },
+    {
+      "id": "comp_0264",
+      "pack_bucket": "videoSubtitles",
+      "en": "on my doorstep when I had a bad day",
+      "zh": "在我难过时放在我家门口"
+    },
+    {
+      "id": "comp_0265",
+      "pack_bucket": "videoSubtitles",
+      "en": "or I can go to the police",
+      "zh": "不然我就直接交给警察"
+    },
+    {
+      "id": "comp_0266",
+      "pack_bucket": "videoSubtitles",
+      "en": "or Seraphine or anyone other than yourself to be enough",
+      "zh": "也不需要变成塞拉菲娜或任何人，做你自己就已足够"
+    },
+    {
+      "id": "comp_0267",
+      "pack_bucket": "videoSubtitles",
+      "en": "right before she moved she was barely eating and sleeping",
+      "zh": "搬走前那阵子，她几乎不吃不睡"
+    },
+    {
+      "id": "comp_0268",
+      "pack_bucket": "videoSubtitles",
+      "en": "see you soon",
+      "zh": "回头见"
+    },
+    {
+      "id": "comp_0269",
+      "pack_bucket": "videoSubtitles",
+      "en": "she couldn't be",
+      "zh": "她没法在"
+    },
+    {
+      "id": "comp_0270",
+      "pack_bucket": "videoSubtitles",
+      "en": "so I want to make sure we can clear up some misunderstandings",
+      "zh": "所以我必须出来澄清一些误会"
+    },
+    {
+      "id": "comp_0271",
+      "pack_bucket": "videoSubtitles",
+      "en": "so guys I've been getting a lot of hate about this and I don't really know why",
+      "zh": "各位，我最近因为这事挨了好多骂，真搞不懂为什么"
+    },
+    {
+      "id": "comp_0272",
+      "pack_bucket": "videoSubtitles",
+      "en": "so nobody forces you to do anything",
+      "zh": "根本没人强迫你做任何事"
+    },
+    {
+      "id": "comp_0273",
+      "pack_bucket": "videoSubtitles",
+      "en": "so this one is technically true but guys it's for your own good",
+      "zh": "这点严格来说是真的，不过各位，这都是为了你好"
+    },
+    {
+      "id": "comp_0274",
+      "pack_bucket": "videoSubtitles",
+      "en": "sometimes that means facing up to some harsh truths or some pretty intense moments",
+      "zh": "有时这确实意味着直面尖锐的真相，或经历高压时刻"
+    },
+    {
+      "id": "comp_0275",
+      "pack_bucket": "videoSubtitles",
+      "en": "thank you so much to Seraphine and The Radiant Path",
+      "zh": "衷心感谢塞拉菲娜和光耀之路"
+    },
+    {
+      "id": "comp_0276",
+      "pack_bucket": "videoSubtitles",
+      "en": "that I wish I could share with her I can't",
+      "zh": "我都好想和她分享，却再也做不到"
+    },
+    {
+      "id": "comp_0277",
+      "pack_bucket": "videoSubtitles",
+      "en": "the Radiant Retreat changed my life",
+      "zh": "光耀静修营彻底改变了我的人生"
+    },
+    {
+      "id": "comp_0278",
+      "pack_bucket": "videoSubtitles",
+      "en": "the last I heard from her she was moving away to join the radiant path",
+      "zh": "我最后一次听说她的消息，是她搬走去加入光耀之路"
+    },
+    {
+      "id": "comp_0279",
+      "pack_bucket": "videoSubtitles",
+      "en": "the last time you looked at your childhood home",
+      "zh": "当你最后一次回望从小长大的家"
+    },
+    {
+      "id": "comp_0280",
+      "pack_bucket": "videoSubtitles",
+      "en": "the leaders here really care about you and",
+      "zh": "这里的领袖们真心关爱着每一个人，"
+    },
+    {
+      "id": "comp_0281",
+      "pack_bucket": "videoSubtitles",
+      "en": "then all of a sudden her family moved",
+      "zh": "接着她一家人突然就搬走了"
+    },
+    {
+      "id": "comp_0282",
+      "pack_bucket": "videoSubtitles",
+      "en": "then forget in two weeks",
+      "zh": "然后两周后就淡忘了"
+    },
+    {
+      "id": "comp_0283",
+      "pack_bucket": "videoSubtitles",
+      "en": "this man needed to leave recruiting and I'm really happy for him",
+      "zh": "他早该辞掉招聘那行了，我真替他开心"
+    },
+    {
+      "id": "comp_0284",
+      "pack_bucket": "videoSubtitles",
+      "en": "this one I hate the most because it's just not true",
+      "zh": "这条我最反感了，因为根本不是真的"
+    },
+    {
+      "id": "comp_0285",
+      "pack_bucket": "videoSubtitles",
+      "en": "this retreat taught me who I really am,",
+      "zh": "这次静修营让我看清了真正的自己，"
+    },
+    {
+      "id": "comp_0286",
+      "pack_bucket": "videoSubtitles",
+      "en": "this retreat, please help me",
+      "zh": "或这个静修营的任何线索，请帮帮我"
+    },
+    {
+      "id": "comp_0287",
+      "pack_bucket": "videoSubtitles",
+      "en": "to prepare for one of their retreats",
+      "zh": "就为了准备参加他们的静修营"
+    },
+    {
+      "id": "comp_0288",
+      "pack_bucket": "videoSubtitles",
+      "en": "trust me guys this retreat is why I'm living my most authentic life",
+      "zh": "相信我，各位，正是这次静修营让我活出了最真实的自己"
+    },
+    {
+      "id": "comp_0289",
+      "pack_bucket": "videoSubtitles",
+      "en": "two words Simon Boyd",
+      "zh": "就一个名字：西蒙·博伊德"
+    },
+    {
+      "id": "comp_0290",
+      "pack_bucket": "videoSubtitles",
+      "en": "what",
+      "zh": "什么啊"
+    },
+    {
+      "id": "comp_0291",
+      "pack_bucket": "videoSubtitles",
+      "en": "what I want to be, and how to achieve my greatest goals in life",
+      "zh": "明白我想成为什么样的人，以及如何实现人生最高目标"
+    },
+    {
+      "id": "comp_0292",
+      "pack_bucket": "videoSubtitles",
+      "en": "what you doing",
+      "zh": "你在干嘛呢"
+    },
+    {
+      "id": "comp_0293",
+      "pack_bucket": "videoSubtitles",
+      "en": "when someone dies, people express their condolences",
+      "zh": "有人去世时，大家会表示哀悼"
+    },
+    {
+      "id": "comp_0294",
+      "pack_bucket": "videoSubtitles",
+      "en": "you can come and get this flashdrive from me",
+      "zh": "你可以亲自来找我拿走这个 U 盘"
+    },
+    {
+      "id": "comp_0295",
+      "pack_bucket": "videoSubtitles",
+      "en": "you know you're trying to purify and detox your body out of all of these bad things in life",
+      "zh": "你想啊，你是在净化身心，排掉生活里那些负面杂念"
+    },
+    {
+      "id": "comp_0296",
+      "pack_bucket": "videoSubtitles",
+      "en": "you're allowed to go to bed early if you want to",
+      "zh": "你想早点睡的话，完全可以早睡"
+    }
+  ],
+  "buckets": {
+    "dllHardcoded": {
+      "ChatKeyword||seraphine": "塞拉菲娜",
+      "ChatKeyword||mom": "妈妈,我妈,母亲,老妈",
+      "ChatKeyword||mother": "母亲,妈妈,老妈",
+      "ChatKeyword||radiant": "光耀,光耀之路",
+      "ChatKeyword||path": "光耀之路,之路",
+      "ChatKeyword||cult": "邪教,教派,邪教组织",
+      "ChatKeyword||therapist": "心理治疗师,治疗师,心理医生,心理咨询师",
+      "ChatKeyword||commune": "公社",
+      "ChatKeyword||religion": "宗教,教派,信仰",
+      "ChatKeyword||retreat": "静修营,光耀静修营",
+      "ChatKeyword||whitmore": "惠特莫尔,惠特莫尔医生",
+      "ChatKeyword||religious": "宗教,信教,教派",
+      "ChatKeyword||number": "数字,号码,编号",
+      "ChatKeyword||numbers": "数字,号码,编号",
+      "ChatKeyword||num": "数字,号码",
+      "ChatKeyword||numberal": "数字",
+      "ChatKeyword||code": "代码,密码,数字,暗号",
+      "ChatKeyword||symbol": "符号,标记",
+      "ChatKeyword||digit": "数字,位数",
+      "ChatKeyword||figure": "数字",
+      "ChatKeyword||email": "邮箱,电子邮件,邮件,发邮件,电邮",
+      "ChatKeyword||emails": "邮箱,电子邮件,邮件,发邮件,电邮",
+      "ChatKeyword||mei han": "梅·韩,莉莉妈妈,莉莉的妈妈,韩太太",
+      "ChatKeyword||parent": "父母,家长,母亲,妈妈",
+      "ChatKeyword||mrs. han": "韩太太,梅·韩,梅韩,莉莉妈妈",
+      "ChatKeyword||ohio": "俄亥俄,俄亥俄州",
+      "ChatKeyword||calculator": "计算器",
+      "ChatKeyword||liposuction": "抽脂,抽脂手术,吸脂,吸脂手术",
+      "ChatKeyword||lipo": "抽脂,抽脂手术,吸脂,吸脂手术",
+      "ChatKeyword||aftercare": "术后护理,术后,护理,康复",
+      "ChatKeyword||post-operative": "术后,术后护理,手术后",
+      "ChatKeyword||instructions": "指南,须知,说明,术后指南",
+      "ChatKeyword||post-op": "术后,术后护理,术后指南",
+      "ChatKeyword||post op": "术后,术后护理,术后指南",
+      "ChatKeyword||postop": "术后,术后护理,术后指南",
+      "ChatKeyword||April 8": "4月8日,4月8,四月八日,四月八,4月8号,四月八号,4/8,04/08",
+      "ChatKeyword||evelyn": "伊芙琳,伊芙琳·谭,伊芙琳谭",
+      "ChatKeyword||Evelyn Tan": "伊芙琳·谭,伊芙琳谭,伊芙琳",
+      "ChatKeyword||calabasas": "卡拉巴萨斯",
+      "ChatKeyword||black light": "紫外线,紫外线灯,紫光灯,黑光灯,黑光,验钞灯",
+      "ChatKeyword||blacklight": "紫外线,紫外线灯,紫光灯,黑光灯,黑光,验钞灯",
+      "ChatKeyword||maze": "迷宫,鼠标迷宫",
+      "ChatKeyword||teleportation": "瞬移,传送,空间传送,瞬间移动",
+      "ChatKeyword||teleport": "瞬移,传送,瞬间移动",
+      "ChatKeyword||diet": "饮食,节食,饮食记录",
+      "ChatKeyword||exercise": "运动,锻炼,练习",
+      "ChatKeyword||work out": "运动,锻炼,健身",
+      "ChatKeyword||simon": "西蒙,西蒙·博伊德,西蒙博伊德",
+      "ChatKeyword||boyd": "博伊德,西蒙·博伊德,西蒙博伊德",
+      "ChatKeyword||trash": "垃圾桶,垃圾,垃圾箱,废物箱",
+      "ChatKeyword||rubbish": "垃圾桶,垃圾,垃圾箱,废物箱",
+      "ChatKeyword||dumpster": "垃圾箱,大垃圾桶,垃圾桶,垃圾",
+      "ChatKeyword||garbage": "垃圾桶,垃圾,垃圾箱,废物箱"
+    }
+  }
+}

@@ -1,0 +1,2127 @@
+{
+  "meta": {
+    "generated_by": "Claude Code 只读审计（静态复刻插件查表逻辑 + 全量资产扫描）",
+    "generated_at": "2026-11-30 20:42",
+    "game_dir": "E:\\SteamLibrary\\steamapps\\common\\lily's world XD",
+    "pack": "BepInEx/plugins/LilysWorldCN/translations/pack.json (generatedAt 2026-11-30T10:56:59Z)",
+    "validation": "Python 复刻 TranslationStore 后对 level1/level2 模拟“场景加载时可被刷新的未激活 TMP 数”分别为 11 / 2027，与 LogOutput.log 中 TMP=11 / TMP=2027 完全一致",
+    "scene_stats": {
+      "level1": {
+        "translated_by_I2": 7,
+        "TOTAL_TMP": 25,
+        "empty": 2,
+        "translated_by_scene_lookup": 9,
+        "skip_inputfield(user input)": 1,
+        "kept_english_by_design(pack zh==en)": 1,
+        "GAP_english": 1,
+        "non_translatable_or_protected": 4
+      },
+      "level2": {
+        "translated_by_scene_lookup": 1639,
+        "TOTAL_TMP": 3681,
+        "empty": 259,
+        "translated_by_I2": 742,
+        "GAP_english": 133,
+        "non_translatable_or_protected": 688,
+        "skip_inputfield(user input)": 35,
+        "skip_rpsa": 10,
+        "kept_english_by_design(pack zh==en)": 128,
+        "protected_url_or_code": 30,
+        "other:scene_miss": 2,
+        "other:scene_known": 1,
+        "other:i2_unresolved:miss|scene_empty": 14
+      },
+      "level3": {
+        "translated_by_scene_lookup": 11,
+        "TOTAL_TMP": 17,
+        "empty": 2,
+        "non_translatable_or_protected": 4
+      },
+      "level4": {
+        "translated_by_I2": 496,
+        "TOTAL_TMP": 2943,
+        "GAP_english": 82,
+        "non_translatable_or_protected": 497,
+        "translated_by_scene_lookup": 1579,
+        "protected_url_or_code": 27,
+        "empty": 127,
+        "skip_inputfield(user input)": 30,
+        "kept_english_by_design(pack zh==en)": 102,
+        "other:i2_unresolved:miss|scene_empty": 2,
+        "other:scene_known": 1
+      },
+      "level5": {
+        "translated_by_scene_lookup": 10,
+        "TOTAL_TMP": 25,
+        "translated_by_I2": 7,
+        "empty": 2,
+        "skip_inputfield(user input)": 1,
+        "kept_english_by_design(pack zh==en)": 1,
+        "non_translatable_or_protected": 4
+      },
+      "sharedassets2.assets": {
+        "non_translatable_or_protected": 14,
+        "TOTAL_TMP": 253,
+        "translated_by_I2": 64,
+        "protected_url_or_code": 12,
+        "kept_english_by_design(pack zh==en)": 11,
+        "translated_by_scene_lookup": 64,
+        "skip_inputfield(user input)": 4,
+        "GAP_english": 74,
+        "other:i2_unresolved:miss|scene_empty": 1,
+        "empty": 9
+      },
+      "sharedassets4.assets": {
+        "other:scene_miss": 1,
+        "TOTAL_TMP": 5,
+        "GAP_english": 3,
+        "non_translatable_or_protected": 1
+      }
+    }
+  },
+  "runtime_bugs": [
+    {
+      "id": "RB-01",
+      "severity": "critical",
+      "category": "extraction_pipeline",
+      "title": "禁用的 I2 Localize 被误判为“I2 已覆盖”，对应 TMP 原文从未进入翻译包",
+      "location": "tools/extract_all.py:439-451（建 i2_by_go 时未读取 Localize 的 m_Enabled）与 :496-507（covered_by_i2 判定）；下游 tools/build_pack.py 只为 needs_translation 生成 exactTexts/scenePaths",
+      "evidence": "I2 Localize.OnLocalize（Assembly-CSharp I2.Loc/Localize.cs:140）在 !Force && !enabled 时直接 return；本作 I2Languages GoogleUpdateFrequency=Never，场景内无 LanguageSource/LocalizationParamsManager/RegisterGlobalParameters，全局 LanguageSourceAsset 注册时不调用 Awake，因此全程不会出现 LocalizeAll(Force:true)，禁用的 Localize 永不执行。level2 共 1137 个 Localize，198 个（TMP 目标）为 m_Enabled=0。",
+      "impact": "86 条唯一英文 / 203 个 TMP 节点永远显示英文：Game 121 个、GameDuplicate 76 个、Start screen 1 个（Streamer 设置说明）、预制体 5 个。其中 Game 场景一进桌面就处于激活状态的 OpeningCanvas 弹窗（标题与 OK 已是中文）正文 '- Photosensitive Seizure Warning: ...' 大段英文与 'View Full Photosensitive Seizure Warning' 按钮即属此类；另含设置窗口 Resolution/Music Volume、邮件正文、Palster 个人资料、博客帖子、日记、回收站、迷宫弹窗、Cult 网站登录错误提示等。",
+      "suggested_fix": "1) extract_all.py：仅当 Localize 的 m_Enabled=1 且 term 在 I2 文本词条中时才判 covered_by_i2；禁用者按普通 TMP 原文进入 needs_translation。2) 补翻 claude-missing-items.json 中 category=scene_text_disabled_i2_localize 的 86 条，重建 pack。3) 不要为禁用的 Localize 走 I2 term 翻译：开发者禁用它们多半是因为 term 与当前文本不匹配（例如 'Transferring Data' 节点挂的 term 是 'Update Complete!'）。"
+    },
+    {
+      "id": "RB-02",
+      "severity": "high",
+      "category": "pack_key_format",
+      "title": "预制体文本的 scenePaths 键在运行时永远无法命中",
+      "location": "tools/build_pack.py:310-314（force_scene_path 分支以 occ['scene'] 拼键，预制体的 scene 是 'sharedassets2.assets' 或 'sharedassets4.assets'）；plugin/src/Core/TranslationStore.cs:451-493（TryTranslateSceneText 只用运行时 scene.name 与完整层级路径拼键）",
+      "evidence": "pack.scenePaths 中有 69 条 'sharedassets2.assets::...' 和 3 条 'sharedassets4.assets::...'。预制体被 TabManager/TaskBar/WifiTray/HistoryListPopulator 实例化后，scene.name 是 Game/GameDuplicate，根节点名带 '(Clone)'，并且挂在父节点下，键不可能相等；这些英文又都不在 exactTexts。模拟结果：72 个节点全部 scene_miss。",
+      "impact": "31 条唯一英文 / 72 个节点：GirlsOnly 星座页（Aries…Pisces、Horoscopes、Back）、测验页（Submit/Restart/Home）、MissingPeople 页（MISSING/PEOPLE/GET HELP/Our services/Don’t wait.）、WiFi 托盘行（Network Name/Connected）、标签页与任务栏预制体占位（Tab/App/Button）等。",
+      "suggested_fix": "build_pack.py：occurrence 的 asset_file 不是 levelN 时改写入 exactTexts（这些短词在全游戏语义一致，existing_zh 已给出）；或在 TranslationStore 增加 'prefab::<去掉根节点的相对路径>||en' 键，运行时剥离 '(Clone)' 后做路径后缀匹配。"
+    },
+    {
+      "id": "RB-03",
+      "severity": "medium",
+      "category": "plugin_runtime",
+      "title": "ShouldSkipManagedTmp 对 RadiantPathSystemAwareness 的跳过范围过宽",
+      "location": "plugin/src/Patches/TmpAndUiTextPatches.cs:30（tmp.GetComponentInParent<RadiantPathSystemAwareness>(true) != null 时直接跳过）；TranslationRuntime.cs:224 同样受影响",
+      "evidence": "level2 中 RPSA 挂在 PopUpParent（enabled）和 ScaryPopUpParent（m_Enabled=0）上。插件为防 Substring 越界本只需保护 rpsa.displayText，但现在两者子树下的所有 TMP 都被跳过。",
+      "impact": "'see you soon :)'（PopUpCanvas/IsThisYouText）与 'THIS IS THE RADIANT PATH'（ScaryPopUpCanvas (1)，其 RPSA 被禁用，displayText 不会被脚本改写）显示英文，而 pack 里已有译文（很快再见 :) / 这就是光耀之路）。",
+      "suggested_fix": "改为：var r = tmp.GetComponentInParent<RadiantPathSystemAwareness>(true); return r != null && r.isActiveAndEnabled && ReferenceEquals(r.displayText, tmp);"
+    },
+    {
+      "id": "RB-04",
+      "severity": "medium",
+      "category": "dynamic_text_pattern",
+      "title": "任务栏时钟 AM/PM 没有动态规则，常驻显示英文",
+      "location": "Assembly-CSharp TaskbarClock.Refresh（每帧以 InvariantCulture 'h:mm tt' 写 timeLabel）；pack.patterns 无对应规则",
+      "evidence": "pack 只有 scenePaths 'Game::Wallpaper/TaskBarCanvas/TaskbarClock/TimeLabel||3:42 PM'，仅对序列化初值有效；首帧 Update 写入真实时间（如 '8:15 PM'）后 exact、normalized 与 pattern 都不命中。",
+      "impact": "桌面右下角时钟一直显示英文 AM/PM（Game 与 GameDuplicate 都是）。",
+      "suggested_fix": "patterns 追加 AM/PM 两条（含可选秒），或对 TaskbarClock.Refresh 加 Postfix 改写 timeLabel.text。"
+    },
+    {
+      "id": "RB-05",
+      "severity": "low",
+      "category": "dynamic_text_format",
+      "title": "AdminNameUpdater / DateUpdater / FutureDateUpdater 把 [date] 格式化成英文（或混合）日期",
+      "location": "Assembly-CSharp AdminNameUpdater.UpdateTextWithAdminName、DateUpdater.UpdateTextWithDate、FutureDateUpdater（dateFormat 默认 'MMMM d, yyyy'，按当前线程区域格式化）",
+      "evidence": "模板在 Awake 时从已被插件翻译的 TMP 抓取，正文是中文；但 [date] 被替换为 'November 30, 2026'（英文系统）或 '十一月 30, 2026'（中文系统）。",
+      "impact": "邮件头、引用行、新闻页日期字段中英混排，共 52 处组件。",
+      "suggested_fix": "Harmony Prefix 这三个方法，把 dateFormat 改为 \"yyyy'年'M'月'd'日'\"。"
+    },
+    {
+      "id": "RB-06",
+      "severity": "low",
+      "category": "texture_runtime_risk",
+      "title": "贴图替换的哈希键在运行时可能与离线算法不一致（未验证）",
+      "location": "plugin/src/Plugin/TextureReplacer.cs:419-500（不可读纹理经 Graphics.Blit 到 sRGB RenderTexture 后 ReadPixels 求 SHA-256）",
+      "evidence": "离线 hash8 按原始 RGBA32 mip0 计算；运行时 Blit 会经过色彩空间转换和采样，结果未必逐字节一致。目前两张 'Group 181' 的 8 个已知 Image 都有更高优先级的路径键，所以只影响未来新增或运行时改 sprite 的使用点。",
+      "impact": "现阶段影响很小；以后新增 @@hash8 规则时可能静默失效。",
+      "suggested_fix": "新增依赖哈希的规则时，用 DebugLogging 打印运行时 hash8 做核对；能用路径键的地方优先用路径键。"
+    },
+    {
+      "id": "RB-07",
+      "severity": "low",
+      "category": "texture_runtime_gap",
+      "title": "贴图替换没有覆盖 overrideSprite / SpriteSwap / 材质贴图的运行时切换",
+      "location": "plugin/src/Patches/TextureHookPatches.cs（只 Hook 了 Image.set_sprite、Image.OnEnable、RawImage.set_texture、SpriteRenderer.set_sprite）",
+      "evidence": "Selectable 的 SpriteSwap 过渡写的是 Image.overrideSprite，不经过 set_sprite；ReplaceInActiveScene 只在切场景时执行一次。SpriteRenderer.sprite 的 setter 是 extern icall，Harmony 能否真正截获未验证。",
+      "impact": "目前替换清单里的 91 条都是普通 Image/RawImage 用法，没发现受影响的带字贴图（未验证）。",
+      "suggested_fix": "若以后要替换按钮高亮/按下态贴图，补 Image.set_overrideSprite 的 Hook。"
+    },
+    {
+      "id": "RB-08",
+      "severity": "info",
+      "category": "explanation",
+      "title": "TMP=2027 与 3681 的差额不是 Bug：刷新统计只计入“场景加载瞬间被场景查表改写”的未激活节点",
+      "location": "plugin/src/Plugin/TranslationRuntime.cs:212-248",
+      "evidence": "Python 复刻模拟 level2 的最终显示来源：3681 = 空文本 259 + 场景查表译出 1639 + I2 词条译出 742 + 数字/URL/保护码 718 + 有意保留英文的专名 128 + 输入框用户输入区 35 + RPSA 跳过 10 + 真正缺漏 133 + 其它（占位符/空词条）17。刷新计数 2027 = 加载瞬间未激活、且原文能被 scenePaths/exactTexts 命中的节点（含 405 个之后激活时还会被 I2 再覆盖一次的节点）；加载时已激活的 14 个已由 Awake/OnEnable Hook 先译好，不计入。模拟值 Game 2027、Start screen 11，与日志完全一致。",
+      "impact": "无",
+      "suggested_fix": "无需修改；如需排查可开启 RecordUntranslated 后按 F10 导出。"
+    }
+  ],
+  "missing_items": [
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level1",
+      "location": "Start screen::Main Camera/Canvas/SettingsParent/WhiteBg/white/StreamerSettings/disclaimer text",
+      "all_locations": [
+        "Start screen::Main Camera/Canvas/SettingsParent/WhiteBg/white/StreamerSettings/disclaimer text (pid=335, active_at_load=False)"
+      ],
+      "en": "If checked, lily's world XD will take the input and information from your PC, Steam, and webcam.\nIf unchecked, your PC/Steam details and webcam will be hidden and replaced with anonymous information.",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Quit Game"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/RecycleBin/Recyclebinparent/JournalTwo/Text",
+      "all_locations": [
+        "Game::Canvases/RecycleBin/Recyclebinparent/JournalTwo/Text (pid=32560, active_at_load=False)"
+      ],
+      "en": "Before",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "1-5"
+    },
+    {
+      "category": "skipped_by_ShouldSkipManagedTmp_rpsa",
+      "source": "level2",
+      "location": "Game::Canvases/PopUpCanvas/PopUpParent/BeigeBG/IsThisYouText",
+      "all_locations": [
+        "Game::Canvases/PopUpCanvas/PopUpParent/BeigeBG/IsThisYouText (pid=32596, active_at_load=False)"
+      ],
+      "en": "see you soon :)",
+      "reason": "TmpAndUiTextPatches.cs:30 对任何祖先挂 RadiantPathSystemAwareness 的 TMP 一律跳过，而不仅是该组件的 displayText；PopUpParent 下的静态标签、以及 RPSA 被禁用的 ScaryPopUpParent 的 displayText 原文均被跳过",
+      "suggested_fix": "将跳过条件收窄为 rpsa.isActiveAndEnabled && ReferenceEquals(rpsa.displayText, tmp)；pack 中已有译文无需补翻",
+      "node_count": 1,
+      "existing_zh": "很快再见 :)"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song1Button/Text/Album Text",
+      "all_locations": [
+        "Game::Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song1Button/Text/Album Text (pid=32613, active_at_load=False)"
+      ],
+      "en": "Nicholas Venuti",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Cloudroad"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/SettingsCanvas/SettingsParent/WhiteBg/ResolutionLabel",
+      "all_locations": [
+        "Game::Canvases/SettingsCanvas/SettingsParent/WhiteBg/ResolutionLabel (pid=32614, active_at_load=False)",
+        "GameDuplicate::Canvases/SettingsCanvasNew/SettingsParent/WhiteBg/ResolutionDropdown/ResolutionText (pid=24981, active_at_load=False)"
+      ],
+      "en": "Resolution",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 2,
+      "i2_term_on_disabled_component": "Resolution"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/ScaryMazeAdvancedCanvas/ScaryMazeAdvancedParent/MazePopUpFour/BeigeBG/Inside/Title",
+      "all_locations": [
+        "Game::Canvases/ScaryMazeAdvancedCanvas/ScaryMazeAdvancedParent/MazePopUpFour/BeigeBG/Inside/Title (pid=32620, active_at_load=False)"
+      ],
+      "en": "Transferring Data",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Update Complete!"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/EmailCanvas/EmailParent/LilysEmails/Hang2NiteEmail/EmailText",
+      "all_locations": [
+        "Game::Canvases/EmailCanvas/EmailParent/LilysEmails/Hang2NiteEmail/EmailText (pid=32642, active_at_load=False)"
+      ],
+      "en": "HEY IRIS VIRUS (idk another rhyme sorryyyy)\r\n\r\nomg not surprised LOLOL im sooooo ready to graduate so i never have to see her again lol. i haven’t even started the project bc i have 5 OTHER CLASSES I ALSO HAVE HOMEWORK FOR. i want outtttt also omg i wanna play prince of persia but dont tell my mom or she wont let me over \r\n\r\nidk if i can come over tonight bc mom is taking me to therapy. maybe after (if your dad picks me up?)\r\n\r\nbye bye spoon buddyyyyyy \nlily\r\n\n<b>On December 1, 2003 Iris <<color=\"blue\">irislovesdogs6@hotmail<color=\"black\">> wrote:</b>\nheeeeeey lily-pad!!!\r\n\r\nwhyyy is mrs. hansen only giving us until friday 4 our physics project! she’s been such a bitch but also i heard she might b getting divorced?? yiikes lol anyways whatevs im boreddd wanna come over after dinner? my mom got me prince of persia so u can watch me play on my tv then we can get froyo!\r\n\r\niris\r",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "HEY IRIS VIRUS (idk another rhyme sorryyyy) omg not surprised LOLOL im sooooo ready to graduate so i never have to see her again lol. i haven t even started the project bc i have 5 OTHER CLASSES I ALSO HAVE HOMEWORK FOR. i want outtttt also omg i wanna play prince of persia but dont tell my mom or she wont let me over idk if i can come over tonight bc mom is taking me to therapy. maybe after (if your dad picks me up?) bye bye spoon buddyyyyyy lily On December 1, 2003 Lily irislovesdogs6@hotmail> wrote: heeeeeey lily-pad!!! whyyy is mrs. hansen only giving us until friday 4 our physics project! she s been such a bitch but also i heard she might b getting divorced?? yiikes lol anyways whatevs im boreddd wanna come over after dinner? my mom got me prince of persia so u can watch me play on my tv then we can get froyo! iris"
+    },
+    {
+      "category": "skipped_by_ShouldSkipManagedTmp_rpsa",
+      "source": "level2",
+      "location": "Game::Canvases/ScaryPopUpCanvas (1)/ScaryPopUpParent/BeigeBG/Text (TMP)",
+      "all_locations": [
+        "Game::Canvases/ScaryPopUpCanvas (1)/ScaryPopUpParent/BeigeBG/Text (TMP) (pid=32643, active_at_load=False)"
+      ],
+      "en": "THIS IS THE RADIANT PATH",
+      "reason": "TmpAndUiTextPatches.cs:30 对任何祖先挂 RadiantPathSystemAwareness 的 TMP 一律跳过，而不仅是该组件的 displayText；PopUpParent 下的静态标签、以及 RPSA 被禁用的 ScaryPopUpParent 的 displayText 原文均被跳过",
+      "suggested_fix": "将跳过条件收窄为 rpsa.isActiveAndEnabled && ReferenceEquals(rpsa.displayText, tmp)；pack 中已有译文无需补翻",
+      "node_count": 1,
+      "existing_zh": "这就是光耀之路"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/SeziureWarningCanvas/SeizureWarning Parent/BeigeBG/Inside/Description",
+      "all_locations": [
+        "Game::Canvases/SeziureWarningCanvas/SeizureWarning Parent/BeigeBG/Inside/Description (pid=32660, active_at_load=False)"
+      ],
+      "en": "A very small percentage of people may experience a seizure when exposed to certain visual images, including flashing lights or patterns that may appear in our video games. Even people who have no history of seizures or epilepsy may have an undiagnosed condition that can cause these “photosensitive epileptic seizures” while playing our video games.\r\n If you experience any of the above symptoms, please stop playing immediately and consult a doctor.\r\nThese seizures may have a variety of symptoms, including lightheadedness, altered vision, eye or face twitching, jerking or shaking of arms or legs, disorientation, confusion, or momentary loss of awareness. Seizures may also cause loss of consciousness or convulsions that can lead to injury from falling down or striking nearby objects.  Parents should watch for or ask their children about the above symptoms. Children and teenagers are more likely than adults to experience these seizures.\r\n You may reduce the risk of photosensitive epileptic seizures by taking the following precautions by playing in a well-lit room or avoid playing if you are drowsy or fatigued.\r\nIf you or any of your relatives have a history of seizures or epilepsy, consult a doctor before playing our video games.\r\n",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "- This game contains sudden computer effects. NOT SUITABLE FOR THOSE WITH PHOTOSENSITIVE EPILEPSY - If you are streaming or recording the game, please check settings."
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/OpeningCanvas/OpenParent/BeigeBG/Inside/Description",
+      "all_locations": [
+        "Game::Canvases/OpeningCanvas/OpenParent/BeigeBG/Inside/Description (pid=32668, active_at_load=True)"
+      ],
+      "en": "- Photosensitive Seizure Warning: A very small percentage of people may experience a seizure when exposed to certain visual images, including flashing lights or patterns that may appear in our video games. Even people who have no history of seizures or epilepsy may have an undiagnosed condition that can cause these “photosensitive epileptic seizures” while playing our video games.\r\n- If you experience any of the above symptoms, please stop playing immediately and consult a doctor.\r\n- If you are streaming or recording the game, please check settings.\r\n- Visit lilysworldxd.com for trigger warnings and streamer warnings.\r\n\r\n\r\n",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "- This game contains sudden computer effects. NOT SUITABLE FOR THOSE WITH PHOTOSENSITIVE EPILEPSY - If you are streaming or recording the game, please check settings."
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/VideoPlayerIrisThreat/IrisThreatParent/Content/BottomPlayer (1)/IrisApologyTitle",
+      "all_locations": [
+        "Game::Canvases/VideoPlayerIrisThreat/IrisThreatParent/Content/BottomPlayer (1)/IrisApologyTitle (pid=32670, active_at_load=False)",
+        "Game::Canvases/LilyCat/LilyCatParent/Content/BottomPlayer (1)/IrisApologyTitle (pid=32683, active_at_load=False)",
+        "Game::Canvases/VoicePlayerIrisApology/IrisParent/Content/SongsList/Song1Button/Text/Text (TMP) (pid=32926, active_at_load=False)",
+        "Game::Canvases/VoicePlayerIrisApology/IrisParent/Content/BottomPlayer/IrisApologyTitle (pid=34522, active_at_load=False)"
+      ],
+      "en": "Iris Apology",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 4,
+      "i2_term_on_disabled_component": "IRIS I'M DELETING THIS"
+    },
+    {
+      "category": "scene_text_not_in_pack",
+      "source": "level2",
+      "location": "Game::Wallpaper/IconsCanvas/HolesPhotoButton/Photos",
+      "all_locations": [
+        "Game::Wallpaper/IconsCanvas/HolesPhotoButton/Photos (pid=32673, active_at_load=False)"
+      ],
+      "en": "Holes.png",
+      "reason": "该原文未出现在 pack 任何查表通道（route=scene_miss)",
+      "suggested_fix": "核对是否需要翻译（文件名/占位符可保留）；需要则补入 exactTexts 或 scenePaths",
+      "node_count": 1
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/ScaryMazeAdvancedCanvas/ScaryMazeAdvancedParent/MazePopUpOneParent/BeigeBG/Inside/Title",
+      "all_locations": [
+        "Game::Canvases/ScaryMazeAdvancedCanvas/ScaryMazeAdvancedParent/MazePopUpOneParent/BeigeBG/Inside/Title (pid=32713, active_at_load=False)"
+      ],
+      "en": "Enable location access?",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Update Complete!"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/SeziureWarningCanvas/SeizureWarning Parent/BeigeBG/Inside/Title",
+      "all_locations": [
+        "Game::Canvases/SeziureWarningCanvas/SeizureWarning Parent/BeigeBG/Inside/Title (pid=32721, active_at_load=False)"
+      ],
+      "en": "Photosensitive Seizure Warning",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Update Complete!"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/RecycleBin/Recyclebinparent/JournalOne/Text",
+      "all_locations": [
+        "Game::Canvases/RecycleBin/Recyclebinparent/JournalOne/Text (pid=32731, active_at_load=False)"
+      ],
+      "en": "Cat\nvideo",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "12-1"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/JournalOneCanvas/JournalOneParent/ScrollParent/Scroll View/Viewport/Content/Text (TMP)",
+      "all_locations": [
+        "Game::Canvases/JournalOneCanvas/JournalOneParent/ScrollParent/Scroll View/Viewport/Content/Text (TMP) (pid=32733, active_at_load=False)"
+      ],
+      "en": "hello! i am starting this journal because seraphine (my therapist) told me i should have a place to write down my thoughts. i've been having some \"problems\" recently. Sooo i guess i’ll write about that\r\n\r\ni know im not pretty. i don’t mean that in a self-deprecating way, it’s more like i am aware i am kind of ugly. even my own mom thinks I’m ugly. she hasn't said it outright but i can tell. last week, i was eating chips and she was like, \"do you realize how many calories are in that?\" i completely lost my appetite after that. life would be so much easier if i were prettier.<sprite name=\"despair\">\r\n\r\nanother big update: i got pills for my “depression.” so far i’ve just been getting terrible headaches from it but dr. whitmore told me i have to keeping taking them. honestly, i’m shaking even typing this. will i still be “me” on these meds? am i going to need medication to feel normal for the rest of my life? <sprite name=\"cry\"> i dont want people to think im some friendless freak who needs drugs to be “normal.” im sure someone at school will find out and ill be psycho girl soon enough.\r\n",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "hello! i am starting this journal because seraphine (my therapist) told me i should have a place to write down my thoughts. i've been having some problems recently. Sooo i guess i ll write about that i know im not pretty. i don t mean that in a self-deprecating way, it s more like i am aware i am kind of ugly. guys don t look at me, girls dont try to be my friend. even my own mom thinks I m ugly. she hasn't said it outright but i can tell when she glares at me when i eat too much. life would be so much easier if i were prettier. another big update: i got pills for my depression. so far i ve just been getting terrible headaches from it but dr. whitmore told me i have to stick it through. honestly, i m shaking even typing this. will i still be me on these meds? am i going to need medication to feel normal for the rest of my life? i havent told anyone but iris about this cuz i dont want everyone to think im some friendless freak who needs drugs to be normal. im sure someone at school will find out and ill be psycho girl soon enough."
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/EmailCanvas/EmailParent/LilysEmails/ListentoSongEmail/EmailText",
+      "all_locations": [
+        "Game::Canvases/EmailCanvas/EmailParent/LilysEmails/ListentoSongEmail/EmailText (pid=32758, active_at_load=False)"
+      ],
+      "en": "OMG HE WAT?? :0\n\r\nOMG OMG OMG and he’s recommending songs to you?? hes gonna make u a mixtape next and u’ll have 2 play it at ur wedding :) HEHEH brb buying 3 modest mouse tix so i can stalk your first date and secure my place as maid of honor…jk\r\n\r\nthe chem hmwk is to answer questions 13-30 on page 36 but i haven’t started yet so no answers 4 u this time, lol\n\r\nwaiting patiently 4 ur date ;)\r\niris\r\n\n<b>On April 27, 2004 Lily <<color=\"blue\">lilypad088@hotmail.com<color=\"black\">> wrote:</b>\n\nHEYYYY\r\n\r\nhave u listened to float on by modest mouse? alex told me about it and i’ve been playing it on repeat! we were calling yesterday about maybe goin to their concert but the closest place is 2 frickin hours away. you already know what my mom would say about that lol. maybe one day. \r\n\r\ndo u know what the chem hmwk is? i forgot to write it down\n\r\nTTYL spoon buddy!!\r\nlily\r\n",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "OMG HE WAT?? :0 OMG OMG OMG and he s recommending songs to you?? hes gonna make u a mixtape next and u ll have 2 play it at ur wedding :) HEHEH brb buying 3 modest mouse tix so i can stalk your first date and secure my place as maid of honor jk the chem hmwk is to answer questions 13-30 on page 36 but i haven t started yet so no answers 4 u this time, lol waiting patiently 4 ur date ) iris On April 27, 2004 Lily lilypad088@hotmail.com> wrote: HEYYYY have u listened to float on by modest mouse? alex told me about it and i ve been playing it on repeat! we were calling yesterday about maybe goin to their concert but the closest place is 2 frickin hours away. you already know what my mom would say about that lol. maybe one day. do u know what the chem hmwk today is? i forgot to write it down TTYL spoon buddy!! lily"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/ScaryMazeAdvancedCanvas/ScaryMazeAdvancedParent/MazePopUpTwoParent/BeigeBG/Inside/Title",
+      "all_locations": [
+        "Game::Canvases/ScaryMazeAdvancedCanvas/ScaryMazeAdvancedParent/MazePopUpTwoParent/BeigeBG/Inside/Title (pid=32763, active_at_load=False)"
+      ],
+      "en": "Active microphone?",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Update Complete!"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/JumpscareCanvas/QuizWarningCanvas/QuizWarning Parent/BeigeBG/Inside/Title",
+      "all_locations": [
+        "Game::Canvases/JumpscareCanvas/QuizWarningCanvas/QuizWarning Parent/BeigeBG/Inside/Title (pid=32777, active_at_load=False)"
+      ],
+      "en": "This is The Radiant Path",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Update Complete!"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/JournalForWebWatch/Webwatchjournal/WhiteBg/ScrollParent (3)/Scroll View/Viewport/Content/JournalEntryFive",
+      "all_locations": [
+        "Game::Canvases/JournalForWebWatch/Webwatchjournal/WhiteBg/ScrollParent (3)/Scroll View/Viewport/Content/JournalEntryFive (pid=32807, active_at_load=False)"
+      ],
+      "en": "it was my spoon buddy's bday today and i had the best time!!! her mom took us to karaoke and our fav song was dancing queen by abba. then we went to her place afterwards and talked about cam hehe. we're getting so old lol soon we'll be actual adults :0 happy bday iris <3\n\nafter we went home, my mom sat me down and told me about",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "wow it s been a long time since i ve written in here. a lot has happened! i ve been going to the radiant path meetings more frequently and recently seraphine told me i qualified for the radiant retreat. i was confused at first but i read more about it on the website and talked to some people who've gone before. they said it s the best thing that s happened to them. i told mom i could go and she said she s proud of me. i said thank you in the moment but after i went to my room and cried. i ve just never heard my mom say that to me before. the preparation for the retreat is really intense. i can only eat specific foods, i have to do the shadow exercise multiple times a day and i need to wake up at 5am, even on the weekends to start the day with quick cardio. i really think this will mark a new me. i just want to be pretty."
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/OpeningCanvas/OpenParent/BeigeBG/Inside/Seziure Warning/Text (TMP)",
+      "all_locations": [
+        "Game::Canvases/OpeningCanvas/OpenParent/BeigeBG/Inside/Seziure Warning/Text (TMP) (pid=32812, active_at_load=True)"
+      ],
+      "en": "View Full Photosensitive Seizure Warning",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "OK"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/JournalRecycleBin/JournalRecycleBinparent/Text (TMP)",
+      "all_locations": [
+        "Game::Canvases/JournalRecycleBin/JournalRecycleBinparent/Text (TMP) (pid=32845, active_at_load=False)"
+      ],
+      "en": "seraphine introduced me to someone really cool! his name is <b>simon</b> and we met at a radiant path meeting. he’s in college so I was kinda surprised he wanted to talk to me :0 but he has really cool style and he’s studying aerospace engineering. he said he can help me with the retreat prep!\n\nwe’re going on a hike this saturday and i can’t wait! seeing how cool he is made me excited to graduate high school. i’m so excited to study what i actually care about and not do all of these boring classes :/\r\n",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "seraphine and i were talking about my goal of meeting new people and she asked if i d like to go to one of her community gatherings for the radiant path. my mom s already been attending but this time we went together. everyone there was soooo nice and it was really inspiring. mom was happy i went. alex and i have calling each other every night and i have QUITE the crush. even though iris insists there are signs he likes me, i feel like it s probably wishful thinking. i'd rather willingly be alone than try and have no one want me. i really can t fathom a reality where someone like alex likes someone like me. i want to feel wanted. i want to feel important. iris is really happy with cam, and i m happy for her, but i can t help but be a bit jealous. if only I were prettier Now, gotta do my nighttime exercise routine before bed."
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/JumpscareCanvas/QuizWarningCanvas/QuizWarning Parent/BeigeBG/Inside/Description",
+      "all_locations": [
+        "Game::Canvases/JumpscareCanvas/QuizWarningCanvas/QuizWarning Parent/BeigeBG/Inside/Description (pid=32848, active_at_load=False)"
+      ],
+      "en": "We only want to help people, not hurt people. Please do not trust what Iris tells you. We would welcome you to our community with open arms.\n\nPlease try our quiz to see how we can help you!",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "- This game contains sudden computer effects. NOT SUITABLE FOR THOSE WITH PHOTOSENSITIVE EPILEPSY - If you are streaming or recording the game, please check settings."
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/EmailCanvas/EmailParent/Inboxes&Drafts/UserInbox/KennyEmailButton/Text (TMP)",
+      "all_locations": [
+        "Game::Canvases/EmailCanvas/EmailParent/Inboxes&Drafts/UserInbox/KennyEmailButton/Text (TMP) (pid=32910, active_at_load=False)"
+      ],
+      "en": "<b>Emily\n<size=80%><color=#D96CD8>RE: How are you?\t\t \t\t      Today</b>\n<color=#676767>Hey [adminname]! It's good to hear from you. I definitely...",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Kenny RE: How are you? Today Hey ! It's good to hear from you. I definitely..."
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TALWPosts/ScrollParent/Scroll View/Viewport/Content/Posts/GameObject/PurplebG/Posts/Post3/PostText (3)",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TALWPosts/ScrollParent/Scroll View/Viewport/Content/Posts/GameObject/PurplebG/Posts/Post3/PostText (3) (pid=32987, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/ThrowBackArchive/TALWPosts/ScrollParent/Scroll View/Viewport/Content/Posts/GameObject/PurplebG/Posts/Post3/PostText (3) (pid=27815, active_at_load=False)"
+      ],
+      "en": "also, i added the ability for you guys to <b><color=\"blue\">change the background color</color></b> of my blog! go try it :)",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 2,
+      "i2_term_on_disabled_component": "i just find writing so special and i can't wait for the day a book of mine hits the bookshelves. also, i added the ability for you guys to change the background color of my blog! go try it :)"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/AlexSecretChat/Fin/ChatName/Name",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/AlexSecretChat/Fin/ChatName/Name (pid=32998, active_at_load=False)"
+      ],
+      "en": "User and Alex",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "TOP SECRET CHAT!!!"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/AlexPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/Alex Palster (1)/AlexsProfile/MoreAboutAlexPanel/AboutAlexDesc",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/AlexPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/Alex Palster (1)/AlexsProfile/MoreAboutAlexPanel/AboutAlexDesc (pid=33004, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/AlexPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/Alex Palster (1)/AlexsProfile/MoreAboutAlexPanel/AboutAlexDesc (pid=35353, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/AlexPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/Alex Palster (1)/AlexsProfile/MoreAboutAlexPanel/AboutAlexDesc (pid=25184, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/AlexPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/Alex Palster (1)/AlexsProfile/MoreAboutAlexPanel/AboutAlexDesc (pid=25642, active_at_load=False)"
+      ],
+      "en": "emo kid for lyfe :3\n\n<3 fall out boy...ur cool if u know what that is ;)\n\nlooking to start a band!!! check out my blog <link=\"alexneversleeps.com\"><color=#0000FF><u>alexneversleeps.com</u></color></link>",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 4,
+      "i2_term_on_disabled_component": "emo kid for lyfe :3 <3 fall out boy...ur cool if u know what that is ) looking to start a band!!!"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/ClarkComment/LilyCommentText",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/ClarkComment/LilyCommentText (pid=33029, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/ClarkComment/LilyCommentText (pid=35330, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/ClarkComment/LilyCommentText (pid=25205, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/ClarkComment/LilyCommentText (pid=25663, active_at_load=False)"
+      ],
+      "en": "skate park this wknd?",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 4,
+      "i2_term_on_disabled_component": "invite me to ur wedding lol )"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/EmmaComment/Name",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/EmmaComment/Name (pid=33048, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/EmmaComment/Name (pid=35296, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/EmmaComment/Name (pid=25226, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/EmmaComment/Name (pid=25609, active_at_load=False)"
+      ],
+      "en": "Jessie",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 4,
+      "i2_term_on_disabled_component": "Corey"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/IrisPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/IrisPalster (1)/IrisProfile/MoreAboutIrisPanel/AboutIrisText",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/IrisPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/IrisPalster (1)/IrisProfile/MoreAboutIrisPanel/AboutIrisText (pid=33057, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/IrisPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/IrisPalster (1)/IrisProfile/MoreAboutIrisPanel/AboutIrisText (pid=35289, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/IrisPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/IrisPalster (1)/IrisProfile/MoreAboutIrisPanel/AboutIrisText (pid=25231, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/IrisPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/IrisPalster (1)/IrisProfile/MoreAboutIrisPanel/AboutIrisText (pid=25596, active_at_load=False)"
+      ],
+      "en": "owner of the CUTEST cat, artist, and gamer. summer break in 56 days!!!!\n\nlikes: my drawing tablet, summer, horror games, being cRaZy\ndislikes: oil painting (watercolor supremacy!), ap english, middle schoolers, SPIDERS\ncheck out my blog! <link=\"irisinks.com\"><color=#0000FF><u>irisinks.com</u></color></link>\ncam 1/4/2004 <3",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 4,
+      "i2_term_on_disabled_component": "owner of the CUTEST cat, artist, and gamer. summer break in 56 days!!!! likes: my drawing tablet, summer, horror games, being cRaZy dislikes: oil painting (watercolor supremacy!), ap english, middle schoolers, SPIDERS cam 09 12 2003 <3"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/UnlockedSecretChat/Fin/Scroll View/Viewport/Content/DontWant/MessageBatch2/IrisMessage (1)/TextContainer/Text (TMP)",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/UnlockedSecretChat/Fin/Scroll View/Viewport/Content/DontWant/MessageBatch2/IrisMessage (1)/TextContainer/Text (TMP) (pid=33059, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/AlexSecretChat/Fin/Scroll View/Viewport/Content/DontWant/MessageBatch2/IrisMessage (1)/TextContainer/Text (TMP) (pid=34061, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat Variant/UnlockedSecretChat/Fin/Scroll View/Viewport/Content/DontWant/MessageBatch2/IrisMessage (1)/TextContainer/Text (TMP) (pid=34363, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/UnlockedSecretChat/NewDemo/Scroll View/Viewport/Content/DontWant/MessageBatch2/IrisMessage (1)/TextContainer/Text (TMP) (pid=36174, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/SecretChatVariant/UnlockedSecretChat/Fin/Scroll View/Viewport/Content/DontWant/MessageBatch2/IrisMessage (1)/TextContainer/Text (TMP) (pid=26763, active_at_load=False)"
+      ],
+      "en": "where?",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 5,
+      "i2_term_on_disabled_component": "lmk when u find this chat )"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/SeraphineProfile/CommentsPanel/Julia comment/NoahName",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/SeraphineProfile/CommentsPanel/Julia comment/NoahName (pid=33061, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/SeraphineProfile/CommentsPanel/Julia comment/NoahName (pid=35293, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/SeraphineProfile/CommentsPanel/Julia comment/NoahName (pid=25238, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/SeraphineProfile/CommentsPanel/Julia comment/NoahName (pid=25593, active_at_load=False)"
+      ],
+      "en": "Julia",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 4,
+      "i2_term_on_disabled_component": "Stephanie"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/SecurityQuestion/ErrorMsg",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/SecurityQuestion/ErrorMsg (pid=33070, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/SecurityQuestion/ErrorMsg (pid=33458, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/SecurityQuestionLIly/ErrorMsg (pid=35585, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/SecurityQuestionLIly/ErrorMsg (pid=36100, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/SecurityQuestion/ErrorMsg (pid=25773, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/SecurityQuestionLIly/ErrorMsg (pid=27143, active_at_load=False)"
+      ],
+      "en": "Incorrect answer. Please try again",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 6,
+      "i2_term_on_disabled_component": "Invalid username or password."
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/SecurityQuestion/Continue/Text (TMP)",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/SecurityQuestion/Continue/Text (TMP) (pid=33086, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/SecurityQuestion/Continue/Text (TMP) (pid=33471, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/Login/Continue/Text (TMP) (pid=34698, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/Login/Continue/Text (TMP) (pid=35068, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/SecurityQuestionLIly/Continue/Text (TMP) (pid=35631, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/SecurityQuestionLIly/Continue/Text (TMP) (pid=36153, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/SecurityQuestion/Continue/Text (TMP) (pid=25765, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/SecurityQuestionLIly/Continue/Text (TMP) (pid=27084, active_at_load=False)"
+      ],
+      "en": "Next",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 9,
+      "i2_term_on_disabled_component": "Login"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/AmIUgly/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/ToDelete/MaintenenceText",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/AmIUgly/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/ToDelete/MaintenenceText (pid=33132, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/AmIUgly/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/ToDelete/MaintenenceText (pid=25287, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/ToDelete/MaintenenceText (pid=4475, active_at_load=False)"
+      ],
+      "en": "Sorry for the inconvenience, but we are performing maintenance on our forums. Please check back soon.",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 3,
+      "i2_term_on_disabled_component": "Sorry for the inconvenience, but we are performing maintenance. Please check back soon"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/EmailCanvas/EmailParent/Inboxes&Drafts/EmailList/Scroll View/Viewport/Content/GameObject/PalsterButton/Text (TMP)",
+      "all_locations": [
+        "Game::Canvases/EmailCanvas/EmailParent/Inboxes&Drafts/EmailList/Scroll View/Viewport/Content/GameObject/PalsterButton/Text (TMP) (pid=33159, active_at_load=False)"
+      ],
+      "en": "<b>Palster\n<size=80%><color=#D96CD8>Welcome to Palster!\t\t\t \t01/03/2004</b>\n<color=#676767>Hey Lily! Thanks for joining Palster! Here's your account...",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Palster Welcome to Palster! 02 01 2004 Hey Lily! Thanks for joining Palster! Here's your account..."
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/UnlockedSecretChat/Fin/Scroll View/Viewport/Content/DontWant/MessagesBatch1/LilyMessage/TextContainer/Text (TMP)",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/UnlockedSecretChat/Fin/Scroll View/Viewport/Content/DontWant/MessagesBatch1/LilyMessage/TextContainer/Text (TMP) (pid=33220, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/UnlockedSecretChat/NewDemo/Scroll View/Viewport/Content/DontWant/MessagesBatch1/LilyMessage/TextContainer/Text (TMP) (pid=33558, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat Variant/UnlockedSecretChat/Fin/Scroll View/Viewport/Content/DontWant/MessagesBatch1/LilyMessage/TextContainer/Text (TMP) (pid=34174, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/AlexSecretChat/Fin/Scroll View/Viewport/Content/DontWant/MessagesBatch1/LilyMessage/TextContainer/Text (TMP) (pid=34826, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/SecretChatVariant/UnlockedSecretChat/Fin/Scroll View/Viewport/Content/DontWant/MessagesBatch1/LilyMessage/TextContainer/Text (TMP) (pid=26616, active_at_load=False)"
+      ],
+      "en": "HIIII im here lol\r\nthank god u made this. ik it sounds crazy but i feel like my mom has this sixth sense about me\r\nshe knew i hung out w alex last weeknd when i told her i was going to the mall with you \r\n",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 5,
+      "i2_term_on_disabled_component": "lmk when u find this chat )"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/BrowserOutdated/WhiteBG/404",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/BrowserOutdated/WhiteBG/404 (pid=33380, active_at_load=False)"
+      ],
+      "en": "Your browser is out of date",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "404"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/AboutPage/QuestionText",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/AboutPage/QuestionText (pid=33396, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/AboutPage/QuestionText (pid=33397, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog/Blog/AboutPage/QuestionText (pid=36121, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Blog/Blog/AboutPage/QuestionText (pid=25148, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Blog 1/Blog/AboutPage/QuestionText (pid=25515, active_at_load=False)",
+        "sharedassets2.assets::Blog 1/Blog/AboutPage/QuestionText (pid=4579, active_at_load=False)"
+      ],
+      "en": "<color=\"purple\">age: <color=\"black\">16\n<color=#4F6A00>relationship status: <color=\"black\">single :)\n<color=#009CA6>dream: <color=\"black\">to become a bestselling author\n<color=\"red\">would i rather have a bunch of friends who hated me or be a friendless loser? <color=\"black\">friendless loser \n<color=#E57C00>any pets?<color=\"black\"> i have a cat named dumpling! she's been with me since mom got her in 1993. dumpling was just a baby back then <3\n<color=\"blue\">current obsessions: <color=\"black\">tea, puzzles, yoga\nTHANKS FOR READING THIS!",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 6,
+      "i2_term_on_disabled_component": "age: 16 relationship status: single :) dream: to become a bestselling author would i rather have a bunch of friends who hated me or be a friendless loser? friendless loser any pets? i have a cat name dumpling! she's been with me since mom got her in 1993. dumpling was just a baby back then <3 current obsession: tea, puzzles, decorating my room with stupid items THANK YOU FOR READING THIS!!!"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TAHome/White/Date",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TAHome/White/Date (pid=33596, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/ThrowBackArchive/TAHome/White/Date (pid=27271, active_at_load=False)"
+      ],
+      "en": "Saved <b> 1 time </b> on <color=#4276B9>January 14, 2006<color=\"black\">.",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 2,
+      "i2_term_on_disabled_component": "Saved 1 time between December 1, 2003 and date"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/ClarkComment/Name",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/ClarkComment/Name (pid=33611, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/ClarkComment/Name (pid=36076, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/ClarkComment/Name (pid=27346, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/ClarkComment/Name (pid=27785, active_at_load=False)"
+      ],
+      "en": "CLARK",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 4,
+      "i2_term_on_disabled_component": "IRIS"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TALWPosts/ScrollParent/Scroll View/Viewport/Content/Posts/GameObject/PurplebG/Posts/Post2/PostText",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TALWPosts/ScrollParent/Scroll View/Viewport/Content/Posts/GameObject/PurplebG/Posts/Post2/PostText (pid=33621, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/ThrowBackArchive/TALWPosts/ScrollParent/Scroll View/Viewport/Content/Posts/GameObject/PurplebG/Posts/Post2/PostText (pid=27355, active_at_load=False)"
+      ],
+      "en": "haiiiiii blog! today I want to tell you a little about my best friend, iris. she’ll be in a lot of future posts so she deserves a proper introduction.\n\r\nwe’ve been friends since 6th grade when our moms met at our community pool. ever since, we’ve talked everyday. iris always makes me laugh and is soooo smart (she always helps me with my hmwk). she IS THE BEST ARTIST EVER and i can't wait to see her work in art galleries ;). we looooove doing puzzles together too. i honestly don’t know what i’d do without her because she’s like the one person i can tolerate for long periods of time lol iris if u read this i luv uuuuuu spoon buddies 4 lyfe\r.\n\r\nStory time: when iris and I were in 7th grade, we were fighting with balloon swords, but her mom kept getting mad at us for popping the balloons. i had the idea of battling with spoons instead! we couldn’t decide who was the winner (it was me) so we decided to fight on the same side from now on and be spoon <sprite name=\"alien\">uddies – that’s why we call each other that.\r\n\r\nrecently we made time capsules to open when we’re adults! chec<sprite name=\"watermelon\">  it out!\r\n",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 2,
+      "i2_term_on_disabled_component": "haiiiiii blog! today I want to tell you a little about my best friend, iris. she ll be in a lot of future posts so she deserves a proper introduction we ve been friends since 6th grade when our moms met at our community pool. ever since, we ve talked everyday. iris always makes me laugh and is soooo smart (even tho her grades could use some work LOL). she IS THE BEST ARTIST EVER and i can't wait to see her work in art galleries ). we looooove doing puzzles together too. i honestly don t know what i d do without her because she s like the one person i can tolerate for long periods of time lol iris if u read this i luv uuuuuu spoons buddies 4 lyfe Story time: when iris and I were in 7th grade, we were fighting with balloon swords, but her mom kept getting mad at us for popping the balloons. i had the idea of battling with spoons instead! we couldn t decide who was the winner (it was me) so we decided to fight on the same side from now on and be spoon uddies that s why we call each other that. recently we made time capsules to open when we re adults! chec it out!"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/AlexPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/Alex Palster (1)/AlexsProfile/BioPanel/BioText",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/AlexPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/Alex Palster (1)/AlexsProfile/BioPanel/BioText (pid=33630, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/AlexPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/Alex Palster (1)/AlexsProfile/BioPanel/BioText (pid=36074, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/AlexPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/Alex Palster (1)/AlexsProfile/BioPanel/BioText (pid=27348, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/AlexPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/Alex Palster (1)/AlexsProfile/BioPanel/BioText (pid=27782, active_at_load=False)"
+      ],
+      "en": "\"We're all pretty bizarre. Some of us are just better at hiding it, that's all.\" - The Breakfast Club\n\n\n<b>Male, 17, Single</b>\n<b>Location</b>: Agoura Hills, California\n<b>Your URL</b>:\nhttp://palster.com/profiles/alexm",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 4,
+      "i2_term_on_disabled_component": "We're all pretty bizarre. Some of us are just better at hiding it, is all. - The Breakfast Club Male, 17, Single Location: San Gabriel, California Your URL: http: profiles.palster.com alexm"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song2Button/Album Text",
+      "all_locations": [
+        "Game::Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song2Button/Album Text (pid=33638, active_at_load=False)"
+      ],
+      "en": "Casey Edwards, Ali Edwards",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Casey Edwards, Robin Adams"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/EmailCanvas/EmailParent/Ending/Heading/HeadingText",
+      "all_locations": [
+        "Game::Canvases/EmailCanvas/EmailParent/Ending/Heading/HeadingText (pid=33659, active_at_load=False)"
+      ],
+      "en": "<b>From</b>: \n<b>To</b>: \n<b>Subject line</b>: if anyone ever finds this...",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "From: emilyzheng08@gmail.com To: @gmail.com Subject line: Re: How are you?"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/EmailCanvas/EmailParent/Ending/GreyBox/EmailText",
+      "all_locations": [
+        "Game::Canvases/EmailCanvas/EmailParent/Ending/GreyBox/EmailText (pid=33692, active_at_load=False)"
+      ],
+      "en": "seraphine_truth.zip",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Hey ! It's good to hear from you. I definitely gotta visit soon and see the lucky finds lol. How about next week? See ya soon! Hey! We haven t caught up in so long, I hope you re well! As for me, everything s been a little hectic lately. I ve been trying to spruce up my place. Ok, this sounds gross, but did you know you can get a bunch of nice stuff from dumpster diving? I ll show you all my lucky finds when you visit next week! Anyway, I m actually sending this email from an old laptop I got from (you guessed it) a dumpster. It s so old, I was surprised it even turned on. I m gonna see what else is on here lol See you soon,"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/SeraphineProfile/CommentsPanel/ScarlettComment/Scarlettcommenttext",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/SeraphineProfile/CommentsPanel/ScarlettComment/Scarlettcommenttext (pid=33733, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/SeraphineProfile/CommentsPanel/ScarlettComment/Scarlettcommenttext (pid=34624, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/SeraphineProfile/CommentsPanel/ScarlettComment/Scarlettcommenttext (pid=25825, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/SeraphineProfile/CommentsPanel/ScarlettComment/Scarlettcommenttext (pid=26360, active_at_load=False)"
+      ],
+      "en": "wanna hang at the mall saturday?",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 4,
+      "i2_term_on_disabled_component": "haven't talked to you in a bit, i miss ya < 3"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/MoreAboutAlexPanel/MoreAboutAlexText",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/MoreAboutAlexPanel/MoreAboutAlexText (pid=33827, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/MoreAboutAlexPanel/MoreAboutAlexText (pid=34531, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/MoreAboutAlexPanel/MoreAboutAlexText (pid=26492, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/MoreAboutAlexPanel/MoreAboutAlexText (pid=27160, active_at_load=False)"
+      ],
+      "en": "MORE ABOUT SIMON",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 4,
+      "i2_term_on_disabled_component": "MORE ABOUT ALEX"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/LilyCat/LilyCatParent/TopBar (1)/WebBrowserText",
+      "all_locations": [
+        "Game::Canvases/LilyCat/LilyCatParent/TopBar (1)/WebBrowserText (pid=33845, active_at_load=False)"
+      ],
+      "en": "Video Player",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Audio Player"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/MoreAboutAlexPanel/AboutAlexDesc",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/MoreAboutAlexPanel/AboutAlexDesc (pid=33866, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/MoreAboutAlexPanel/AboutAlexDesc (pid=34856, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/MoreAboutAlexPanel/AboutAlexDesc (pid=25962, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/MoreAboutAlexPanel/AboutAlexDesc (pid=26253, active_at_load=False)"
+      ],
+      "en": "Proud member of The Radiant Path! pm me to learn more\n\nlet's go to the beach <3\nbookworm! check out my librarything catalog to see what i'm reading: radiantsimonboyd",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 4,
+      "i2_term_on_disabled_component": "emo kid for lyfe :3 <3 fall out boy...ur cool if u know what that is ) looking to start a band!!!"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/SeraphineProfile/CommentsPanel/DanComment/Dan",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/SeraphineProfile/CommentsPanel/DanComment/Dan (pid=33874, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/SeraphineProfile/CommentsPanel/DanComment/Dan (pid=34841, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/SeraphineProfile/CommentsPanel/DanComment/Dan (pid=25967, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/SeraphineProfile/CommentsPanel/DanComment/Dan (pid=26243, active_at_load=False)"
+      ],
+      "en": "Dan",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 4,
+      "i2_term_on_disabled_component": "Iris"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/LilyPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/LilyPalster (1)/LilysProfile/BioPanel/BioText",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/LilyPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/LilyPalster (1)/LilysProfile/BioPanel/BioText (pid=33882, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/LilyPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/LilyPalster (1)/LilysProfile/BioPanel/BioText (pid=34851, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/LilyPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/LilyPalster (1)/LilysProfile/BioPanel/BioText (pid=26809, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/LilyPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/LilyPalster (1)/LilysProfile/BioPanel/BioText (pid=26845, active_at_load=False)"
+      ],
+      "en": "\"For you, a thousand times over.\" - The Kite Runner\n\n\n<b>Female, 16, Single</b>\n<b>Location</b>: Agoura Hills, California\n<b>Your URL</b>:\nhttp://palster.com/profiles/lilyh",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 4,
+      "i2_term_on_disabled_component": "I'm not afraid of dying. I'm afraid I haven't been alive enough. Meet Joe Black Female, 16, Single Location: San Gabriel, California Your URL: http: profiles.palster.com lilyh"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/AmIUgly/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/Profile2/JennAnswerText",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/AmIUgly/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/Profile2/JennAnswerText (pid=33962, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/AmIUgly/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/Profile2/JennAnswerText (pid=26040, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Panel/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/Profile2/JennAnswerText (pid=4867, active_at_load=False)"
+      ],
+      "en": "You’re a 5.5. Mostly positive facial features but some negative features are apparent. You’d be prettier if you grew your hair out. Have you tried wearing more makeup?",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 3,
+      "i2_term_on_disabled_component": "You re a 5.5. Mostly positive facial features but some negative apparent. You d be prettier if you grew your hair out. Have you tried wearing more makeup?"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/UnlockedSecretChat/NewDemo/Scroll View/Viewport/Content/DontWant/MessageBatch2/LilyMessage Variant/TextContainer/Text (TMP)",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/UnlockedSecretChat/NewDemo/Scroll View/Viewport/Content/DontWant/MessageBatch2/LilyMessage Variant/TextContainer/Text (TMP) (pid=33993, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat Variant/UnlockedSecretChat/Fin/Scroll View/Viewport/Content/DontWant/MessageBatch2/LilyMessage Variant/TextContainer/Text (TMP) (pid=34959, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/UnlockedSecretChat/Fin/Scroll View/Viewport/Content/DontWant/MessageBatch2/LilyMessage Variant/TextContainer/Text (TMP) (pid=35550, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/AlexSecretChat/Fin/Scroll View/Viewport/Content/DontWant/MessageBatch2/LilyMessage Variant/TextContainer/Text (TMP) (pid=35708, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/SecretChatVariant/UnlockedSecretChat/Fin/Scroll View/Viewport/Content/DontWant/MessageBatch2/LilyMessage Variant/TextContainer/Text (TMP) (pid=25847, active_at_load=False)"
+      ],
+      "en": "yep\n",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 5,
+      "i2_term_on_disabled_component": "lmk when u find this chat )"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/BioPanel/BioText",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/BioPanel/BioText (pid=34004, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/BioPanel/BioText (pid=34724, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/BioPanel/BioText (pid=26672, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/BioPanel/BioText (pid=26969, active_at_load=False)"
+      ],
+      "en": "\"I said goodbye to my past, and hello to happiness.\" - Seraphine\n\n\n<b>Male, 20, Single</b>\n<b>Location</b>: Woodland Hills, California\n<b>Your URL</b>:\nhttp://palster.com/profiles/simonb",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 4,
+      "i2_term_on_disabled_component": "We're all pretty bizarre. Some of us are just better at hiding it, is all. - The Breakfast Club Male, 17, Single Location: San Gabriel, California Your URL: http: profiles.palster.com alexm"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/IrisPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/IrisPalster (1)/IrisProfile/BioPanel/BioText",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/IrisPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/IrisPalster (1)/IrisProfile/BioPanel/BioText (pid=34087, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/IrisPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/IrisPalster (1)/IrisProfile/BioPanel/BioText (pid=34999, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/IrisPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/IrisPalster (1)/IrisProfile/BioPanel/BioText (pid=26025, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/IrisPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/IrisPalster (1)/IrisProfile/BioPanel/BioText (pid=26164, active_at_load=False)"
+      ],
+      "en": "\"No friendship is an accident.\" - O. Henry\n\n<b>Female, 16, In a relationship</b>\n<b>Location</b>: Agoura Hills, California\n<b>Your URL</b>:\nhttp://palster.com/profiles/irisw",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 4,
+      "i2_term_on_disabled_component": "No friendship is an accident. - O. Henry Female, 16, In a relationship Location: San Gabriel, California Your URL: http: profiles.palster.com irisw"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/SeraphineProfile/CommentsPanel/ScarlettComment/ScarlettName",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/SeraphineProfile/CommentsPanel/ScarlettComment/ScarlettName (pid=34139, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/SeraphineProfile/CommentsPanel/ScarlettComment/ScarlettName (pid=34944, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/SeraphineProfile/CommentsPanel/ScarlettComment/ScarlettName (pid=26016, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/SeraphineProfile/CommentsPanel/ScarlettComment/ScarlettName (pid=26197, active_at_load=False)"
+      ],
+      "en": "Scarlett",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 4,
+      "i2_term_on_disabled_component": "Alex"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/EmmaComment/CoreyCommentText",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/EmmaComment/CoreyCommentText (pid=34195, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/EmmaComment/CoreyCommentText (pid=35254, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/EmmaComment/CoreyCommentText (pid=25913, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/EmmaComment/CoreyCommentText (pid=26262, active_at_load=False)"
+      ],
+      "en": "i love reading too!!",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 4,
+      "i2_term_on_disabled_component": "see u after school for practice! can't wait ya see ya shred the guitar :p"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/LilyPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/LilyPalster (1)/LilysProfile/CommentsPanel/IrisComment/IrisCommentText",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/LilyPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/LilyPalster (1)/LilysProfile/CommentsPanel/IrisComment/IrisCommentText (pid=34234, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/LilyPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/LilyPalster (1)/LilysProfile/CommentsPanel/IrisComment/IrisCommentText (pid=35234, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/LilyPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/LilyPalster (1)/LilysProfile/CommentsPanel/IrisComment/IrisCommentText (pid=25929, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/LilyPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/LilyPalster (1)/LilysProfile/CommentsPanel/IrisComment/IrisCommentText (pid=26286, active_at_load=False)"
+      ],
+      "en": "<color=#0025DB><u><link=\"https://seclink.com\">https://seclink.com</link></u><color=\"black\"> i made a lil riddle for u to find the code, check the playlist in our messages ;) hint: it's the date my fav photo of you was taken",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 4,
+      "i2_term_on_disabled_component": "i made a lil game for u to find the code, check"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/RecycleBin/Recyclebinparent/TopBar/WebBrowserText",
+      "all_locations": [
+        "Game::Canvases/RecycleBin/Recyclebinparent/TopBar/WebBrowserText (pid=34239, active_at_load=False)"
+      ],
+      "en": "Recycle Bin",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Journal"
+    },
+    {
+      "category": "i2_term_present_but_not_packed",
+      "source": "level2",
+      "location": "Game::Canvases/NotesCanvas/NotesParent/TopBar/WebBrowserText",
+      "all_locations": [
+        "Game::Canvases/NotesCanvas/NotesParent/TopBar/WebBrowserText (pid=34241, active_at_load=False)",
+        "GameDuplicate::Canvases/NotesCanvas/NotesParent/TopBar/WebBrowserText (pid=26291, active_at_load=False)"
+      ],
+      "en": "Notes.txt",
+      "reason": "Localize 启用且 term 在 I2Languages 中，但该 term 未进入 pack.i2Terms（被判为文件名/不译），I2 回退英文",
+      "suggested_fix": "确认是否需要译（如 Notes.txt 窗口标题与桌面图标“便签”不一致）；需要则在 i2Terms 增加该 term",
+      "node_count": 2,
+      "i2_term": "Notes.txt"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/DebugConsoleCanvas/DebugParent/TopBar/WebBrowserText",
+      "all_locations": [
+        "Game::Canvases/DebugConsoleCanvas/DebugParent/TopBar/WebBrowserText (pid=34242, active_at_load=False)",
+        "GameDuplicate::Canvases/DebugConsoleCanvas/DebugParent/TopBar/WebBrowserText (pid=26294, active_at_load=False)"
+      ],
+      "en": "DEBUG CONSOLE",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 2,
+      "i2_term_on_disabled_component": "Messenger"
+    },
+    {
+      "category": "i2_term_present_but_not_packed",
+      "source": "level2",
+      "location": "Game::Canvases/JournalThreeCanvas/JournalThreeParent/TopBar/WebBrowserText",
+      "all_locations": [
+        "Game::Canvases/JournalThreeCanvas/JournalThreeParent/TopBar/WebBrowserText (pid=34246, active_at_load=False)"
+      ],
+      "en": "3-4.txt",
+      "reason": "Localize 启用且 term 在 I2Languages 中，但该 term 未进入 pack.i2Terms（被判为文件名/不译），I2 回退英文",
+      "suggested_fix": "确认是否需要译（如 Notes.txt 窗口标题与桌面图标“便签”不一致）；需要则在 i2Terms 增加该 term",
+      "node_count": 1,
+      "i2_term": "3-4.txt"
+    },
+    {
+      "category": "i2_term_present_but_not_packed",
+      "source": "level2",
+      "location": "Game::Canvases/JournalTwoCanvas/JournalTwoParent/TopBar/WebBrowserText",
+      "all_locations": [
+        "Game::Canvases/JournalTwoCanvas/JournalTwoParent/TopBar/WebBrowserText (pid=34247, active_at_load=False)"
+      ],
+      "en": "1-5.txt",
+      "reason": "Localize 启用且 term 在 I2Languages 中，但该 term 未进入 pack.i2Terms（被判为文件名/不译），I2 回退英文",
+      "suggested_fix": "确认是否需要译（如 Notes.txt 窗口标题与桌面图标“便签”不一致）；需要则在 i2Terms 增加该 term",
+      "node_count": 1,
+      "i2_term": "1-5.txt"
+    },
+    {
+      "category": "i2_term_present_but_not_packed",
+      "source": "level2",
+      "location": "Game::Canvases/JournalFourCanvas/JournalFourParent/TopBar/WebBrowserText",
+      "all_locations": [
+        "Game::Canvases/JournalFourCanvas/JournalFourParent/TopBar/WebBrowserText (pid=34254, active_at_load=False)"
+      ],
+      "en": "3-16.txt",
+      "reason": "Localize 启用且 term 在 I2Languages 中，但该 term 未进入 pack.i2Terms（被判为文件名/不译），I2 回退英文",
+      "suggested_fix": "确认是否需要译（如 Notes.txt 窗口标题与桌面图标“便签”不一致）；需要则在 i2Terms 增加该 term",
+      "node_count": 1,
+      "i2_term": "3-16.txt"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/JournalRecycleBin/JournalRecycleBinparent/TopBar/WebBrowserText",
+      "all_locations": [
+        "Game::Canvases/JournalRecycleBin/JournalRecycleBinparent/TopBar/WebBrowserText (pid=34260, active_at_load=False)"
+      ],
+      "en": "ovfuim.txt",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "3-16.txt"
+    },
+    {
+      "category": "i2_term_present_but_not_packed",
+      "source": "level2",
+      "location": "Game::Canvases/JournalFiveCanvas/JournalFiveParent/TopBar/WebBrowserText",
+      "all_locations": [
+        "Game::Canvases/JournalFiveCanvas/JournalFiveParent/TopBar/WebBrowserText (pid=34261, active_at_load=False)"
+      ],
+      "en": "4-1.txt",
+      "reason": "Localize 启用且 term 在 I2Languages 中，但该 term 未进入 pack.i2Terms（被判为文件名/不译），I2 回退英文",
+      "suggested_fix": "确认是否需要译（如 Notes.txt 窗口标题与桌面图标“便签”不一致）；需要则在 i2Terms 增加该 term",
+      "node_count": 1,
+      "i2_term": "4-1.txt"
+    },
+    {
+      "category": "i2_term_present_but_not_packed",
+      "source": "level2",
+      "location": "Game::Canvases/JournalForWebWatch/Webwatchjournal/TopBar/WebBrowserText",
+      "all_locations": [
+        "Game::Canvases/JournalForWebWatch/Webwatchjournal/TopBar/WebBrowserText (pid=34275, active_at_load=False)"
+      ],
+      "en": "9-14.txt",
+      "reason": "Localize 启用且 term 在 I2Languages 中，但该 term 未进入 pack.i2Terms（被判为文件名/不译），I2 回退英文",
+      "suggested_fix": "确认是否需要译（如 Notes.txt 窗口标题与桌面图标“便签”不一致）；需要则在 i2Terms 增加该 term",
+      "node_count": 1,
+      "i2_term": "4-1.txt"
+    },
+    {
+      "category": "i2_term_present_but_not_packed",
+      "source": "level2",
+      "location": "Game::Canvases/JournalOneCanvas/JournalOneParent/TopBar/WebBrowserText",
+      "all_locations": [
+        "Game::Canvases/JournalOneCanvas/JournalOneParent/TopBar/WebBrowserText (pid=34282, active_at_load=False)"
+      ],
+      "en": "12-1.txt",
+      "reason": "Localize 启用且 term 在 I2Languages 中，但该 term 未进入 pack.i2Terms（被判为文件名/不译），I2 回退英文",
+      "suggested_fix": "确认是否需要译（如 Notes.txt 窗口标题与桌面图标“便签”不一致）；需要则在 i2Terms 增加该 term",
+      "node_count": 1,
+      "i2_term": "12-1.txt"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/BioPanel/SimonName",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/BioPanel/SimonName (pid=34344, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/BioPanel/SimonName (pid=35153, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/BioPanel/SimonName (pid=26582, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/BioPanel/SimonName (pid=27093, active_at_load=False)"
+      ],
+      "en": "Simon",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 4,
+      "i2_term_on_disabled_component": "ALEX"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/ScaryMazeAdvancedCanvas/ScaryMazeAdvancedParent/GameObject/MazePopUpThreeParent (1)/BeigeBG/Inside/Title",
+      "all_locations": [
+        "Game::Canvases/ScaryMazeAdvancedCanvas/ScaryMazeAdvancedParent/GameObject/MazePopUpThreeParent (1)/BeigeBG/Inside/Title (pid=34370, active_at_load=False)"
+      ],
+      "en": "Location successfully enabled",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Update Complete!"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/SecretFileExplorer (1)/SecretFileExplorerParent1/SecretPhoto1/Text",
+      "all_locations": [
+        "Game::Canvases/SecretFileExplorer (1)/SecretFileExplorerParent1/SecretPhoto1/Text (pid=34468, active_at_load=False)"
+      ],
+      "en": "trapped",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "12-1"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultAbout/Scroll View/Viewport/Content/CultAboutPage/AboutSeraphina/SeraphinaBio",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultAbout/Scroll View/Viewport/Content/CultAboutPage/AboutSeraphina/SeraphinaBio (pid=34636, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultAbout/Scroll View/Viewport/Content/CultAboutPage/AboutSeraphina/SeraphinaBio (pid=35010, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/CultAbout/Scroll View/Viewport/Content/CultAboutPage/AboutSeraphina/SeraphinaBio (pid=27599, active_at_load=False)"
+      ],
+      "en": "Seraphine is the founder of The Radiant Path. After struggling to attract her true love, she committed to transforming herself — not only on the inside, but the outside through meditation, diet, and the cleansing ritual. With her hard work and grit, she unlocked her potential and met her soulmate. With a psychology degree at Ohio State, she has dedicated her adult life to studying what makes people happy.  Seraphine started The Radiant Path to share her process of achieving luminous beauty and pure joy. ",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 3,
+      "i2_term_on_disabled_component": "Seraphine is the founder of The Radiant Path. After struggling to attract her true love, she committed to transforming herself not only on the inside, but the outside through meditation, diet, and the cleansing ritual. With her hard work and grit, she unlocked her potential and met her soulmate. Serpahine started The Radiant Path to share her process of achieving luminous beauty and pure joy."
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/Login/ErrorMsg",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/Login/ErrorMsg (pid=34643, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/Login/ErrorMsg (pid=35017, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/Login/ErrorMsg (pid=27242, active_at_load=False)"
+      ],
+      "en": "Invalid email. Please try again.",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 3,
+      "i2_term_on_disabled_component": "Invalid username or password."
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/SettingsCanvas/SettingsParent/WhiteBg/Music slider/musicvolumetext (1)",
+      "all_locations": [
+        "Game::Canvases/SettingsCanvas/SettingsParent/WhiteBg/Music slider/musicvolumetext (1) (pid=34982, active_at_load=False)",
+        "GameDuplicate::Canvases/SettingsCanvasNew/SettingsParent/WhiteBg/Music slider/musicvolumetext (1) (pid=26535, active_at_load=False)"
+      ],
+      "en": "Music Volume",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 2,
+      "i2_term_on_disabled_component": "Music volume"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/EmailUpdating/Emailupdating/BeigeBG/Inside/NewTitle",
+      "all_locations": [
+        "Game::Canvases/EmailUpdating/Emailupdating/BeigeBG/Inside/NewTitle (pid=34984, active_at_load=False)"
+      ],
+      "en": "New Email Found",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Update Complete!"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song4Button/Album Text",
+      "all_locations": [
+        "Game::Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song4Button/Album Text (pid=35055, active_at_load=False)"
+      ],
+      "en": "David McKee (ViRiX Dreamcore)",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "United"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/SecretFolderPassword (1)/SecretFolderPasswordParent/Content/Text (TMP)",
+      "all_locations": [
+        "Game::Canvases/SecretFolderPassword (1)/SecretFolderPasswordParent/Content/Text (TMP) (pid=35076, active_at_load=False)"
+      ],
+      "en": "What superpower would I have?",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Password"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/AmIUgly/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/ToDelete/BackSoonText",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/AmIUgly/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/ToDelete/BackSoonText (pid=35077, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/AmIUgly/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/ToDelete/BackSoonText (pid=27021, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/ToDelete/BackSoonText (pid=5168, active_at_load=False)"
+      ],
+      "en": "Forums will be back soon!",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 3,
+      "i2_term_on_disabled_component": "We'll be back soon!"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/EmailUpdating/Emailupdating/BeigeBG/Inside/Title",
+      "all_locations": [
+        "Game::Canvases/EmailUpdating/Emailupdating/BeigeBG/Inside/Title (pid=35106, active_at_load=False)"
+      ],
+      "en": "Updating Email..",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Update Complete!"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/MiddleBar/Buttons/SearchButton/Text (TMP)",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/MiddleBar/Buttons/SearchButton/Text (TMP) (pid=35244, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/MiddleBar/Buttons/SearchButton/Text (TMP) (pid=25895, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/MiddleBar/Buttons/SearchButton (1)/Text (TMP) (pid=26914, active_at_load=False)"
+      ],
+      "en": "History",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 3,
+      "i2_term_on_disabled_component": "Search"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/SecretFileExplorer (1)/SecretFileExplorerParent1/TopBar/WebBrowserText",
+      "all_locations": [
+        "Game::Canvases/SecretFileExplorer (1)/SecretFileExplorerParent1/TopBar/WebBrowserText (pid=35390, active_at_load=False)"
+      ],
+      "en": "Secret\n",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Journal"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultMembersArea/Scroll View/Viewport/Content/CultMembersPage/Login/Username",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultMembersArea/Scroll View/Viewport/Content/CultMembersPage/Login/Username (pid=35568, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/Login/Username (pid=35612, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultMembersArea/Scroll View/Viewport/Content/CultMembersPage/Login/Username (pid=36080, active_at_load=False)",
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/Login/Username (pid=36133, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/Login/Username (pid=26759, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/CultMembersArea/Scroll View/Viewport/Content/CultMembersPage/Login/Username (pid=26802, active_at_load=False)"
+      ],
+      "en": "Email",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 6,
+      "i2_term_on_disabled_component": "Username"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/AmIUgly/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/LilyQuestion",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/AmIUgly/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/LilyQuestion (pid=35588, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/AmIUgly/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/LilyQuestion (pid=27410, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/LilyQuestion (pid=5318, active_at_load=False)"
+      ],
+      "en": "F16 am i ugly? be brutally honest. what can i do to be prettier? sometimes i wish i had the power of teleportation so i could teleport myself to a universe where looks don't matter",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 3,
+      "i2_term_on_disabled_component": "F16 am i ugly? be brutally honest. i m not feeling well...what can i do to make myself prettier?"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/SecretFileExplorer (1)/SecretFileExplorerParent1/SecretPhoto2/Text",
+      "all_locations": [
+        "Game::Canvases/SecretFileExplorer (1)/SecretFileExplorerParent1/SecretPhoto2/Text (pid=35591, active_at_load=False)"
+      ],
+      "en": "outside",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "1-5"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/SecretFileExplorer (1)/SecretFileExplorerParent1/SecretPhoto3/Text",
+      "all_locations": [
+        "Game::Canvases/SecretFileExplorer (1)/SecretFileExplorerParent1/SecretPhoto3/Text (pid=35744, active_at_load=False)"
+      ],
+      "en": "flash",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "3-4"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level2",
+      "location": "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TALWPosts/ScrollParent/Scroll View/Viewport/Content/Posts/GameObject/PurplebG/Posts/Post4/PostText",
+      "all_locations": [
+        "Game::Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TALWPosts/ScrollParent/Scroll View/Viewport/Content/Posts/GameObject/PurplebG/Posts/Post4/PostText (pid=36179, active_at_load=False)",
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/ThrowBackArchive/TALWPosts/ScrollParent/Scroll View/Viewport/Content/Posts/GameObject/PurplebG/Posts/Post4/PostText (pid=25190, active_at_load=False)"
+      ],
+      "en": "<color=\"black\">Brace yourselves guyssss cuz im frickin PISSED -_-\r\n\r\nsoo<color=#00FF11>0<color=\"black\">o i havent had my first kiss yet, which i know a lot of people might th<color=#00FF11>1<color=\"black\">nk is embarrassing. i was talking to this guy from my chinese class and some<color=#00FF11>4<color=\"black\">ow we got on the topic of relati<color=#00FF11>0<color=\"black\">nships. i told him i’d never had a bf/had my first kiss and his reaction was, \"how have you not kissed anyone yet? like, you actually haven't. not once. are you okay or something?\" \n\r\ni know i shouldn’t care but i did. i tried to play it off “i just haven’t really found anyone i like” but i can’t lie, i got really defensive. like, is there something wrong with me bc i haven’t kissed anyone or been kissed or whatevr\r\n\r\nand it just got me thinking about why these stupid expectations seem so big to us. Gotta have ur first kiss by 15, lose your virginity by 16, or else you’re a loser. why does it matter? honestly, i haven’t done a lot of “teenager” things like partying or sneaking out or hooking up with guys. i dont really care about things like getting drunk (it's cool if other ppl do) but i sometimes do wonder if im missing out on being a “real” teenager. \r\n\r\nRE not having a bf, maybe it sounds really dumb and stuff but i still believe in romance. (^_^) i rly want my first kiss to be with someone i really like and not some throwaway at a party. maybe with a*** (censored bc i dont want him finding this blog and seeing his name heheh)\r\n\nam i alone in thinking this?",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 2,
+      "i2_term_on_disabled_component": "Brace yourselves guyssss cuz im frickin PISSED -_- sooooo i havent had my first kiss yet, which i know a lot of people might think is embarrassing. i was talking to this guy from my chinese class and somehow we got on the topic of relationships. i told him i d never had a bf had my first kiss and his reaction was, how have you not kissed anyone yet? like, you actually haven't. not once. are you okay or something? i know i shouldn t care but i did. i tried to play it off i just haven t really found anyone i like ut i can t lie, i got really defensive. like, is there something wrong with me bc i haven t kissed anyone or been kissed or whatevr and it just got me thinking about why these stupid expectations seem so big to us. Gotta have ur first kiss by 15, lose your virginity by 16, or else you re a loser. why does it matter? honestly, i haven t done a lot of teenager things like partying or sneaking out or hooking up with guys. i dont really care about things like getting drunk (its cool if other ppl do) but i sometimes do wonder if im missing out on being a real teenager. RE not having a bf, maybe it sounds really dumb and stuff but i still believe in romance. (^_^) i rly want my first iss to be with someone i really like and not some throwaway at a party. maybe with a*** (censored bc i dont want him finding this blog and seeing his name heheh) am i along in thinking this?"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level4",
+      "location": "GameDuplicate::Canvases/EmailCanvasExpose/ExposeEmailParent/EmailReplyExpose/GreyBox/EmailText (1)",
+      "all_locations": [
+        "GameDuplicate::Canvases/EmailCanvasExpose/ExposeEmailParent/EmailReplyExpose/GreyBox/EmailText (1) (pid=24985, active_at_load=False)",
+        "GameDuplicate::Canvases/EmailCanvasRevenge/RevengeEmailParent/EmailReplyRevenge/GreyBox/EmailText (1) (pid=25015, active_at_load=False)"
+      ],
+      "en": "ArtShowInvite.png",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 2,
+      "i2_term_on_disabled_component": "Hey ! It's good to hear from you. I definitely gotta visit soon and see the lucky finds lol. How about next week? See ya soon! Hey! We haven t caught up in so long, I hope you re well! As for me, everything s been a little hectic lately. I ve been trying to spruce up my place. Ok, this sounds gross, but did you know you can get a bunch of nice stuff from dumpster diving? I ll show you all my lucky finds when you visit next week! Anyway, I m actually sending this email from an old laptop I got from (you guessed it) a dumpster. It s so old, I was surprised it even turned on. I m gonna see what else is on here lol See you soon,"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level4",
+      "location": "GameDuplicate::Canvases/WebWatchFileExplorerCanva/WebWatchFileParent/JournalOne/Text",
+      "all_locations": [
+        "GameDuplicate::Canvases/WebWatchFileExplorerCanva/WebWatchFileParent/JournalOne/Text (pid=24987, active_at_load=False)"
+      ],
+      "en": "Web Watch",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "12-1"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level4",
+      "location": "GameDuplicate::Canvases/EmailCanvasRevenge/RevengeEmailParent/EmailReplyRevenge/FinalPieceGreyBox/EmailText (1)",
+      "all_locations": [
+        "GameDuplicate::Canvases/EmailCanvasRevenge/RevengeEmailParent/EmailReplyRevenge/FinalPieceGreyBox/EmailText (1) (pid=24993, active_at_load=False)",
+        "GameDuplicate::Canvases/EmailCanvasExpose/ExposeEmailParent/EmailReplyExpose/FinalPieceGreyBox/EmailText (1) (pid=25091, active_at_load=False)"
+      ],
+      "en": "FinalPiece.png",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 2,
+      "i2_term_on_disabled_component": "Hey ! It's good to hear from you. I definitely gotta visit soon and see the lucky finds lol. How about next week? See ya soon! Hey! We haven t caught up in so long, I hope you re well! As for me, everything s been a little hectic lately. I ve been trying to spruce up my place. Ok, this sounds gross, but did you know you can get a bunch of nice stuff from dumpster diving? I ll show you all my lucky finds when you visit next week! Anyway, I m actually sending this email from an old laptop I got from (you guessed it) a dumpster. It s so old, I was surprised it even turned on. I m gonna see what else is on here lol See you soon,"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level4",
+      "location": "GameDuplicate::Canvases/EmailCanvasExpose/ExposeEmailParent/EmailReplyExpose/Heading/HeadingText",
+      "all_locations": [
+        "GameDuplicate::Canvases/EmailCanvasExpose/ExposeEmailParent/EmailReplyExpose/Heading/HeadingText (pid=25012, active_at_load=False)",
+        "GameDuplicate::Canvases/EmailCanvasRevenge/RevengeEmailParent/EmailReplyRevenge/Heading/HeadingText (pid=25075, active_at_load=False)"
+      ],
+      "en": "<b>From</b>: iriswangwork6@gmail.com\n<b>To</b>: [adminname]@gmail.com\n<b>Subject line</b>: Come to my art show!",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 2,
+      "i2_term_on_disabled_component": "From: emilyzheng08@gmail.com To: @gmail.com Subject line: Re: How are you?"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level4",
+      "location": "GameDuplicate::Canvases/EmailCanvasRevenge/RevengeEmailParent/PoliceThankEmail/Heading/HeadingText",
+      "all_locations": [
+        "GameDuplicate::Canvases/EmailCanvasRevenge/RevengeEmailParent/PoliceThankEmail/Heading/HeadingText (pid=25032, active_at_load=False)",
+        "GameDuplicate::Canvases/EmailCanvasExpose/ExposeEmailParent/PoliceThankEmail/Heading/HeadingText (pid=25093, active_at_load=False)"
+      ],
+      "en": "<b>From</b>: chris@crawfordpd.com\n<b>To</b>: [adminname]@gmail.com\n<b>Subject line</b>: Evelyn Tan Case",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 2,
+      "i2_term_on_disabled_component": "From: emilyzheng08@gmail.com To: @gmail.com Subject line: Re: How are you?"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level4",
+      "location": "GameDuplicate::Canvases/DuplicateWarningCanvas/DuplicateWarningParent/BeigeBG/Inside/Title",
+      "all_locations": [
+        "GameDuplicate::Canvases/DuplicateWarningCanvas/DuplicateWarningParent/BeigeBG/Inside/Title (pid=25078, active_at_load=False)"
+      ],
+      "en": "THIS IS THE DUPLICATE SCENE!",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Update Complete!"
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level4",
+      "location": "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/CommunePageLogin/ErrorMsg",
+      "all_locations": [
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/CommunePageLogin/ErrorMsg (pid=26545, active_at_load=False)"
+      ],
+      "en": "Invalid answer.",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Invalid username or password."
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level4",
+      "location": "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/INcidentreportlogin/ErrorMsg",
+      "all_locations": [
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/INcidentreportlogin/ErrorMsg (pid=26857, active_at_load=False)"
+      ],
+      "en": "Invalid ID.",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Invalid username or password."
+    },
+    {
+      "category": "scene_text_disabled_i2_localize",
+      "source": "level4",
+      "location": "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/RecentexmembersLogin/ErrorMsg",
+      "all_locations": [
+        "GameDuplicate::Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/RecentexmembersLogin/ErrorMsg (pid=27234, active_at_load=False)"
+      ],
+      "en": "Invalid name.",
+      "reason": "同 GameObject 挂有 I2.Loc.Localize 但 m_Enabled=0（OnLocalize 在 enabled=false 时直接 return），提取器 tools/extract_all.py:491-507 仍按 mTerm 判为 covered_by_i2 并排除，导致 pack 中既无 I2 也无 exactTexts/scenePaths 条目，运行时原文英文直出",
+      "suggested_fix": "按原文 en 补译并写入 exactTexts（长文本）或 scenePaths（短词，键用 level 场景名）；同时修正 extract_all.py 在 covered_by_i2 判定中检查 Localize.m_Enabled",
+      "node_count": 1,
+      "i2_term_on_disabled_component": "Invalid username or password."
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::GOFixed/Horoscopes/Row1/Row3/Saggitarius/Text (TMP)",
+      "all_locations": [
+        "sharedassets2.assets::GOFixed/Horoscopes/Row1/Row3/Saggitarius/Text (TMP) (pid=4477, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Horoscopes/Sagittarius/Title (pid=4927, active_at_load=False)"
+      ],
+      "en": "Sagittarius",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 2,
+      "existing_zh": "射手座",
+      "unreachable_key": "sharedassets2.assets::GOFixed/Horoscopes/Row1/Row3/Saggitarius/Text (TMP)||Sagittarius"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::MissingPeople/Home/White/Orange/Logo/Text (TMP) (1)",
+      "all_locations": [
+        "sharedassets2.assets::MissingPeople/Home/White/Orange/Logo/Text (TMP) (1) (pid=4487, active_at_load=False)",
+        "sharedassets2.assets::MissingPeople/SimonBoyd/White/Orange/Logo/Text (TMP) (1) (pid=4904, active_at_load=False)",
+        "sharedassets2.assets::MissingPeople/LoginMissingPeople/White/Logo/Text (TMP) (1) (pid=4960, active_at_load=False)",
+        "sharedassets2.assets::MissingPeople/GetHelp/White/Orange/Logo/Text (TMP) (1) (pid=5255, active_at_load=False)"
+      ],
+      "en": "MISSING\n",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 4,
+      "existing_zh": "失踪",
+      "unreachable_key": "sharedassets2.assets::MissingPeople/GetHelp/White/Orange/Logo/Text (TMP) (1)||MISSING\n"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::GOFixed/Quiz/FriendEnding/HomeButton/Text (TMP)",
+      "all_locations": [
+        "sharedassets2.assets::GOFixed/Quiz/FriendEnding/HomeButton/Text (TMP) (pid=4498, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Quiz/BFFEnding/HomeButton/Text (TMP) (pid=4980, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Quiz/AloneEnding/HomeButton/Text (TMP) (pid=5189, active_at_load=False)"
+      ],
+      "en": "Home",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 3,
+      "existing_zh": "首页",
+      "unreachable_key": "sharedassets2.assets::GOFixed/Quiz/AloneEnding/HomeButton/Text (TMP)||Home"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::GOFixed/Horoscopes/Scorpio/Title",
+      "all_locations": [
+        "sharedassets2.assets::GOFixed/Horoscopes/Scorpio/Title (pid=4499, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Horoscopes/Row1/Row2/Scorpio/Text (TMP) (pid=5008, active_at_load=False)"
+      ],
+      "en": "Scorpio",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 2,
+      "existing_zh": "天蝎座",
+      "unreachable_key": "sharedassets2.assets::GOFixed/Horoscopes/Row1/Row2/Scorpio/Text (TMP)||Scorpio"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::MissingPeople/Home/White/Orange/Logo/Text (TMP) (2)",
+      "all_locations": [
+        "sharedassets2.assets::MissingPeople/Home/White/Orange/Logo/Text (TMP) (2) (pid=4530, active_at_load=False)",
+        "sharedassets2.assets::MissingPeople/SimonBoyd/White/Orange/Logo/Text (TMP) (2) (pid=4949, active_at_load=False)",
+        "sharedassets2.assets::MissingPeople/LoginMissingPeople/White/Logo/Text (TMP) (2) (pid=5234, active_at_load=False)",
+        "sharedassets2.assets::MissingPeople/GetHelp/White/Orange/Logo/Text (TMP) (2) (pid=5285, active_at_load=False)"
+      ],
+      "en": "PEOPLE",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 4,
+      "existing_zh": "人口中心",
+      "unreachable_key": "sharedassets2.assets::MissingPeople/GetHelp/White/Orange/Logo/Text (TMP) (2)||PEOPLE"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::GOFixed/Horoscopes/Leo/Backbutton/Text (TMP)",
+      "all_locations": [
+        "sharedassets2.assets::GOFixed/Horoscopes/Leo/Backbutton/Text (TMP) (pid=4554, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Horoscopes/Scorpio/Backbutton/Text (TMP) (pid=4654, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Horoscopes/Libra/Backbutton/Text (TMP) (pid=4722, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Horoscopes/Capricorn/Backbutton/Text (TMP) (pid=4730, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Horoscopes/Virgo/Backbutton/Text (TMP) (pid=4828, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Horoscopes/Aries/Backbutton/Text (TMP) (pid=4963, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Horoscopes/Sagittarius/Backbutton/Text (TMP) (pid=5042, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Horoscopes/Taurus/Backbutton/Text (TMP) (pid=5127, active_at_load=False)"
+      ],
+      "en": "Back",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 12,
+      "existing_zh": "返回",
+      "unreachable_key": "sharedassets2.assets::GOFixed/Horoscopes/Aquarius/Backbutton/Text (TMP)||Back"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::GOFixed/Quiz/BFFEnding/restartbutton/Text (TMP)",
+      "all_locations": [
+        "sharedassets2.assets::GOFixed/Quiz/BFFEnding/restartbutton/Text (TMP) (pid=4557, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Quiz/FriendEnding/restartbutton/Text (TMP) (pid=4851, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Quiz/AloneEnding/restartbutton/Text (TMP) (pid=5220, active_at_load=False)"
+      ],
+      "en": "Restart",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 3,
+      "existing_zh": "重新开始",
+      "unreachable_key": "sharedassets2.assets::GOFixed/Quiz/AloneEnding/restartbutton/Text (TMP)||Restart"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::GOFixed/Horoscopes/Row1/Cancer/Text (TMP)",
+      "all_locations": [
+        "sharedassets2.assets::GOFixed/Horoscopes/Row1/Cancer/Text (TMP) (pid=4585, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Horoscopes/Cancer/Title (pid=4735, active_at_load=False)"
+      ],
+      "en": "Cancer",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 2,
+      "existing_zh": "巨蟹座",
+      "unreachable_key": "sharedassets2.assets::GOFixed/Horoscopes/Cancer/Title||Cancer"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::GOFixed/Horoscopes/Row1/Row2/Virgo/Text (TMP)",
+      "all_locations": [
+        "sharedassets2.assets::GOFixed/Horoscopes/Row1/Row2/Virgo/Text (TMP) (pid=4590, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Horoscopes/Virgo/Title (pid=4955, active_at_load=False)"
+      ],
+      "en": "Virgo",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 2,
+      "existing_zh": "处女座",
+      "unreachable_key": "sharedassets2.assets::GOFixed/Horoscopes/Row1/Row2/Virgo/Text (TMP)||Virgo"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::MissingPeople/LoginMissingPeople/White/Orange/gethelpbutton/Text (TMP)",
+      "all_locations": [
+        "sharedassets2.assets::MissingPeople/LoginMissingPeople/White/Orange/gethelpbutton/Text (TMP) (pid=4615, active_at_load=False)",
+        "sharedassets2.assets::MissingPeople/SimonBoyd/White/Orange/gethelpbutton/Text (TMP) (pid=4670, active_at_load=False)",
+        "sharedassets2.assets::MissingPeople/Home/White/Orange/gethelpbutton/Text (TMP) (pid=4739, active_at_load=False)",
+        "sharedassets2.assets::MissingPeople/GetHelp/White/Orange/gethelpbutton/Text (TMP) (pid=5274, active_at_load=False)"
+      ],
+      "en": "GET HELP",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 4,
+      "existing_zh": "寻求帮助",
+      "unreachable_key": "sharedassets2.assets::MissingPeople/GetHelp/White/Orange/gethelpbutton/Text (TMP)||GET HELP"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::GOFixed/Horoscopes/Row1/Taurus/Text (TMP)",
+      "all_locations": [
+        "sharedassets2.assets::GOFixed/Horoscopes/Row1/Taurus/Text (TMP) (pid=4624, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Horoscopes/Taurus/Title (pid=4779, active_at_load=False)"
+      ],
+      "en": "Taurus",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 2,
+      "existing_zh": "金牛座",
+      "unreachable_key": "sharedassets2.assets::GOFixed/Horoscopes/Row1/Taurus/Text (TMP)||Taurus"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::GOFixed/Horoscopes/Row1/Row3/Capricorn/Text (TMP)",
+      "all_locations": [
+        "sharedassets2.assets::GOFixed/Horoscopes/Row1/Row3/Capricorn/Text (TMP) (pid=4626, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Horoscopes/Capricorn/Title (pid=4663, active_at_load=False)"
+      ],
+      "en": "Capricorn",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 2,
+      "existing_zh": "摩羯座",
+      "unreachable_key": "sharedassets2.assets::GOFixed/Horoscopes/Capricorn/Title||Capricorn"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::LilyQuiz/Quiz/QuizItself/SubmitButton/Text (TMP)",
+      "all_locations": [
+        "sharedassets2.assets::LilyQuiz/Quiz/QuizItself/SubmitButton/Text (TMP) (pid=4676, active_at_load=False)"
+      ],
+      "en": "Submit",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 1,
+      "existing_zh": "提交",
+      "unreachable_key": "sharedassets2.assets::LilyQuiz/Quiz/QuizItself/SubmitButton/Text (TMP)||Submit"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::GOFixed/Horoscopes/Aries/Title",
+      "all_locations": [
+        "sharedassets2.assets::GOFixed/Horoscopes/Aries/Title (pid=4677, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Horoscopes/Row1/Aries/Text (TMP) (pid=5320, active_at_load=False)"
+      ],
+      "en": "Aries",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 2,
+      "existing_zh": "白羊座",
+      "unreachable_key": "sharedassets2.assets::GOFixed/Horoscopes/Aries/Title||Aries"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::GOFixed/Quiz/Quiz/Nextbutton/Text (TMP)",
+      "all_locations": [
+        "sharedassets2.assets::GOFixed/Quiz/Quiz/Nextbutton/Text (TMP) (pid=4738, active_at_load=False)"
+      ],
+      "en": "Next",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 1,
+      "existing_zh": "下一题",
+      "unreachable_key": "sharedassets2.assets::GOFixed/Quiz/Quiz/Nextbutton/Text (TMP)||Next"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::MissingPeople/GetHelp/White/Don'twait",
+      "all_locations": [
+        "sharedassets2.assets::MissingPeople/GetHelp/White/Don'twait (pid=4805, active_at_load=False)"
+      ],
+      "en": "Don’t wait.",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 1,
+      "existing_zh": "切勿等待。",
+      "unreachable_key": "sharedassets2.assets::MissingPeople/GetHelp/White/Don'twait||Don’t wait."
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::FlyoutItem/Label",
+      "all_locations": [
+        "sharedassets2.assets::FlyoutItem/Label (pid=4809, active_at_load=True)"
+      ],
+      "en": "Web Watch",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 1,
+      "existing_zh": "网视卫士",
+      "unreachable_key": "sharedassets2.assets::FlyoutItem/Label||Web Watch"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::Tab/Text (TMP)",
+      "all_locations": [
+        "sharedassets2.assets::Tab/Text (TMP) (pid=4849, active_at_load=True)",
+        "sharedassets4.assets::TabForDuplicateScene/Text (TMP) (pid=265, active_at_load=True)"
+      ],
+      "en": "Tab",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 2,
+      "existing_zh": "标签页",
+      "unreachable_key": "sharedassets2.assets::Tab/Text (TMP)||Tab"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::GOFixed/Horoscopes/Row1/Row2/Libra/Text (TMP)",
+      "all_locations": [
+        "sharedassets2.assets::GOFixed/Horoscopes/Row1/Row2/Libra/Text (TMP) (pid=4873, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Horoscopes/Libra/Title (pid=5143, active_at_load=False)"
+      ],
+      "en": "Libra",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 2,
+      "existing_zh": "天秤座",
+      "unreachable_key": "sharedassets2.assets::GOFixed/Horoscopes/Libra/Title||Libra"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::GOFixed/Horoscopes/Aquarius/Title",
+      "all_locations": [
+        "sharedassets2.assets::GOFixed/Horoscopes/Aquarius/Title (pid=4935, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Horoscopes/Row1/Row3/Aquarius/Text (TMP) (pid=5238, active_at_load=False)"
+      ],
+      "en": "Aquarius",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 2,
+      "existing_zh": "水瓶座",
+      "unreachable_key": "sharedassets2.assets::GOFixed/Horoscopes/Aquarius/Title||Aquarius"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::TaskbarButton 1/Label",
+      "all_locations": [
+        "sharedassets2.assets::TaskbarButton 1/Label (pid=4979, active_at_load=True)",
+        "sharedassets4.assets::DuplicateTaskbarButton/Label (pid=271, active_at_load=True)"
+      ],
+      "en": "Email",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 2,
+      "existing_zh": "邮件",
+      "unreachable_key": "sharedassets2.assets::TaskbarButton 1/Label||Email"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::GOFixed/Horoscopes/Leo/Title",
+      "all_locations": [
+        "sharedassets2.assets::GOFixed/Horoscopes/Leo/Title (pid=4992, active_at_load=False)"
+      ],
+      "en": "Leo\n",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 1,
+      "existing_zh": "狮子座",
+      "unreachable_key": "sharedassets2.assets::GOFixed/Horoscopes/Leo/Title||Leo\n"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::GOFixed/Horoscopes/Pisces/Title",
+      "all_locations": [
+        "sharedassets2.assets::GOFixed/Horoscopes/Pisces/Title (pid=5010, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Horoscopes/Row1/Row3/Pisces/Text (TMP) (pid=5064, active_at_load=False)"
+      ],
+      "en": "Pisces",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 2,
+      "existing_zh": "双鱼座",
+      "unreachable_key": "sharedassets2.assets::GOFixed/Horoscopes/Pisces/Title||Pisces"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::MissingPeople/Home/White/Title (1)",
+      "all_locations": [
+        "sharedassets2.assets::MissingPeople/Home/White/Title (1) (pid=5029, active_at_load=False)"
+      ],
+      "en": "Our services",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 1,
+      "existing_zh": "我们的服务",
+      "unreachable_key": "sharedassets2.assets::MissingPeople/Home/White/Title (1)||Our services"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::GOFixed/Home/Horoscopes button/Text (TMP)",
+      "all_locations": [
+        "sharedassets2.assets::GOFixed/Home/Horoscopes button/Text (TMP) (pid=5036, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Horoscopes/Row1/Title (pid=5315, active_at_load=False)"
+      ],
+      "en": "Horoscopes",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 2,
+      "existing_zh": "星座运势",
+      "unreachable_key": "sharedassets2.assets::GOFixed/Home/Horoscopes button/Text (TMP)||Horoscopes"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::WifiTrayRow/Texts/NameLabel",
+      "all_locations": [
+        "sharedassets2.assets::WifiTrayRow/Texts/NameLabel (pid=5038, active_at_load=True)"
+      ],
+      "en": "Network Name",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 1,
+      "existing_zh": "网络名称",
+      "unreachable_key": "sharedassets2.assets::WifiTrayRow/Texts/NameLabel||Network Name"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::WifiTrayRow/Texts/StatusLabel",
+      "all_locations": [
+        "sharedassets2.assets::WifiTrayRow/Texts/StatusLabel (pid=5106, active_at_load=True)"
+      ],
+      "en": "Connected",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 1,
+      "existing_zh": "已连接",
+      "unreachable_key": "sharedassets2.assets::WifiTrayRow/Texts/StatusLabel||Connected"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::AlexSeclinkPrefab/Text",
+      "all_locations": [
+        "sharedassets2.assets::AlexSeclinkPrefab/Text (pid=5114, active_at_load=True)",
+        "sharedassets2.assets::SeclinkPrefab/Text (pid=5115, active_at_load=True)",
+        "sharedassets2.assets::SteamChatPrefab/Text (pid=5116, active_at_load=True)",
+        "sharedassets2.assets::Phone Chat Option/Text (pid=5117, active_at_load=True)"
+      ],
+      "en": "Button",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 4,
+      "existing_zh": "按钮",
+      "unreachable_key": "sharedassets2.assets::AlexSeclinkPrefab/Text||Button"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::GOFixed/Horoscopes/Gemini/Title",
+      "all_locations": [
+        "sharedassets2.assets::GOFixed/Horoscopes/Gemini/Title (pid=5240, active_at_load=False)",
+        "sharedassets2.assets::GOFixed/Horoscopes/Row1/Gemini/Text (TMP) (pid=5278, active_at_load=False)"
+      ],
+      "en": "Gemini",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 2,
+      "existing_zh": "双子座",
+      "unreachable_key": "sharedassets2.assets::GOFixed/Horoscopes/Gemini/Title||Gemini"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets2.assets",
+      "location": "sharedassets2.assets::GOFixed/Horoscopes/Row1/Row2/Leo/Text (TMP)",
+      "all_locations": [
+        "sharedassets2.assets::GOFixed/Horoscopes/Row1/Row2/Leo/Text (TMP) (pid=5249, active_at_load=False)"
+      ],
+      "en": "Leo",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 1,
+      "existing_zh": "狮子座",
+      "unreachable_key": "sharedassets2.assets::GOFixed/Horoscopes/Row1/Row2/Leo/Text (TMP)||Leo"
+    },
+    {
+      "category": "prefab_scenepath_key_unreachable",
+      "source": "sharedassets4.assets",
+      "location": "sharedassets4.assets::DuplicateFlyoutItem/Label",
+      "all_locations": [
+        "sharedassets4.assets::DuplicateFlyoutItem/Label (pid=262, active_at_load=True)"
+      ],
+      "en": "App",
+      "reason": "pack 里只有 'sharedassets*.assets::<预制体内路径>||en' 形式的 scenePaths 键；运行时预制体被实例化后 scene.name=Game/GameDuplicate、根节点名带 (Clone) 且挂在父节点下，TranslationStore.TryTranslateSceneText 永远拼不出该键，exactTexts 也没有该 en，故必然英文",
+      "suggested_fix": "把该条（已有译文 existing_zh）写入 exactTexts；若担心短词全局误伤，可改为 'Game::' 实例化路径键或在 TranslationStore 增加剥离 (Clone) 后按路径后缀匹配的逻辑",
+      "node_count": 1,
+      "existing_zh": "应用",
+      "unreachable_key": "sharedassets4.assets::DuplicateFlyoutItem/Label||App"
+    },
+    {
+      "category": "dynamic_runtime_text",
+      "source": "Assembly-CSharp.dll TaskbarClock.Refresh (TaskbarClock.cs:44-51)",
+      "location": "Game::Wallpaper/TaskBarCanvas/TaskbarClock/TimeLabel（GameDuplicate 同）",
+      "en": "h:mm tt -> 例 '8:15 PM'",
+      "reason": "Update() 每帧以 InvariantCulture 写入 'h:mm tt'；pack 仅有 scenePaths '...TimeLabel||3:42 PM'，只对场景初始值有效，首帧后被覆盖为真实时间，无任何 pattern 匹配，任务栏常驻显示英文 AM/PM",
+      "suggested_fix": "patterns 增加两条 global 规则：'^(?<h>\\d{1,2}):(?<m>\\d{2})(?::(?<s>\\d{2}))?\\s*AM$' -> '上午 ${h}:${m}'，PM -> '下午 ${h}:${m}'（带秒版本同理）；或 Harmony Postfix TaskbarClock.Refresh 直接改 timeLabel",
+      "node_count": 2
+    },
+    {
+      "category": "dynamic_runtime_text",
+      "source": "Assembly-CSharp.dll AdminNameUpdater.UpdateTextWithAdminName / DateUpdater.UpdateTextWithDate / FutureDateUpdater",
+      "location": "level2/level4 邮件正文、引用头、新闻页 [date] 字段（AdminNameUpdater 40 处、DateUpdater 6 处、FutureDateUpdater 6 处）",
+      "en": "[date] -> DateTime.Now.ToString(\"MMMM d, yyyy\")",
+      "reason": "模板本身已是中文（Awake 时抓取的是已被插件翻译的文本），但 [date] 被替换成按系统区域格式化的 'MMMM d, yyyy'：英文系统出 'November 30, 2026'，中文系统出 '十一月 30, 2026'，与中文正文混排；整串 exact 也无法再命中",
+      "suggested_fix": "Harmony Prefix 这三个方法，把实例字段 dateFormat 改为 \"yyyy'年'M'月'd'日'\"（或在 Awake 后统一改写 dateFormat）；不需要补翻",
+      "node_count": 52
+    },
+    {
+      "category": "texture_with_english_text",
+      "source": "sharedassets2.assets pid=790",
+      "location": "Texture2D 'Group 1000007203' 983x252",
+      "en": "Caption in artwork: [FISHING HUT OF THE LONELY FISHERMAN]",
+      "reason": "被场景 UI/脚本引用的带英文字贴图，textures/ 与 textureOverrides 均无对应替换图（目视审阅，importance=medium）",
+      "suggested_fix": "制作同尺寸中文 PNG，命名为 'Group 1000007203.png'（若存在同名不同尺寸贴图则用 'Group 1000007203@@983x252.png'），放入 textures/ 并在 textureOverrides 登记",
+      "importance": "medium"
+    },
+    {
+      "category": "texture_with_english_text",
+      "source": "sharedassets2.assets pid=1141",
+      "location": "Texture2D 'pexels-ron-lach-10365935' 2048x781",
+      "en": "MISSING / JACOB PETERS missing-person flyer (Full name, Age 11, Sex Male, Height, Weight...) in stock photo",
+      "reason": "被场景 UI/脚本引用的带英文字贴图，textures/ 与 textureOverrides 均无对应替换图（目视审阅，importance=medium）",
+      "suggested_fix": "制作同尺寸中文 PNG，命名为 'pexels-ron-lach-10365935.png'（若存在同名不同尺寸贴图则用 'pexels-ron-lach-10365935@@2048x781.png'），放入 textures/ 并在 textureOverrides 登记",
+      "importance": "medium"
+    },
+    {
+      "category": "texture_with_english_text",
+      "source": "sharedassets2.assets pid=881",
+      "location": "Texture2D 'newimage' 467x645",
+      "en": "Clipboard form: How Am I Doing? / How Am I Helping Me? / What Are My Goals? / What Do I Want The Doctor...",
+      "reason": "被场景 UI/脚本引用的带英文字贴图，textures/ 与 textureOverrides 均无对应替换图（目视审阅，importance=medium）",
+      "suggested_fix": "制作同尺寸中文 PNG，命名为 'newimage.png'（若存在同名不同尺寸贴图则用 'newimage@@467x645.png'），放入 textures/ 并在 textureOverrides 登记",
+      "importance": "medium"
+    },
+    {
+      "category": "texture_with_english_text",
+      "source": "sharedassets2.assets pid=814",
+      "location": "Texture2D 'pexels-pixabay-40568 1' 1991x505",
+      "en": "Croatian form text (ZAKAZIVANJE, Datum, Vrijeme) on stethoscope photo; not English",
+      "reason": "被场景 UI/脚本引用的带英文字贴图，textures/ 与 textureOverrides 均无对应替换图（目视审阅，importance=low）",
+      "suggested_fix": "制作同尺寸中文 PNG，命名为 'pexels-pixabay-40568 1.png'（若存在同名不同尺寸贴图则用 'pexels-pixabay-40568 1@@1991x505.png'），放入 textures/ 并在 textureOverrides 登记",
+      "importance": "low"
+    },
+    {
+      "category": "texture_with_english_text",
+      "source": "sharedassets2.assets pid=1128",
+      "location": "Texture2D 'retouch_2026042718161472' 1024x1004",
+      "en": "Cassette labels: BEST MIX, TAPEIFY C-90, play me, LOW-NOISE",
+      "reason": "被场景 UI/脚本引用的带英文字贴图，textures/ 与 textureOverrides 均无对应替换图（目视审阅，importance=low）",
+      "suggested_fix": "制作同尺寸中文 PNG，命名为 'retouch_2026042718161472.png'（若存在同名不同尺寸贴图则用 'retouch_2026042718161472@@1024x1004.png'），放入 textures/ 并在 textureOverrides 登记",
+      "importance": "low"
+    },
+    {
+      "category": "texture_with_english_text",
+      "source": "sharedassets2.assets pid=1151",
+      "location": "Texture2D 'retouch_2026042815374523' 1024x928",
+      "en": "Record shop sign: OLDIES",
+      "reason": "被场景 UI/脚本引用的带英文字贴图，textures/ 与 textureOverrides 均无对应替换图（目视审阅，importance=low）",
+      "suggested_fix": "制作同尺寸中文 PNG，命名为 'retouch_2026042815374523.png'（若存在同名不同尺寸贴图则用 'retouch_2026042815374523@@1024x928.png'），放入 textures/ 并在 textureOverrides 登记",
+      "importance": "low"
+    },
+    {
+      "category": "texture_with_english_text",
+      "source": "sharedassets2.assets pid=1040",
+      "location": "Texture2D 'retouch_2025022809310463' 1536x2048",
+      "en": "Pill bottle label: Important Information (small, blurry)",
+      "reason": "被场景 UI/脚本引用的带英文字贴图，textures/ 与 textureOverrides 均无对应替换图（目视审阅，importance=low）",
+      "suggested_fix": "制作同尺寸中文 PNG，命名为 'retouch_2025022809310463.png'（若存在同名不同尺寸贴图则用 'retouch_2025022809310463@@1536x2048.png'），放入 textures/ 并在 textureOverrides 登记",
+      "importance": "low"
+    },
+    {
+      "category": "texture_with_english_text",
+      "source": "sharedassets2.assets pid=582",
+      "location": "Texture2D 'alc cropped' 2048x2021",
+      "en": "Wine bottle label: CHA... (partial)",
+      "reason": "被场景 UI/脚本引用的带英文字贴图，textures/ 与 textureOverrides 均无对应替换图（目视审阅，importance=low）",
+      "suggested_fix": "制作同尺寸中文 PNG，命名为 'alc cropped.png'（若存在同名不同尺寸贴图则用 'alc cropped@@2048x2021.png'），放入 textures/ 并在 textureOverrides 登记",
+      "importance": "low"
+    },
+    {
+      "category": "texture_with_english_text",
+      "source": "sharedassets2.assets pid=738",
+      "location": "Texture2D 'pexels-ekrulila-2848021 1' 601x398",
+      "en": "Newspaper held in photo: EVREN SUN... (partial heading)",
+      "reason": "被场景 UI/脚本引用的带英文字贴图，textures/ 与 textureOverrides 均无对应替换图（目视审阅，importance=low）",
+      "suggested_fix": "制作同尺寸中文 PNG，命名为 'pexels-ekrulila-2848021 1.png'（若存在同名不同尺寸贴图则用 'pexels-ekrulila-2848021 1@@601x398.png'），放入 textures/ 并在 textureOverrides 登记",
+      "importance": "low"
+    },
+    {
+      "category": "texture_with_english_text",
+      "source": "sharedassets2.assets pid=308",
+      "location": "Texture2D 'image 101 (1)' 638x1141",
+      "en": "Photo of stone sign: WELCOME ... CASAS (partial)",
+      "reason": "被场景 UI/脚本引用的带英文字贴图，textures/ 与 textureOverrides 均无对应替换图（目视审阅，importance=low）",
+      "suggested_fix": "制作同尺寸中文 PNG，命名为 'image 101 (1).png'（若存在同名不同尺寸贴图则用 'image 101 (1)@@638x1141.png'），放入 textures/ 并在 textureOverrides 登记",
+      "importance": "low"
+    },
+    {
+      "category": "texture_with_english_text",
+      "source": "sharedassets2.assets pid=939",
+      "location": "Texture2D 'Group 1000007288 - Copy' 544x836",
+      "en": "Storefront sign HOLLISTER in photo",
+      "reason": "被场景 UI/脚本引用的带英文字贴图，textures/ 与 textureOverrides 均无对应替换图（目视审阅，importance=low）",
+      "suggested_fix": "制作同尺寸中文 PNG，命名为 'Group 1000007288 - Copy.png'（若存在同名不同尺寸贴图则用 'Group 1000007288 - Copy@@544x836.png'），放入 textures/ 并在 textureOverrides 登记",
+      "importance": "low"
+    },
+    {
+      "category": "texture_with_english_text",
+      "source": "sharedassets2.assets pid=869",
+      "location": "Texture2D '1000012423' 2048x1365",
+      "en": "Candy hearts with words (LOVE etc.)",
+      "reason": "被场景 UI/脚本引用的带英文字贴图，textures/ 与 textureOverrides 均无对应替换图（目视审阅，importance=low）",
+      "suggested_fix": "制作同尺寸中文 PNG，命名为 '1000012423.png'（若存在同名不同尺寸贴图则用 '1000012423@@2048x1365.png'），放入 textures/ 并在 textureOverrides 登记",
+      "importance": "low"
+    }
+  ]
+}

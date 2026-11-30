@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-11-30T12:49:53Z",
+  "game_title": "lily's world XD",
+  "unity_version": "2022.3.62f2",
+  "modules": {
+    "i2_languages": {
+      "raw_total_terms": 367,
+      "text_terms": 352,
+      "needs_translation": 316,
+      "unique_en": 315,
+      "words": 7262,
+      "chars": 39386
+    },
+    "yarn_dialogues": {
+      "raw_total_lines": 739,
+      "needs_translation": 739,
+      "bytecode_hint_messages_unique": 9,
+      "unique_en": 666,
+      "per_project": {
+        "SeclinkChat": 199,
+        "SteamChatProject": 8,
+        "Phone Chat Program": 460,
+        "AlexSeclink": 72
+      },
+      "words": 11096,
+      "chars": 61024
+    },
+    "scene_tmp_texts": {
+      "raw_non_empty_occurrences": 6593,
+      "covered_by_i2_occurrences": 1541,
+      "engine_debug_ui_occurrences": 116,
+      "needs_translation_occurrences": 3708,
+      "unique_en": 1229,
+      "words": 25865,
+      "chars": 146879
+    },
+    "custom_components": {
+      "raw_text_items": 526,
+      "unique_bucket_items": 296,
+      "unique_en": 295,
+      "per_pack_bucket": {
+        "consoleHack": 1,
+        "emailErrors": 1,
+        "flavorTexts": 13,
+        "journal": 3,
+        "notepadAndTts": 5,
+        "notifications": 2,
+        "phoneDialer": 9,
+        "quizzes": 42,
+        "uiMisc": 82,
+        "videoSubtitles": 138
+      },
+      "words": 2031,
+      "chars": 10386
+    },
+    "dll_hardcoded": {
+      "total_entries": 222,
+      "unique_en": 215,
+      "per_class": {
+        "ConsoleHackAnimationLocalized": 11,
+        "ConsoleTransferInterrupted": 5,
+        "DisplayAdminNameInText": 1,
+        "DisplayDate": 2,
+        "ObjectiveManager": 2,
+        "RadiantPathSystemAwareness": 6,
+        "SecretChatMemberUpdater": 2,
+        "ShooterScoreManager": 3,
+        "Yarn.Unity.Example.PhoneChatDialogueHelper": 1,
+        "EmailKeywordError": 1,
+        "NotepadTyper": 5,
+        "WindowsTTS": 1,
+        "SystemNotification": 2,
+        "PhoneDialer": 1,
+        "FriendshipTest": 1,
+        "QuizManager": 2,
+        "SimpleQuizManager": 2,
+        "AudioPlayer": 58,
+        "MeditationPlayer": 7,
+        "VoiceNotePlayer": 8,
+        "VoicePlay": 44,
+        "VoicePlayIris": 8,
+        "VoicePlayerThree": 27,
+        "AspectRatioEnforcer": 10,
+        "Calculator": 2,
+        "SimpleVideoPlayerUI": 2,
+        "SimpleVideoPlayerUIScrubFix": 2,
+        "WifiTray": 6
+      },
+      "words": 1315,
+      "chars": 7361
+    }
+  },
+  "totals": {
+    "sum_of_module_translatable_entries": 2811,
+    "cross_module_unique_en": 2589,
+    "cross_module_unique_words": 44985,
+    "cross_module_unique_chars": 251075,
+    "protected_keywords_count": 142,
+    "protected_urls_count": 370,
+    "protected_link_ids_count": 2
+  }
+}
